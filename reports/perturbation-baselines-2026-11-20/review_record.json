@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-20",
+  "reviewer": "independent read-only review_perturbation agent",
+  "status": "no remaining blockers after annotation correction",
+  "important_issue_resolved": "Eight distinct ENSBTAP bovine protein rows shared the generic ENSEMBL source label. Excluded all eight from PTDS target and state eligibility, retained raw data, reran all three seeds. Old outputs archived separately.",
+  "post_correction_checks": {
+    "drug_splits_unchanged": true,
+    "known_bovine_targets_excluded": true,
+    "known_bovine_state_features_excluded": true,
+    "target_counts": [331, 312, 313]
+  },
+  "reviewed": ["training-only preprocessing", "chemical identity and fingerprint split isolation", "missing-label evaluation", "Ridge solver", "equal-drug mean baselines", "PTDS source metadata mapping", "annotation filter"],
+  "reporting_requirements": ["Use cell-conditional mean delta as main PTDS comparator", "24h controls are not measured 0h", "do not claim complete species audit", "training-complete target panel is biased toward observed proteins", "state-only Ridge ablation not performed", "RNA cohorts each contain one cell line"]
+}

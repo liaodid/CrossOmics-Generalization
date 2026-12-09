@@ -1,0 +1,29 @@
+{
+  "independent_prediction_metric_recomputation": [
+    {
+      "arm": "protein",
+      "protocol": "drug_holdout",
+      "train": 818,
+      "val": 288,
+      "test": 274,
+      "verified_models": 5
+    },
+    {
+      "arm": "rna",
+      "protocol": "drug_holdout",
+      "train": 598,
+      "val": 207,
+      "test": 206,
+      "verified_models": 5
+    },
+    {
+      "arm": "rna",
+      "protocol": "pool_holdout",
+      "train": 306,
+      "val": 52,
+      "test": 52,
+      "verified_models": 5
+    }
+  ],
+  "smoke_only": true
+}

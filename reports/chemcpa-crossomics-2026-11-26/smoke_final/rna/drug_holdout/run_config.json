@@ -1,0 +1,15 @@
+{
+  "arm": "rna",
+  "protocol": "drug_holdout",
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "epochs_max": 3,
+  "seeds": [
+    20261126
+  ],
+  "train": 598,
+  "validation": 207,
+  "test": 206,
+  "status": "smoke_only",
+  "test_previously_used": true
+}

@@ -1,0 +1,8 @@
+protein_drug,rna_drug,match_basis,evidence_url
+Capecitabine,Capecitabine ,exact_name_case_whitespace,
+Dasatinib Hydrate,Dasatinib,verified_PubChem_parent_alias,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11540687/cids/JSON?cids_type=parent
+Decitabine,Decitabine,exact_name_case_whitespace,
+Fulvestrant,Fulvestrant,exact_name_case_whitespace,
+Sorafenib Tosylate,Sorafenib Tosylate,exact_name_case_whitespace,
+Sorafenib Tosylate,Sorafenib Tosylate,verified_PubChem_parent_alias,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/406563/cids/JSON?cids_type=parent
+Toremifene citrate,Toremifene Citrate,exact_name_case_whitespace,

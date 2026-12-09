@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-03",
+  "scope": "Local single-cell and processed RNA readiness for scTranslator original downstream benchmark. No training or downloads.",
+  "datasets": {
+    "tahoe_hs578t": {
+      "dataset_directory": "D:/research/杭医所/CrossOmics-Generalization/data/tahoe-100m/processed/ptds-alignment/parts_946c2dde4ebaa65b",
+      "counts_example": "D:/research/杭医所/CrossOmics-Generalization/data/tahoe-100m/processed/ptds-alignment/parts_946c2dde4ebaa65b/train-00000-of-03388.counts.parquet",
+      "metadata_example": "D:/research/杭医所/CrossOmics-Generalization/data/tahoe-100m/processed/ptds-alignment/parts_946c2dde4ebaa65b/train-00000-of-03388.cells.parquet",
+      "pseudobulk": "D:/research/杭医所/CrossOmics-Generalization/data/tahoe-100m/processed/ptds-alignment/pseudobulk_raw_counts.h5ad",
+      "gene_map": "D:/research/杭医所/CrossOmics-Generalization/results/ptds_tahoe_alignment_v1/results/genes.csv",
+      "cell_line": "HS-578T (CVCL_0332)",
+      "paired_shards": 3308,
+      "count_files_bytes": 615717793,
+      "cell_metadata_files_bytes": 12769954,
+      "distinct_barcodes": 161217,
+      "dmso_tf_cells": 39854,
+      "dmso_tf_sample_plate_groups": 28,
+      "total_sample_plate_groups": 119,
+      "matched_metadata_key_errors": 0,
+      "pseudobulk_shape": [
+        119,
+        62710
+      ],
+      "pseudobulk_bytes": 13990679,
+      "mapped_gene_rows": 62710,
+      "matched_per_cell_protein_present": false,
+      "verification": "Read metadata and count-file key columns for all 3308 shards and compared sample, cell_line_id, plate, drug and BARCODE_SUB_LIB_ID row by row. Spot-checked gene token and nonnegative integer expression list payload in a count shard. Read pseudobulk CSR shape and values, and gene map."
+    },
+    "tahoe_hepg2_c3a": {
+      "path": "D:/research/杭医所/CrossOmics-Generalization/data/perturbation-expansion-2026-11-22/task1_c3a/source/expression.h5ad",
+      "cell_line": "HepG2/C3A (CVCL_1098)",
+      "bytes": 85590272,
+      "matrix_shape": [
+        1342,
+        62710
+      ],
+      "measurement_unit": "pseudobulk sample",
+      "endpoint_hours": 24,
+      "dmso_tf_rows": 28,
+      "matrix_encoding": "CSR int64",
+      "matched_per_cell_protein_present": false
+    },
+    "nci_h596": {
+      "path": "D:/research/杭医所/杭医所项目/dataset/c39.h5ad",
+      "cell_line": "NCI-H596 (CVCL_1571)",
+      "bytes": 653318588,
+      "matrix_shape": [
+        30394,
+        62710
+      ],
+      "measurement_unit": "single cell",
+      "dmso_tf_cells": 586,
+      "matrix_encoding": "CSR float32, observed noninteger values; preprocessing not independently identified",
+      "matched_per_cell_protein_present": false,
+      "additional_obsm_arrays": [
+        "X_hvg",
+        "X_state"
+      ]
+    },
+    "sciplex3_mcf7": {
+      "path": "D:/research/杭医所/CrossOmics-Generalization/data/sciplex3/processed/mcf7_24h_human/expression_human.h5ad",
+      "mixed_species_source": "D:/research/杭医所/CrossOmics-Generalization/data/sciplex3/source/expression_mixed_species_verified_download.h5ad",
+      "pseudobulk_metadata": "D:/research/杭医所/CrossOmics-Generalization/data/sciplex3/processed/mcf7_24h_human/samples_human.csv",
+      "cell_metadata_path": "D:/research/杭医所/CrossOmics-Generalization/reports/rna-expansion-2026-11-12/sciplex/selected_cells.parquet",
+      "bytes": 79977516,
+      "mixed_species_bytes": 83202782,
+      "matrix_shape": [
+        1536,
+        58347
+      ],
+      "mixed_species_shape": [
+        1536,
+        110983
+      ],
+      "measurement_unit": "pseudobulk well",
+      "endpoint_hours": 24,
+      "vehicle_wells": 32,
+      "metadata_distinct_cell_ids": 344862,
+      "metadata_vehicle_cell_ids": 7786,
+      "pseudobulk_cell_membership_matches": true,
+      "per_cell_rna_count_matrix_found": false,
+      "matched_per_cell_protein_present": false
+    },
+    "gse186341": {
+      "raw": "D:/research/杭医所/CrossOmics-Generalization/data/GSE18/GSE186341_HCC1143_dream_counts.csv.gz",
+      "processed": "D:/research/杭医所/CrossOmics-Generalization/reports/rna24h-proteome-alignment-2026-11-12/GSE186341/matched_rna_with_controls.h5ad",
+      "raw_bytes": 2939486,
+      "raw_shape_genes_by_samples": [
+        25040,
+        184
+      ],
+      "processed_shape_samples_by_genes": [
+        136,
+        25040
+      ],
+      "measurement_unit": "bulk sample",
+      "processed_control_rows_by_type": {
+        "untreated": 60,
+        "DMSO": 60
+      },
+      "processed_endpoint_hours": 24,
+      "same_cell_protein_ground_truth_found": false
+    },
+    "gse99116": {
+      "raw": "D:/research/杭医所/CrossOmics-Generalization/data/GSE99/GSE99116_RPKM_acute.csv.gz",
+      "processed": "D:/research/杭医所/CrossOmics-Generalization/reports/rna24h-proteome-alignment-2026-11-12/GSE99116/matched_rna_with_controls.h5ad",
+      "raw_bytes": 26431362,
+      "raw_shape_genes_by_samples": [
+        49885,
+        120
+      ],
+      "processed_shape_samples_by_genes": [
+        40,
+        49885
+      ],
+      "measurement_unit": "bulk sample",
+      "processed_control_rows": 7,
+      "processed_endpoint_hours": 24,
+      "same_cell_protein_ground_truth_found": false
+    }
+  },
+  "named_reproduction_assets": {
+    "search_root": "D:/research/杭医所",
+    "search_method": "Workspace filename globs including ignored files, excluding .git and package environments. Opened plausible H5AD and parquet sources to inspect actual modalities.",
+    "no_matches": [
+      "GSE100501 or REAP-seq Dataset 2",
+      "GSM5008737/GSM5008738 author Dataset 1 inputs",
+      "scTranslator-named checkpoint or stage2_single-cell checkpoint"
+    ]
+  },
+  "interpretation": "Verified local true single-cell RNA count input for HS-578T and processed single-cell RNA for NCI-H596. No verified local paired per-cell RNA and protein benchmark labels. The original supervised reproduction requires the author's benchmark paired matrices and released checkpoint. Incubated vehicle controls should be interpreted at their stated endpoint."
+}

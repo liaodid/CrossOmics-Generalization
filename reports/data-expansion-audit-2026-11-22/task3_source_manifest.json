@@ -1,0 +1,102 @@
+[
+  {
+    "path": "pdf/robotic-proteomics.pdf",
+    "bytes": 6911662,
+    "sha256": "edf61458ecea84b25f9723e46919fa72ff57a00d5a5116db4148c139722e94a0"
+  },
+  {
+    "path": "pdf/degrader-proteomics.pdf",
+    "bytes": 17616862,
+    "sha256": "58b171a56fdb7116297c6571718c76b9a7575dacd9812dc874084a12cf6c17e2"
+  },
+  {
+    "path": "data/breast-hsp90beta-reynolds2025/verification/PMC12446539.1.txt",
+    "bytes": 74618,
+    "sha256": "6d518f5d655523035f65416b5b022ce5b1d430611af3181c8b483527b1398a70"
+  },
+  {
+    "path": "data/hepg2-degrader-proteome-basu2026/verification/fda_01_globalvarianceanalysis.py",
+    "bytes": 6905,
+    "sha256": "eaa253b9892509e1b2f672eeae6cd6d928c16e726102947f86edf98a0be33e90"
+  },
+  {
+    "path": "data/hepg2-degrader-proteome-basu2026/verification/fda_02_limma_drug.R",
+    "bytes": 7619,
+    "sha256": "31d4da3ca1393c9b711bbdce8d26171b0f66bd6f96ee4fd4ea79ae29e099976c"
+  },
+  {
+    "path": "data/perturbation-baselines-2026-11-20/task3/samples.csv",
+    "bytes": 341430,
+    "sha256": "605f447c8ee997585308e182eafe862fa4daf30c0bc68491680b4f749859080f"
+  },
+  {
+    "path": "data/perturbation-baselines-2026-11-20/task3/drugs.csv",
+    "bytes": 1679,
+    "sha256": "9ddbc5e59adc18f6202066fed1f4f8fa586cc925631f849cfceed1093b4d50f8"
+  },
+  {
+    "path": "data/perturbation-baselines-2026-11-20/task3/prep_summary.json",
+    "bytes": 4273,
+    "sha256": "2b4949f83e48765b0e2cb9943800df0ecb7e65c189e8729da240584e943e3deb"
+  },
+  {
+    "path": "data/hepg2/raw.h5ad",
+    "bytes": 85495592,
+    "sha256": "ff3a156ab342488a60a248613e7dfdf8fd53689e0b5996df5af5f1aa30c8ad05"
+  },
+  {
+    "path": "data/hepg2/drug_details.xlsx",
+    "bytes": 78973,
+    "sha256": "099e5d6b3df7cf73b1bf193363b290bcc33ae7c2a6bb38f0567ce78a811fc5cb"
+  },
+  {
+    "path": "data/hepg2-degrader-proteome-basu2026/raw/fda/SB_FDA_metadata_250304a.tsv",
+    "bytes": 12190,
+    "sha256": "6ccf039d528348fba623898b0f2a7503cde9eb1488be0749e493400b5e5bbc68"
+  },
+  {
+    "path": "data/hepg2-degrader-proteome-basu2026/raw/fda/SB_FDA_prmatrix_filtered_50_imputed_50_ltrfm_batched_summarized_250304.tsv",
+    "bytes": 5425425,
+    "sha256": "52336d23909cf3114380ad80238786d6d5eae003bbe7856268beb6cfa21225a2"
+  },
+  {
+    "path": "data/hepg2-degrader-proteome-basu2026/verification/fda_validation_summary.json",
+    "bytes": 2437,
+    "sha256": "9478ccd9e0024a3a061f657fe133ea6b3b1a611e732fd513ed32eb78bc672094"
+  },
+  {
+    "path": "data/breast-hsp90beta-reynolds2025/processed/20261109/sample_metadata.csv",
+    "bytes": 18489,
+    "sha256": "4b28b52dd6b8fd58db8892e72ed945c9b6c63c6eb7da5bf7f2e7214494b77710"
+  },
+  {
+    "path": "data/breast-hsp90beta-reynolds2025/processed/20261109/training_base/training_arrays.npz",
+    "bytes": 1340841,
+    "sha256": "923a66a44089a91c5080bb76bc712e4ef6b7a45117ac993c74ea2414120e25b2"
+  },
+  {
+    "path": "data/breast-hsp90beta-reynolds2025/processed/20261109/training_base/protein_features.tsv",
+    "bytes": 184886,
+    "sha256": "09d3cf48b5446ec46bb94bd1c41833f6f5a8cd7093e580b56c20d772242798ad"
+  },
+  {
+    "path": "outputs/weekly_report/worklog_assets/sun_mmc3_column_inventory_20261109.csv",
+    "bytes": 12947,
+    "sha256": "074c52fc3b4a7d07618f9577517607cd15217026888d6b6c014e87487c266265"
+  },
+  {
+    "path": "data/mmc3/mmc3.xlsx",
+    "bytes": 17494158,
+    "sha256": "fbbc32dfd1dbab07e394471662e021fd116b11068f3509dafa20aa83022fa446"
+  },
+  {
+    "path": "baseline/proteintalks/01_sample_info.xlsx",
+    "bytes": 691278,
+    "sha256": "01b2497c43c0de79621c383fe9686854a1c58e22b779837d76270190f58f2007"
+  },
+  {
+    "path": "reports/initial-state-audit-2026-11-20/ptds_matrix_sample_ids.csv",
+    "bytes": 109949,
+    "sha256": "c2a64230b8d7a48cf24c6d487d65941f88d5825d0a4c9b15dfe0df09c8e73b7c"
+  }
+]

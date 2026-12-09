@@ -1,0 +1,9 @@
+{
+  "dataset": "UniPert_MCF7_author_control",
+  "control_rows": 1,
+  "n_features": 978,
+  "minimum": -0.47056278586387634,
+  "maximum": 0.6298388838768005,
+  "treatment_type": "ctl_vehicle.cns",
+  "reason_not_added": "Single consensus control with author-processed signature scale, not established basal RNA abundance; adds no cell background."
+}

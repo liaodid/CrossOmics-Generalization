@@ -1,0 +1,81 @@
+{
+  "config": {
+    "cohort": "task1",
+    "seed": 20261121,
+    "n_conditions": 87,
+    "n_drug_groups": 26,
+    "split_counts": {
+      "train": 47,
+      "validation": 19,
+      "test": 21
+    },
+    "split_drugs": {
+      "test": 6,
+      "train": 14,
+      "validation": 6
+    },
+    "excluded_conditions_no_drug_features": 0,
+    "n_targets": 2000,
+    "n_control_state_features": 128,
+    "n_chemical_features": 1024,
+    "n_variable_design_features": 915,
+    "alpha": 1000.0,
+    "target_selection": "training-complete control and treated labels; top2000 delta variance; RNA positive>=10%",
+    "features": "train-selected control state + drug descriptor + log10dose + descriptor*log10dose; train zscore",
+    "splits": "chemical identity held out across all doses, cells, repetitions; 60/20/20 approximately",
+    "estimator": "ordinary residual Ridge with intercept; validation-selected alpha; no refit",
+    "baseline_mean": "training mean delta equal-weighted by drug; conditional baseline per cell with global fallback",
+    "evaluation": "observed treated/control mask; conditions macro-averaged within drug, then equal drugs",
+    "elapsed_seconds": 1.4
+  },
+  "test": {
+    "no_change": {
+      "n_drugs": 6,
+      "n_conditions": 21,
+      "macro_drug_delta_mse": 0.023045520983806165,
+      "macro_drug_delta_mae": 0.10679091976284205,
+      "median_drug_delta_pearson": null,
+      "mean_drug_delta_pearson": null,
+      "median_drug_absolute_pearson": 0.9732676143503913,
+      "n_drugs_with_defined_delta_pearson": 0,
+      "relative_mse_reduction_vs_no_change": 0.0,
+      "relative_mse_reduction_vs_mean_delta": -0.16286546705792304
+    },
+    "mean_delta": {
+      "n_drugs": 6,
+      "n_conditions": 21,
+      "macro_drug_delta_mse": 0.019817873723700707,
+      "macro_drug_delta_mae": 0.09817937976538277,
+      "median_drug_delta_pearson": 0.44032353185254614,
+      "mean_drug_delta_pearson": 0.420299090712352,
+      "median_drug_absolute_pearson": 0.977760273713947,
+      "n_drugs_with_defined_delta_pearson": 6,
+      "relative_mse_reduction_vs_no_change": 0.14005529588042254,
+      "relative_mse_reduction_vs_mean_delta": 0.0
+    },
+    "cell_mean_delta": {
+      "n_drugs": 6,
+      "n_conditions": 21,
+      "macro_drug_delta_mse": 0.019817873723700693,
+      "macro_drug_delta_mae": 0.09817937976538288,
+      "median_drug_delta_pearson": 0.4403235318525459,
+      "mean_drug_delta_pearson": 0.42029909071235183,
+      "median_drug_absolute_pearson": 0.9777602737139477,
+      "n_drugs_with_defined_delta_pearson": 6,
+      "relative_mse_reduction_vs_no_change": 0.1400552958804231,
+      "relative_mse_reduction_vs_mean_delta": 6.661338147750939e-16
+    },
+    "ridge": {
+      "n_drugs": 6,
+      "n_conditions": 21,
+      "macro_drug_delta_mse": 0.01812427199202481,
+      "macro_drug_delta_mae": 0.09378635662895062,
+      "median_drug_delta_pearson": 0.5004710264863887,
+      "mean_drug_delta_pearson": 0.5029807849052621,
+      "median_drug_absolute_pearson": 0.9798156774568274,
+      "n_drugs_with_defined_delta_pearson": 6,
+      "relative_mse_reduction_vs_no_change": 0.21354470550869564,
+      "relative_mse_reduction_vs_mean_delta": 0.08545829665119298
+    }
+  }
+}

@@ -1,0 +1,7 @@
+time_h,arm,raw_treated,raw_with_exact_control_pool,conditions_with_exact_control_pool,cells
+6,single,3162,3141,1382,18
+6,combo,1493,1493,635,17
+24,single,3131,3131,1380,18
+24,combo,1555,1555,628,17
+48,single,3090,3089,1340,18
+48,combo,1522,1522,620,17

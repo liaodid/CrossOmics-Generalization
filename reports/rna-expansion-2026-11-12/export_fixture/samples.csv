@@ -1,0 +1,3 @@
+﻿rna_id,cell_line,is_control,rna_drug,plate
+a,MCF7,False,a,p
+b,MCF7,True,DMSO,p

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "protocol": "controls_A_disjoint",
+  "cohort": "task1_lincs_i",
+  "seed": 20261120,
+  "input_alignment": true,
+  "drug_isolation": true,
+  "pool_isolation": null,
+  "models": {
+    "state": {
+      "saved_predictions_and_macro_metrics": true,
+      "validation_minimum": true
+    }
+  }
+}

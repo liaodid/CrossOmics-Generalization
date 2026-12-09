@@ -1,0 +1,88 @@
+{
+  "accession": "GSE186341",
+  "input_shape_genes_by_samples": [
+    25040,
+    184
+  ],
+  "output_shape_samples_by_genes": [
+    136,
+    25040
+  ],
+  "n_treated": 16,
+  "n_control_candidates": 120,
+  "n_control_pools": 2,
+  "n_cell_drug_pairs": 8,
+  "n_dose_specific_conditions": 8,
+  "n_unique_matched_protein_samples": 24,
+  "value_scale": "raw_counts",
+  "matched_cells": [
+    "HCC1143"
+  ],
+  "matched_drugs": [
+    "AFATINIB",
+    "BOSUTINIB",
+    "DASATINIB",
+    "LAPATINIB",
+    "NERATINIB",
+    "SORAFENIB",
+    "SUNITINIB",
+    "VANDETANIB"
+  ],
+  "n_all_zero_selected_samples": 0,
+  "original_header_duplicates": 149,
+  "coverage": [
+    {
+      "protein_dataset": "PTDS",
+      "common_cell_keys": "HCC1143",
+      "n_matched_cell_drug_pairs": 8,
+      "n_rna_treated_samples": 16,
+      "n_protein_treated_samples": 24,
+      "status": "matched"
+    },
+    {
+      "protein_dataset": "Sun_breast",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    },
+    {
+      "protein_dataset": "HepG2_Mississippi",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    },
+    {
+      "protein_dataset": "Basu_FDA",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    },
+    {
+      "protein_dataset": "HSP90beta",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    }
+  ],
+  "time_h": 24,
+  "dose_match_required": false,
+  "no_averaging": true,
+  "no_normalization": true,
+  "no_cross_omics_gene_mapping": true,
+  "no_same_sample_pairing": true,
+  "caveats": [
+    "Cross-study links are not paired biological specimens.",
+    "Controls are candidates; plate/batch pairing unresolved.",
+    "HCC1143 duplicate column names do not identify individual GEO accessions.",
+    "HCC1143 numeric doses retained; header does not encode units.",
+    "GSE99116 values already log2(RPKM+1); do not log-transform again."
+  ]
+}

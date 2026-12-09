@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "official_files_valid": 4,
+  "partial_file_deleted": true,
+  "paired_models": 923,
+  "eligible_models": 920,
+  "ptds_unique_overlap": 17,
+  "group_and_patient_leakage": false,
+  "training_label_imputation": false,
+  "metrics_checks": [
+    {
+      "split": "validation",
+      "n_models": 145,
+      "metrics_recomputed": true,
+      "model_predictions_recomputed": true
+    },
+    {
+      "split": "test",
+      "n_models": 181,
+      "metrics_recomputed": true,
+      "model_predictions_recomputed": true
+    },
+    {
+      "split": "ptds_holdout",
+      "n_models": 17,
+      "metrics_recomputed": true,
+      "model_predictions_recomputed": true
+    }
+  ],
+  "scope": "processed measurements; no FASTQ or raw MS reprocessing"
+}

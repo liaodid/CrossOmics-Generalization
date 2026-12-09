@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-13",
+  "dataset": "Tahoe-100M, old PTDS-aligned HS578T subset",
+  "original_generated_utc": "2026-10-16T10:03:17.566092+00:00",
+  "this_run_action": "audit old results only; new extraction was HepG2/C3A",
+  "drive_root_url": "https://drive.google.com/drive/folders/1Cvy-awnQLrq8GPadp38p65TksM_nU8lT",
+  "actual_drive_parts_relative_path": "parts_946c2dde4ebaa65b",
+  "audit_code_assumed_relative_path": "results/parts_946c2dde4ebaa65b",
+  "actual_drive_parts_folder_id": "1FI_qyR0ebARu847p5GvUB3Dar1XXeCor",
+  "finding": "Old audit used the wrong directory level. Parts and final matrix are present in Drive; 100 direct part entries were listed, not the full cloud collection.",
+  "local_parts_directory": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\tahoe-100m\\processed\\ptds-alignment\\parts_946c2dde4ebaa65b",
+  "local_part_files": 13232,
+  "local_shard_stems": 3308,
+  "local_final_matrix": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\tahoe-100m\\processed\\ptds-alignment\\pseudobulk_raw_counts.h5ad",
+  "local_matrix_sha256": "e6d46590c4686e1d9f53179bedbd119d850d416c416bda36cf2e30fc0fdb4d98",
+  "matrix_hash_matches_saved_notebook_audit": true,
+  "matrix_shape": [
+    119,
+    62710
+  ],
+  "selected_cells": 161217,
+  "drug_labels": 27,
+  "historical_completed_candidates": 3312,
+  "historical_zero_hit_checkpoints": 4,
+  "count_consistency": "3308 materialized shards + 4 zero-hit checkpoints = 3312 completed candidates",
+  "limitation": "This path investigation did not rehash every cloud part against every checkpoint. No data moved or re-extraction triggered."
+}

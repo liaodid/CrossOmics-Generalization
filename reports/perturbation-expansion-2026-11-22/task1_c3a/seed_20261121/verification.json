@@ -1,0 +1,33 @@
+{
+  "cohort": "task1_c3a",
+  "seed": 20261121,
+  "passed": true,
+  "ridge_equation_relative_residual": {
+    "ridge": 1.7711251405959747e-15,
+    "state_only_ridge": 1.8521254384924975e-15
+  },
+  "target_coverage": {
+    "validation": {
+      "fraction": 1.0,
+      "min_observed": 2000,
+      "max_observed": 2000
+    },
+    "test": {
+      "fraction": 1.0,
+      "min_observed": 2000,
+      "max_observed": 2000
+    }
+  },
+  "checks": [
+    "source rows",
+    "chemical identity and identical fingerprints in one split",
+    "train state median/scaling",
+    "source delta reconstruction",
+    "train complete targets",
+    "saved model predictions",
+    "normal equations and intercept",
+    "training mean baselines",
+    "masked errors and macro-group MSE",
+    "validation alpha choice"
+  ]
+}

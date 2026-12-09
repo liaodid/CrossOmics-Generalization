@@ -1,0 +1,9 @@
+{
+  "source_sha256": "0a5a1dac31b38e1d20e261b39b702062d11d36841d35fe82e3f90397ceffa08a",
+  "unique_model_ids": 1303,
+  "procan_rna_metadata_pairs": 935,
+  "ccle_same_sanger_rna_metadata_pairs": 323,
+  "shared_pairs": 290,
+  "union_pairs": 968,
+  "scope": "author metadata only; expression matrix QC not performed"
+}

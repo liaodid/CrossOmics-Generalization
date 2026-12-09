@@ -1,0 +1,182 @@
+{
+  "audit_date": "2026-11-20",
+  "scope": "Existing local matrices and saved complete-extraction metadata; no cloud matrix download, no training.",
+  "verified_same_biospecimen_pairs": 0,
+  "verified_raw_time0_RNA_protein_pairs": 0,
+  "cell_background_candidate_upper_bound": 12,
+  "same24h_cell_background_candidate_upper_bound": 11,
+  "local_same24h_cell_background_candidate_upper_bound": 8,
+  "ptds_same24h_backgrounds": [
+    "BT20",
+    "BT549",
+    "HCC1143",
+    "HCC1806",
+    "HS578T",
+    "MCF7",
+    "MDAMB231",
+    "T47D"
+  ],
+  "homogeneous_GSE99116_PTDS_backgrounds": [
+    "BT20",
+    "BT549",
+    "HCC1806",
+    "HS578T",
+    "MCF7",
+    "T47D"
+  ],
+  "homogeneous_LINCS_PTDS_backgrounds": [
+    "BT20",
+    "HS578T",
+    "MCF7",
+    "MDAMB231"
+  ],
+  "controls_by_dataset": [
+    {
+      "modality": "RNA",
+      "dataset": "GSE186341",
+      "n_records": 120
+    },
+    {
+      "modality": "RNA",
+      "dataset": "GSE51952",
+      "n_records": 33
+    },
+    {
+      "modality": "RNA",
+      "dataset": "GSE99116",
+      "n_records": 16
+    },
+    {
+      "modality": "RNA",
+      "dataset": "LINCS_GSE70138",
+      "n_records": 3198
+    },
+    {
+      "modality": "RNA",
+      "dataset": "LINCS_GSE92742",
+      "n_records": 3498
+    },
+    {
+      "modality": "RNA",
+      "dataset": "Tahoe_C3A",
+      "n_records": 28
+    },
+    {
+      "modality": "RNA",
+      "dataset": "Tahoe_HS578T",
+      "n_records": 28
+    },
+    {
+      "modality": "RNA",
+      "dataset": "Tahoe_c39_NCIH596",
+      "n_records": 31
+    },
+    {
+      "modality": "RNA",
+      "dataset": "sciPlex3_MCF7",
+      "n_records": 32
+    },
+    {
+      "modality": "protein",
+      "dataset": "Basu_FDA",
+      "n_records": 18
+    },
+    {
+      "modality": "protein",
+      "dataset": "HSP90beta",
+      "n_records": 15
+    },
+    {
+      "modality": "protein",
+      "dataset": "HepG2_Mississippi",
+      "n_records": 23
+    },
+    {
+      "modality": "protein",
+      "dataset": "PTDS",
+      "n_records": 1117
+    },
+    {
+      "modality": "protein",
+      "dataset": "Sun_breast",
+      "n_records": 32
+    }
+  ],
+  "numeric_checks": [
+    {
+      "dataset": "GSE99116",
+      "check": "control_full_vector_hashes",
+      "n_rows": 16,
+      "unique_vectors": 16,
+      "all_finite": true
+    },
+    {
+      "dataset": "GSE186341",
+      "check": "control_full_vector_hashes",
+      "n_rows": 120,
+      "unique_vectors": 120,
+      "all_finite": true
+    },
+    {
+      "dataset": "Tahoe_HS578T",
+      "check": "control_numeric_values",
+      "n_rows": 28,
+      "all_finite": true,
+      "zero_rows": 0
+    },
+    {
+      "dataset": "GSE51952",
+      "check": "archived_control_matrix",
+      "n_rows": 33,
+      "all_finite": true
+    },
+    {
+      "dataset": "sciPlex3_MCF7",
+      "check": "control_numeric_values",
+      "n_rows": 32,
+      "all_finite": true,
+      "zero_rows": 0
+    },
+    {
+      "dataset": "PTDS",
+      "check": "sample_header_join",
+      "metadata_control_rows": 1117,
+      "matrix_control_rows": 1116,
+      "raw_metadata_time0_rows": 0
+    },
+    {
+      "dataset": "HepG2_Mississippi",
+      "check": "control_numeric_values",
+      "n_rows": 23,
+      "all_finite": true,
+      "zero_rows": 0
+    },
+    {
+      "dataset": "Basu_FDA",
+      "check": "control_values",
+      "n_rows": 18,
+      "all_finite": true
+    }
+  ],
+  "author_t0_rows": 28,
+  "author_t0_cell_labels": 18,
+  "author_t0_unique_profiles": 28,
+  "old_unipert_control_exclusion": {
+    "dataset": "UniPert_MCF7_author_control",
+    "control_rows": 1,
+    "n_features": 978,
+    "minimum": -0.47056278586387634,
+    "maximum": 0.6298388838768005,
+    "treatment_type": "ctl_vehicle.cns",
+    "reason_not_added": "Single consensus control with author-processed signature scale, not established basal RNA abundance; adds no cell background."
+  },
+  "limitations": [
+    "Candidate backgrounds are not verified independent paired biological states.",
+    "No culture-condition or vehicle-concentration equivalence established between studies.",
+    "DMSO, water, untreated, and unspecified controls are not pooled.",
+    "Full PTDS intensity matrix is header-joined only; values and missingness need training QC.",
+    "LINCS and C3A full matrices not present in searched project data paths; saved metadata/manifest only.",
+    "No all-to-all replicate pairing is created. Extra assay sources do not increase biological background count.",
+    "Author processed t0 labels are not evidence for measured raw t0 samples."
+  ]
+}

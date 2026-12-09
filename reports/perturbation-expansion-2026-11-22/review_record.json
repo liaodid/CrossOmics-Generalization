@@ -1,0 +1,131 @@
+{
+  "reviewed_at": "2026-11-22",
+  "scope": "Read-only independent review of current expansion implementation, source matching metadata, prepared chemistry groups and existing HepG2 results. No new training or source downloads.",
+  "status": "passed_no_unresolved_important_or_blocking_issues",
+  "unresolved_findings": [],
+  "resolved_findings": [
+    {
+      "priority": "important",
+      "file": "script/prepare_expansion_lincs.py",
+      "issue": "InChIKey split groups could place identical achiral Morgan fingerprints across train, validation and test.",
+      "before": {
+        "lincs_i_structure_groups": 6756,
+        "fingerprint_groups": 6744,
+        "affected_labels_across_three_seeds": [
+          13,
+          13,
+          10
+        ]
+      },
+      "resolution": "Saved chemical_ids now equal SHA256 of all 1024 uint8 fingerprint bytes; full InChIKey retained separately. Independently recomputed IDs and all three splits for both LINCS phases: zero cross-split identical fingerprints."
+    }
+  ],
+  "independent_checks_performed": [
+    "Both shared Ridge unit tests passed against independently centered normal equations, covering primal, dual, intercept, selected rows and constant design.",
+    "Recomputed every HepG2 selected target and state feature independently for seeds 20261120/21/22. Target and state index arrays matched exactly.",
+    "Checked all 957 HepG2 conditions against raw h5ad observation metadata: exact treatment drug/batch, exact same-batch Control membership, correct counts, 12 used pools.",
+    "Checked all six HSP90 conditions against original sample metadata: same-cell/time vehicle pools, treatment dose, five biological replicates per treatment/control.",
+    "Expanded every LINCS aggregated source_samples field and joined source metadata: all 71131/50975 retained instances are trt_cp, explicit um and positive, and exactly match output doses; no mixed units.",
+    "Recomputed complete fingerprint SHA256 groups and all three split assignments: C3A 377 labels/353 groups; HepG2 160/155; LINCS-I 6756/6744; LINCS-II 1723/1723. No identical fingerprints cross splits after repair."
+  ],
+  "hepg2_counts": {
+    "conditions": 957,
+    "drug_labels": 160,
+    "fingerprint_groups": 155,
+    "features": 8630,
+    "complete_targets_all_rows": 2253,
+    "seeds": [
+      20261120,
+      20261121,
+      20261122
+    ],
+    "train_rows": [
+      563,
+      580,
+      573
+    ],
+    "train_complete_targets": [
+      2300,
+      2645,
+      2685
+    ],
+    "selected_targets": [
+      2000,
+      2000,
+      2000
+    ],
+    "selected_state_features": [
+      128,
+      128,
+      128
+    ]
+  },
+  "preparation_and_saved_verification_inspected": [
+    "C3A source hashes, metadata axis, raw-count normalization and exact same-cell/plate/time DMSO matching; all 1288 output conditions reconstructed by preparer verifier with zero maximum difference.",
+    "HepG2 source-log/missingness logic and observed replicate aggregation; existing three-seed independent verification reports pass masked metric reconstruction and Ridge normal-equation residuals near 1e-15.",
+    "HSP90 masks restored from observed_mask; no invented chemistry for two unresolved compounds.",
+    "LINCS source hashes, unchanged Level3 scale, solvent-specific matching, untreated-control exclusion, homogeneous uM filtering and post-repair full fingerprint grouping."
+  ],
+  "limitations_to_report": [
+    "Separate source cohorts and changed test sets do not establish a causal expansion benefit.",
+    "HepG2 control RNA/protein state is time-matched vehicle, not a measured 0h state; dose/time are study-level metadata.",
+    "LINCS-II detection plate does not certify culture-batch matching; treatment solvent is inferred from sole vehicle on matched plate.",
+    "HSP90 has no verified machine-readable structures and is not model-ready; no standalone three-way unseen-drug fit was expected.",
+    "This review does not assert completion of LINCS model runs; runner implementation and prepared inputs were reviewed."
+  ],
+  "reviewed_file_sha256": {
+    "script/expansion_ridge.py": "c250e3cf609dd8bb401425ac41bda4052fd3527aace14397a8d168b9541dacab",
+    "script/run_expansion_baseline.py": "f0f019ce7c63ac53939ff223c862f8a68773301a306adbdc704c91c45cb1988e",
+    "script/verify_expansion_baseline.py": "393523ff87992335e71d4c273b052efab8b9b2377beb0a4a8eb0da5dcd200c61",
+    "script/prepare_expansion_protein.py": "e3c92b30ffbd82f59f43f2cbb2dccb07c6137dfbc6460833e24698bcaf13791c",
+    "script/prepare_expansion_c3a.py": "516eaaea4750aeb001ecce4af5c7465c04c38cd5f7fbe8c616e87bad41ed1606",
+    "script/prepare_expansion_lincs.py": "f4f35460080ab49ef627598b3c075c2e3122ac4f97e3744bc693606158eaeeab",
+    "script/test_expansion_ridge.py": "ef9df55a549e0be3c7297e5290fe96a89656f172c99fd224553ab9d0022541af",
+    "script/update_expansion_worklog.py": "8f185e4a377129ea5ce32a47037dafd3e9ef645936351099fdb463339a3e189d"
+  },
+  "followup_review": {
+    "scope": "Verifier feature cache and unique-hash optimization; runner progress logging and uncompressed prediction archives; draft weekly appendix. No model training, large prediction-array reads or worklog execution.",
+    "accepted_code_changes": [
+      "Loading f[features] once preserves the same NumPy data and dtype. Per-fingerprint hashes reused by feature-row index are identical to prior per-sample NPZ reads; feature assembly uses the same cached rows without mutation.",
+      "Runner changes only add progress output and replace compressed prediction NPZ writes with uncompressed NPZ; keys, arrays, predictions, scoring and fitting are unchanged."
+    ],
+    "small_in_memory_regression_checks_passed": [
+      "Compared compressed/uncompressed NPZ members using numeric arrays including NaN and Unicode sample IDs: identical keys and array values.",
+      "Compared original repeated NPZ reads versus cached feature-row hashes under repeated and reordered row indices: hashes identical."
+    ],
+    "worklog_draft_assessment": "Final section 6.12 checked after all twelve verification manifests passed; saved content exactly matches the current script output reconstructed in memory.",
+    "independently_checked_counts": {
+      "c3a_structure_identities": 354,
+      "c3a_control_pools": 14,
+      "c3a_control_wells": 28,
+      "c3a_source_treated_wells": 1296,
+      "lincs_i_used_controls": 3057,
+      "lincs_i_used_control_pools": 214,
+      "lincs_ii_used_controls": 3198,
+      "lincs_ii_used_control_pools": 146,
+      "lincs_nominal_conditions_within_sources_sum": 32664,
+      "lincs_nominal_conditions_cross_source_union": 31219,
+      "lincs_fingerprint_union": 7456,
+      "hsp90_restored_missing_placeholders": 111519
+    },
+    "nonblocking_editorial_recommendation": "State explicitly that full Ridge is worse than state-only Ridge in all three seeds for both LINCS phases (I: 7.73-8.22% worse; II: 3.77-3.92% worse), in addition to the existing C3A/HepG2 discussion.",
+    "did_not_execute_worklog": true,
+    "unresolved_important_or_blocking_issues": [],
+    "nonblocking_editorial_recommendation_resolved": true
+  },
+  "final_document_review": {
+    "passed": true,
+    "all_12_per_run_verifications_read_and_passed": true,
+    "section_number": "6.12",
+    "existing_section_6_11_present": true,
+    "new_section_6_12_occurrences": 1,
+    "endpoint_control_vs_0h_distinction_present": true,
+    "LINCS_state_only_ablation_limitation_present": true,
+    "saved_section_exactly_matches_current_script_rendered_in_memory": true,
+    "all_five_RNA_cohort_fingerprint_union_independently_recomputed": 7583,
+    "saved_document_sha256": "44f5d7a9f89502af2fea6a2814318fa58b1a545bd17a1acd9181abfa6d79aebd",
+    "saved_document_bytes": 123314,
+    "did_not_write_weekly_document_or_rerun_training": true,
+    "conclusion": "Current final code and saved section 6.12 accepted. No unresolved important or blocking review findings."
+  }
+}

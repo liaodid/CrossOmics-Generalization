@@ -1,0 +1,73 @@
+{
+  "cohort": "task1_lincs_ii",
+  "seed": 20261120,
+  "protocol": "original",
+  "n_targets": 978,
+  "n_state": 128,
+  "n_design": 2177,
+  "counts": {
+    "train": 28420,
+    "validation": 10412,
+    "test": 10272
+  },
+  "test_train_pool_overlap": 1.0,
+  "models": {
+    "no_change": {
+      "mse": 0.5178513934202928,
+      "mae": 0.3953467997655505,
+      "delta_pearson_median": null
+    },
+    "cell_mean": {
+      "mse": 0.5139562503618006,
+      "mae": 0.3971676622707753,
+      "delta_pearson_median": 0.03656404032356261
+    },
+    "pool_mean": {
+      "mse": 0.4964897113385611,
+      "mae": 0.3943063872105128,
+      "delta_pearson_median": 0.20330093799499063
+    },
+    "state": {
+      "mse": 0.4953825321615309,
+      "mae": 0.3899841626236342,
+      "delta_pearson_median": 0.20388974802536478,
+      "validation_mse": 0.5396789846961227,
+      "state_alpha": 1.0,
+      "drug_alpha": null
+    },
+    "block": {
+      "mse": 0.49462187841510113,
+      "mae": 0.389608378899563,
+      "delta_pearson_median": 0.20593166809524718,
+      "validation_mse": 0.5380800621592117,
+      "state_alpha": 1.0,
+      "drug_alpha": 1000000.0
+    },
+    "ordinary": {
+      "mse": 0.5140680073899968,
+      "mae": 0.40057510245101235,
+      "delta_pearson_median": 0.05267017623371387,
+      "validation_mse": 0.5576948676555274,
+      "state_alpha": 100000.0,
+      "drug_alpha": 100000.0
+    }
+  },
+  "verification": {
+    "state": {
+      "passed": true,
+      "normal_equation_relative_residual": 5.13754361629112e-14,
+      "validation_reconstructed": 0.539678984696122
+    },
+    "block": {
+      "passed": true,
+      "normal_equation_relative_residual": 2.3587200121946397e-14,
+      "validation_reconstructed": 0.5380800621592116
+    },
+    "ordinary": {
+      "passed": true,
+      "normal_equation_relative_residual": 1.9023950906550405e-15,
+      "validation_reconstructed": 0.5576948676555274
+    }
+  },
+  "elapsed_seconds": 53.33
+}

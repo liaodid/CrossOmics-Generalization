@@ -1,0 +1,448 @@
+{
+  "date": "2026-11-22",
+  "scope": "Existing local MS protein only; no downloads/training/source changes.",
+  "baseline": {
+    "conditions": 1380,
+    "raw_treated": 3131,
+    "control_measurements": 284,
+    "control_pools": 27,
+    "drug_labels": 63,
+    "fingerprint_groups": 62,
+    "cell_labels": [
+      "BT20",
+      "BT549",
+      "DU4475",
+      "HCC1143",
+      "HCC1187",
+      "HCC1395",
+      "HCC1806",
+      "HCC1937",
+      "HCC38",
+      "HCC70",
+      "HS578T",
+      "MCF7",
+      "MDA-MB-231",
+      "MDA-MB-436",
+      "MDA-MB-453",
+      "MDA-MB-453(ATCC)",
+      "MDA-MB-468",
+      "T47D"
+    ],
+    "feature_rows": 5585,
+    "cell_drug_pairs": 1111,
+    "conditions_without_instrument": 1111,
+    "dose_values": [
+      10.0
+    ],
+    "conditions_definition": "cell + drug ID + source numeric dose + 24 h + instrument + arm/control pool"
+  },
+  "HepG2": {
+    "shape": [
+      1232,
+      8630
+    ],
+    "zero_values": 1126557,
+    "zero_fraction": 0.10595749123414246,
+    "nonfinite": 0,
+    "minimum": 0.0,
+    "maximum": 52510300000.0,
+    "layer_names": [],
+    "uns_keys": [],
+    "sample_type_counts": {
+      "Drug": 1030,
+      "QC": 155,
+      "DFO": 24,
+      "Control": 23
+    },
+    "named_treated_measurements": 1029,
+    "drug_labels": 172,
+    "replicate_count_distribution": {
+      "6": 169,
+      "5": 3
+    },
+    "unknown_drug_rows": [
+      "Blue5_F12"
+    ],
+    "control_measurements": 23,
+    "control_pools": 12,
+    "strictly_same_batch_control_conditions": 160,
+    "strictly_same_batch_control_measurements": 957,
+    "no_same_batch_control_drugs": [
+      "Ambroxol",
+      "Azelastine (hydrochloride)",
+      "Cabazitaxel",
+      "Cobicistat",
+      "Efavirenz",
+      "Latrepirdine (dihydrochloride)",
+      "Liranaftate",
+      "Oteseconazole",
+      "Paritaprevir",
+      "Pergolide (mesylate)",
+      "Remdesivir",
+      "Saquinavir (mesylate)"
+    ],
+    "details_exact_name_coverage": 161,
+    "missing_structure_labels": [
+      "Ambroxol",
+      "Azelastine (hydrochloride)",
+      "Cabazitaxel",
+      "Cobicistat",
+      "Efavirenz",
+      "Latrepirdine (dihydrochloride)",
+      "Liranaftate",
+      "Oteseconazole",
+      "Paritaprevir",
+      "Remdesivir",
+      "Saquinavir (mesylate)"
+    ],
+    "cell": "HepG2",
+    "time_h": 24,
+    "dose_uM": 10,
+    "timing_dose_provenance": "study-level local robotic-proteomics.pdf Methods pp16-17, not obs columns",
+    "missingness": "No explicit observed mask/layers in h5ad; 10.6% entries are zero. Preserve zero-as-missing/intensity validity audit before normalization; finite does not imply observed.",
+    "replicate_provenance": "study states six biological replicates; obs contains batch/drug/sample_type but no independent biological replicate identifier"
+  },
+  "Basu_FDA": {
+    "matrix_shape": [
+      96,
+      3331
+    ],
+    "drug_labels": 78,
+    "conditions": 78,
+    "treated_rows": 78,
+    "control_rows": 18,
+    "all_numeric_finite": true,
+    "control_pools_ms_batch": {
+      "20210303": 10,
+      "20210302": 8
+    },
+    "treated_with_same_ms_batch_control": 78,
+    "cell": "HepG2 C3a",
+    "time_h": 24,
+    "dose_uM": 10,
+    "timing_dose_provenance": "study-level degrader-proteomics.pdf Methods p13; not sample-table columns",
+    "missingness": "Author filtered/imputed/transformed/batch-corrected summarized matrix. No original observation mask local. Exclude from strictly observed-label primary scoring until recovered, or separate processed-label cohort.",
+    "biological_replicates": "One released row per drug; no claim of three replicates. Source precursor aggregation is not proof of repeated independent samples."
+  },
+  "HSP90beta": {
+    "biological_samples": 45,
+    "treated_biological_samples": 30,
+    "control_biological_samples": 15,
+    "conditions": 6,
+    "drug_labels": 2,
+    "cells": [
+      "MCF-10A",
+      "MDA-MB-231",
+      "MDA-MB-468"
+    ],
+    "technical_runs": 135,
+    "treated_technical_runs": 90,
+    "control_pools": 3,
+    "feature_rows": 8781,
+    "array_keys": [
+      "X",
+      "observed_mask",
+      "n_technical_observed",
+      "sample_ids",
+      "protein_ids"
+    ],
+    "time_h": 24,
+    "observed_mask_matches_positive_support": true,
+    "masked_zero_placeholder_values": 111519,
+    "structure_status": "NDNB1/NDNB1182 names and depicted structures in source paper; no model-ready SMILES/features established by sample metadata.",
+    "missingness": "Explicit observed mask matches technical support. NPZ X stores zero at 111519 missing positions: loss/evaluation must use mask, never treat finite zero as observed. TSV retains missingness. Local modified-sequence filter is proxy for paper precursor filter."
+  },
+  "Sun_24h": {
+    "workbook_shape_including_header": [
+      5624,
+      447
+    ],
+    "measurement_columns": 444,
+    "time_counts": {
+      "0": 32,
+      "4": 83,
+      "12": 81,
+      "24": 83,
+      "48": 81,
+      "72": 84
+    },
+    "treated_24h_measurements": 83,
+    "treated_24h_canonical_replicates": 81,
+    "conditions_24h": 27,
+    "t0_measurements": 32,
+    "t0_canonical_replicates": 27,
+    "drug_labels": [
+      "Everolimus",
+      "Lapatinib",
+      "MK-2206"
+    ],
+    "cells": [
+      "BT549",
+      "HS578T",
+      "M231",
+      "M468",
+      "MCF7",
+      "MX1",
+      "SKBR3",
+      "T47D",
+      "ZR75"
+    ],
+    "new_cells_vs_PTDS": [
+      "SKBR3",
+      "ZR75",
+      "MX1"
+    ],
+    "dose_status": "Not encoded in source column names; do not infer 10 uM from another study.",
+    "control_status": "Only t0 CTRL columns; separate true-baseline protocol, no matched 24h vehicle cohort.",
+    "repeat_status": "Suffixes _rep/_extra/_add are repeated measurements; do not count as extra independent conditions."
+  },
+  "diversity": {
+    "explicit_alias_groups": [
+      [
+        "Abemaciclib",
+        "Abemaciclib (methanesulfonate)"
+      ],
+      [
+        "Neratinib Maleate",
+        "Neratinib"
+      ],
+      [
+        "Lapatinib Ditosylate Hydrate",
+        "Lapatinib (ditosylate)",
+        "Lapatinib"
+      ],
+      [
+        "Erlotinib Hydrochloride",
+        "Erlotinib (Hydrochloride)"
+      ],
+      [
+        "Epirubicin Hydrochloride",
+        "Epirubicin HCl"
+      ],
+      [
+        "5-Fluorouracil",
+        "Fluorouracil (5-Fluoracil, 5-FU)"
+      ],
+      [
+        "Raloxifene Hydrochloride",
+        "Raloxifene HCl"
+      ],
+      [
+        "Everolimus",
+        "Everolimus (RAD001)"
+      ],
+      [
+        "Doxorubicin Hydrochloride",
+        "Doxorubicin (Adriamycin) HCl"
+      ],
+      [
+        "Rocuronium (Bromide)",
+        "Rocuronium Bromide"
+      ],
+      [
+        "Vecuronium (bromide)",
+        "Vecuronium Bromide"
+      ]
+    ],
+    "sequential": [
+      {
+        "source": "HepG2_all",
+        "drug_label_groups": 172,
+        "new_vs_PTDS": 167,
+        "new_after_previous_sources": 167,
+        "shared_with_PTDS": [
+          "abemaciclib",
+          "erlotinib hydrochloride",
+          "lapatinib ditosylate hydrate",
+          "neratinib maleate",
+          "tucatinib"
+        ]
+      },
+      {
+        "source": "Basu_FDA",
+        "drug_label_groups": 78,
+        "new_vs_PTDS": 71,
+        "new_after_previous_sources": 67,
+        "shared_with_PTDS": [
+          "5-fluorouracil",
+          "doxorubicin hydrochloride",
+          "epirubicin hydrochloride",
+          "everolimus",
+          "fulvestrant",
+          "methotrexate",
+          "raloxifene hydrochloride"
+        ]
+      },
+      {
+        "source": "HSP90beta",
+        "drug_label_groups": 2,
+        "new_vs_PTDS": 2,
+        "new_after_previous_sources": 2,
+        "shared_with_PTDS": []
+      },
+      {
+        "source": "Sun_24h",
+        "drug_label_groups": 3,
+        "new_vs_PTDS": 1,
+        "new_after_previous_sources": 1,
+        "shared_with_PTDS": [
+          "everolimus",
+          "lapatinib ditosylate hydrate"
+        ]
+      }
+    ],
+    "primary_candidate_excluding_Basu_union_drug_name_groups": 220,
+    "same_batch_main_union_drug_name_groups": 287,
+    "all_main_union_drug_name_groups": 299,
+    "including_Sun_union_drug_name_groups": 300,
+    "hepg2_basu_overlap": [
+      "amisulpride",
+      "prilocaine",
+      "rocuronium (bromide)",
+      "vecuronium (bromide)"
+    ],
+    "main_cells_after_expansion": 21,
+    "cells_after_Sun": 24,
+    "warning": "Name/parent-salt groups, not validated unique molecular structures. PTDS 62 identical-fingerprint groups are also not chemical identity. Lipoic acid vs racemic alpha-lipoic acid and Masoprocol vs unspecified NDGA retain distinct CAS/stereochemistry."
+  },
+  "optional_PTDS_metadata_only": [
+    {
+      "time_h": 6,
+      "arm": "single",
+      "raw_treated": 3162,
+      "raw_with_exact_control_pool": 3141,
+      "conditions_with_exact_control_pool": 1382,
+      "cells": 18
+    },
+    {
+      "time_h": 6,
+      "arm": "combo",
+      "raw_treated": 1493,
+      "raw_with_exact_control_pool": 1493,
+      "conditions_with_exact_control_pool": 635,
+      "cells": 17
+    },
+    {
+      "time_h": 24,
+      "arm": "single",
+      "raw_treated": 3131,
+      "raw_with_exact_control_pool": 3131,
+      "conditions_with_exact_control_pool": 1380,
+      "cells": 18
+    },
+    {
+      "time_h": 24,
+      "arm": "combo",
+      "raw_treated": 1555,
+      "raw_with_exact_control_pool": 1555,
+      "conditions_with_exact_control_pool": 628,
+      "cells": 17
+    },
+    {
+      "time_h": 48,
+      "arm": "single",
+      "raw_treated": 3090,
+      "raw_with_exact_control_pool": 3089,
+      "conditions_with_exact_control_pool": 1340,
+      "cells": 18
+    },
+    {
+      "time_h": 48,
+      "arm": "combo",
+      "raw_treated": 1522,
+      "raw_with_exact_control_pool": 1522,
+      "conditions_with_exact_control_pool": 620,
+      "cells": 17
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "PTDS + HSP90 biological-repeat aggregation",
+      "conditions": 1386,
+      "new_conditions": 6,
+      "percent_increase": 0.43478260869565216,
+      "note": "Smallest curated observation-mask extension; NDNB chemistry features still needed."
+    },
+    {
+      "name": "PTDS + HepG2 same-batch control + HSP90",
+      "conditions": 1546,
+      "new_conditions": 166,
+      "percent_increase": 12.028985507246377,
+      "nominal_conditions_without_PTDS_instrument_strata": 1277,
+      "nominal_baseline": 1111,
+      "normalized_name_groups": 220,
+      "culture_labels": 20,
+      "source_treated_rows_plus_PTDS_replicates": 4118,
+      "note": "HepG2 intensity zero/observed mask and chemical-feature harmonization pending."
+    },
+    {
+      "name": "Add separately labelled Basu processed cohort",
+      "conditions": 1624,
+      "new_conditions": 244,
+      "percent_increase": 17.681159420289855,
+      "nominal_conditions_without_PTDS_instrument_strata": 1355,
+      "nominal_baseline": 1111,
+      "source_treated_rows_plus_PTDS_replicates": 4196,
+      "note": "78 Basu rows are already processed/imputed. Total is cohort-condition count, not count of independently observed protein targets."
+    },
+    {
+      "name": "After resolving HepG2 RedMix control provenance",
+      "conditions": 1636,
+      "new_conditions": 256,
+      "percent_increase": 18.55072463768116,
+      "nominal_conditions_without_PTDS_instrument_strata": 1367,
+      "nominal_baseline": 1111,
+      "source_treated_rows_plus_PTDS_replicates": 4268,
+      "note": "Adds 12 RedMix conditions; currently no matching batch controls."
+    },
+    {
+      "name": "Plus separate Sun t0-baseline cohort",
+      "conditions": 1663,
+      "new_conditions": 283,
+      "percent_increase": 20.507246376811594,
+      "source_treated_rows_plus_PTDS_replicates": 4351,
+      "note": "Includes 27 different-control-protocol conditions, 83 measured columns/81 canonical biological replicate IDs. Do not label all 1663 time-matched vehicle conditions."
+    }
+  ],
+  "counting_rule": "Conditions aggregate biological/technical repeated measurements at same study/cell/drug/dose/time, retaining PTDS instrument/control keys. Study-specific conditions are distinct supervision records but not automatically unique biological perturbations. Avoid replicate leakage across evaluation splits.",
+  "nominal_condition_audit": {
+    "PTDS_without_machine_strata": 1111,
+    "primary_candidates_excluding_Basu_nominal_conditions": 1277,
+    "primary_candidates_excluding_Basu_model_rows": 1546,
+    "main_same_batch_nominal_conditions": 1355,
+    "main_same_batch_model_rows": 1624,
+    "main_after_RedMix_resolution_nominal_conditions": 1367,
+    "main_after_RedMix_resolution_model_rows": 1636,
+    "basis": "1111 PTDS nominal conditions +160/172 HepG2 +78 HepG2 C3a +6 HSP90. HepG2/C3a are absent in PTDS; HSP90 drugs are absent in PTDS and liver cohorts, so these new nominal conditions do not duplicate the baseline or each other.",
+    "Sun_caveat": "27 Sun study conditions have t0 controls and unencoded dose; several cell/drug/time tuples overlap PTDS. Do not add 27 to a globally unique biological-condition total without resolving dose and protocol."
+  },
+  "recommended_tiers": {
+    "priority_candidates": {
+      "sources": [
+        "PTDS",
+        "HepG2_same_batch_control",
+        "HSP90beta"
+      ],
+      "model_rows": 1546,
+      "nominal_conditions": 1277,
+      "normalized_name_groups": 220,
+      "culture_labels": 20,
+      "status": "Candidate expansion, not already unified/train-ready: establish HepG2 zero/missing semantics and replicate/control alignment; harmonize chemical features and protein IDs; preserve all observed masks."
+    },
+    "separate_author_processed_Basu_cohort": {
+      "additional_rows": 78,
+      "total_resource_rows": 1624,
+      "total_nominal_conditions": 1355,
+      "normalized_name_groups": 287,
+      "culture_labels": 21,
+      "status": "Basu original observed labels unavailable. Use as separate processed-label cohort; do not treat all published values as observed primary test labels."
+    },
+    "broader_upper_bounds": {
+      "RedMix_pending_rows": 12,
+      "Sun_different_protocol_rows": 27,
+      "combined_resource_rows": 1663,
+      "normalized_name_groups": 300,
+      "culture_labels": 24
+    }
+  }
+}

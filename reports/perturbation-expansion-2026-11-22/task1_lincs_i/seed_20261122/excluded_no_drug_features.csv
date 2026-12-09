@@ -1,0 +1,1 @@
+sample_id,cell,drug,chemical_id,dose,dose_unit,time_h,control_pool,n_replicates,batch,solvent,solvent_assignment_source,plate_basis,n_control_replicates,source_samples,source_pert_ids,source_drug_labels,source,replicate_count_basis,structure_inchikey,fingerprint_split_group

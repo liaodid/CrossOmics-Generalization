@@ -1,0 +1,83 @@
+{
+  "config": {
+    "cohort": "task3",
+    "seed": 20261120,
+    "n_conditions": 1380,
+    "n_drug_groups": 62,
+    "split_counts": {
+      "train": 818,
+      "validation": 288,
+      "test": 274
+    },
+    "split_drugs": {
+      "test": 13,
+      "train": 36,
+      "validation": 13
+    },
+    "excluded_conditions_no_drug_features": 0,
+    "n_targets": 331,
+    "n_control_state_features": 128,
+    "n_chemical_features": 881,
+    "n_variable_design_features": 1076,
+    "alpha": 100.0,
+    "excluded_known_bovine_features": 8,
+    "species_filter": "PTDS: exclude known ENSBTAP bovine rows from inputs and targets; not a comprehensive species audit",
+    "target_selection": "training-complete control and treated labels; top2000 delta variance; RNA positive>=10%",
+    "features": "train-selected control state + drug descriptor + log10dose + descriptor*log10dose; train zscore",
+    "splits": "chemical identity held out across all doses, cells, repetitions; 60/20/20 approximately",
+    "estimator": "ordinary residual Ridge with intercept; validation-selected alpha; no refit",
+    "baseline_mean": "training mean delta equal-weighted by drug; conditional baseline per cell with global fallback",
+    "evaluation": "observed treated/control mask; conditions macro-averaged within drug, then equal drugs",
+    "elapsed_seconds": 2.8
+  },
+  "test": {
+    "no_change": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.2775805879919631,
+      "macro_drug_delta_mae": 0.334226018126268,
+      "median_drug_delta_pearson": null,
+      "mean_drug_delta_pearson": null,
+      "median_drug_absolute_pearson": 0.9573855869610911,
+      "n_drugs_with_defined_delta_pearson": 0,
+      "relative_mse_reduction_vs_no_change": 0.0,
+      "relative_mse_reduction_vs_mean_delta": -0.06790827368322616
+    },
+    "mean_delta": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.2599292418950786,
+      "macro_drug_delta_mae": 0.33392597373509353,
+      "median_drug_delta_pearson": 0.17189760889448877,
+      "mean_drug_delta_pearson": 0.21068579525909453,
+      "median_drug_absolute_pearson": 0.9622256494215607,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.06358998741437771,
+      "relative_mse_reduction_vs_mean_delta": 0.0
+    },
+    "cell_mean_delta": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.11305428754723446,
+      "macro_drug_delta_mae": 0.20884380827353574,
+      "median_drug_delta_pearson": 0.657301454246999,
+      "mean_drug_delta_pearson": 0.6470896521335738,
+      "median_drug_absolute_pearson": 0.9837422206495517,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.5927154403516584,
+      "relative_mse_reduction_vs_mean_delta": 0.5650574490081064
+    },
+    "ridge": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.089004558101166,
+      "macro_drug_delta_mae": 0.18334007233141478,
+      "median_drug_delta_pearson": 0.6660073295413858,
+      "mean_drug_delta_pearson": 0.6705159574211581,
+      "median_drug_absolute_pearson": 0.9858129685979813,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.67935597101717,
+      "relative_mse_reduction_vs_mean_delta": 0.6575815885421117
+    }
+  }
+}

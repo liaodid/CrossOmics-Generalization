@@ -1,0 +1,45 @@
+{
+  "protein_models": 948,
+  "rna_models": 1898,
+  "paired_models": 923,
+  "rna_features": 41145,
+  "protein_features": 8453,
+  "numeric_qc_pass": 922,
+  "eligible_models": 920,
+  "eligible_groups": 920,
+  "rna_source_counts": {
+    "Broad": 534,
+    "Sanger": 389
+  },
+  "eligible_rna_source_counts": {
+    "Broad": 534,
+    "Sanger": 386
+  },
+  "excluded_model_treatment": {
+    "Transformed (EBV)": 2
+  },
+  "ptds_labels": 19,
+  "ptds_unique_matched_models": 17,
+  "ptds_paired_unique_models": 17,
+  "ptds_eligible_unique_models": 17,
+  "x_bytes": 151907340,
+  "y_bytes": 31208476,
+  "rna_range": [
+    0.0,
+    18.39550018310547
+  ],
+  "protein_range": [
+    -5.444587707519531,
+    15.652688980102539
+  ],
+  "protein_sample_coverage_quantiles": [
+    2517.0,
+    4960.0,
+    5217.0,
+    5474.0,
+    6226.0
+  ],
+  "pairing_level": "cell-line identity across assays; not same biospecimen",
+  "sample_qc": ">=2000 measured proteins; >=5000 positive RNA genes; >=10000 finite RNA genes; no infinity",
+  "treatment_rule": "exclude nonempty known model_treatment; Unknown retained, no induced assay perturbation"
+}

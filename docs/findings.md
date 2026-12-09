@@ -170,3 +170,45 @@ MCF7 已确认在 PTDS 里，是第二个候选。按化学结构核对 MCF7 两
 | D | 先在转录组上预训练，再在蛋白组上微调 | 迁移学习变体 |
 
 只有当 C 或 D 稳定优于 B、且 B 优于 A 时，“联合训练提升泛化性”的结论才成立。
+
+
+## 2026-11-12：两个已下载 GEO 矩阵的 24 h 条件提取
+
+用户确认规则为同细胞系、同药物身份、双侧 24 h，剂量不要求相同。已制成两份独立 Colab notebook，见 `colab/README.md`；只读原始矩阵，未运行训练，尚未访问个人 Google Drive。
+
+- GSE186341/HCC1143：源矩阵 25,040 基因 × 184 列；提取 16 处理列（8 药）和 120 对照候选（60 DMSO、60 UNTREATED），对应 PTDS 24 个单药样本。原列名大量重复，使用列位置生成唯一 ID，未平均或丢弃。GEO 元数据能核对条件，但无法仅按重复标题确认每列 GSM/批次；控制池仍须复核。保留原始 counts。
+- GSE99116：源矩阵 49,885 基因 × 120 列；提取 BT20、BT549、HCC1806、HS578T、MCF7、T47D 的 Abemaciclib/Ribociclib，33 处理＋7 对照候选，对应 PTDS 33 个单药样本。60 个 6 h 样本全部排除。GEO 样本 data_processing 明确原文件已做 log2(RPKM+1)，不能当作未变换 RPKM 或再次取 log。
+- 五蛋白组均检查：只有 PTDS 有这些 RNA 文件中的同细胞、同药、24 h 处理交集；不代表其他转录组资源无覆盖。Sun 在部分细胞重叠但没有 CDK4/6 药物交集，HepG2/Basu/HSP90β 没有本轮同细胞匹配。
+- 相关 8 个盐型通过 PubChem 精确母体 CID 核实，证据随 notebook 内嵌；不按机制或模糊药名配对。未要求剂量相等，不据此宣称两侧药效可互换。
+- 已运行实际 notebook 的提取与导出代码，本地逐值核对 CSV/NPZ/H5AD 与源矩阵、样本顺序、基因顺序、重复列及时间筛选；Google Drive 复制流程仅本地模拟。结果和验证记录：`reports/rna24h-proteome-alignment-2026-11-12/`。
+
+来源：GEO [GSE186341](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186341)、[GSE99116](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE99116) 的官方 SOFT 元数据；本地五个蛋白组样本清单；PubChem PUG REST。来源文件及哈希见 `colab/assets/geo24h_20261112/source_manifest.json`。本轮提取是跨研究条件联系，不是相同生物学样本的一一配对；未做跨组学基因映射或对照差值。
+
+## 2026-11-12：LINCS、sci-Plex3、Tahoe 扩充 notebook
+
+新增三份自包含 Colab notebook，清单与运行方式见 `colab/README.md`。默认扩充同细胞系全部 24 h 单药和对照，并单独标记与五个蛋白组的同细胞、同药条件；剂量不要求一致。数据尚未在用户 Drive 全量提取，以下数量为真实元数据或明确标注的局部验证。
+
+- LINCS 两期 Level 3：当前目标细胞范围内，GSE70138 有 54,173 个 24 h 候选实例（3,198 对照），GSE92742 有 75,234 个（3,498 对照）。保留 978 个实测 landmark 的默认设置；不能把 Level 5 差异签名当原始表达。两期 gzip 约 13/49 GB，必须完整传输后才能本地选择 GCTX 条目。HMS 只做细胞与 LJP 前缀覆盖审计，不宣称完整恢复项目。
+- sci-Plex3 pData：MCF7 24 h 有 344,862 个细胞，188 种药物＋vehicle；按培养板、重复、处理孔和条件分组得到 1,536 个 pseudobulk 候选，其中 32 个对照。选择 Python 分块读约 2.9 GB 官方三列表，保留重复、不把细胞当独立实验。实际前 100,000 条计数中，完整覆盖的 30 个目标细胞与作者 UMI 总量一致。
+- Tahoe：固定官方 HF 版本，新增 HepG2/C3A（CVCL_1098），与 HepG2 亲本分开。元数据有 1,344 个候选条件、379 种候选药物和 28 个对照；实际细胞覆盖仍需全源扫描确认。24 h 为研究层面证据，样本表无逐行时间。支持预算检查、Range 读取和分片 checkpoint；旧 HS578T 只读审计。真实块中 9 个 C3A 细胞、2 个条件跑通了计数清洗、哈希校验和 pseudobulk 合并，明确保留为 partial，不当全量结果。
+- 本地旧 HS578T 矩阵实查为 119×62,710、161,217 个汇总细胞；非负整数、ID 唯一、time_h_from_paper=24、处理组均有同 plate 对照。本地缺配套完整 checkpoint，不能独立确认旧任务全部扫描；这不等于结果错误，也不能按输出分片数量差推定丢失。
+- 新 notebook 输出 samples×genes 的 h5ad/NPZ、样本表、基因表、条件链接、对照候选、QC/完整性记录。drug review 与提取 complete 分开；完整表达提取不代表所有名称映射都成功。没有开始训练或进行不同组学物理样本的一一配对。
+
+验证报告：`reports/rna-expansion-2026-11-12/`；未执行用户 Google Drive 挂载、全部在线药物检索、LINCS 全量下载或单细胞全量扫描。来源：[GSE92742](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742)、[GSE70138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138)、[GSM4150378](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150378)、[Tahoe 官方发布](https://huggingface.co/datasets/tahoebio/Tahoe-100M)。
+
+
+### 2026-11-12：下载进度与源地址修正
+
+三份扩充 notebook 已增加下载字节、速度、耗时和当前阶段 ETA；源站无总大小时不推算百分比。LINCS 分别显示压缩下载/解压、哈希校验、GCTX 批次提取；sci-Plex 显示下载与本地 gzip 扫描进度；Tahoe 显示真实 HTTP 流量（缓存不重复计数）及分片进度。导出阶段另行提示，下载完成不等于全部处理完成。正在运行的旧 Colab 不会自动更新，建议不中断当前 LINCS。
+
+同时根据官方 GEO 文件清单修正 sci-Plex3 pData 下载地址：应为 `GSM4150378_sciPlex3_pData.txt.gz`，此前错误地套用了计数矩阵的长文件名前缀。此前本地元数据验证直接复用已下载文件，没有覆盖该 URL 构造问题；新增官方文件清单回归检查。当前 10 项单元测试通过，真实元数据/局部表达回归通过，未执行云端全量运行。详见 `reports/rna-expansion-2026-11-12/progress_validation.json`。
+
+## 2026-11-20：任务2明确为初始RNA→初始蛋白，并完成现有对照审计
+
+- 用户明确任务2不涉及扰动，输入为初始RNA、输出为对应初始蛋白；评价使用基础蛋白丰度误差与相关性，不使用扰动变化量或扰动区分分数。
+- 现有文件没有确认同一生物样本分样的RNA—蛋白配对，也没有双方均为真实0h的已确认配对。合并本地矩阵、旧压缩包与保存的提取元数据，最多12个细胞背景候选，其中11个有双方24h标签，8个双方表达矩阵可在本地找到；这些数字不是独立配对生物学状态数。
+- 最适合先探索的统一来源组合是GSE99116×PTDS：BT20、BT549、HCC1806、HS578T、MCF7、T47D六个背景，24h有7列RNA对照和PTDS single部分94条蛋白对照记录。按背景聚合后只有6行，不把重复的笛卡尔积当训练样本；培养条件、对照溶剂等跨研究可比性仍待核实。
+- PTDS原始样本表有1117条无药对照，其中1116条能连到矩阵列；缺失D791（M468，6h）。24h的377条对照全部有矩阵列，包括single284条与combo93条。对照BioRep为空，Machine不能充当生物学批次；本轮未全量审计PTDS丰度与缺失率。
+- PTDS原始样本表无0h记录；作者处理包的28行0h标签覆盖18个细胞系标签，不能直接称为28个独立实测初始状态。旧UniPert MCF7文件另有1行作者共识RNA对照，基础丰度尺度未建立，未纳入主池。
+- 旧HepG2对齐ZIP内找到了实际GSE51952芯片矩阵（18988×105），含21个DMSO和12个PBS对照，均24h、0.5%溶剂；与HepG2蛋白组只能增加1个候选背景，需核对溶剂浓度，PBS与DMSO分开。
+- 审计脚本：`script/audit_initial_state_controls.py`；逐样本清单、候选背景、数值检查及中文说明见`reports/initial-state-audit-2026-11-20/`。未训练模型、未下载新数据、未改动原始表达文件。

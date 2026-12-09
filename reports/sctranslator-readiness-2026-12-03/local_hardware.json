@@ -1,0 +1,20 @@
+{
+  "scope": "Current computer only; laboratory 5090 host not connected or probed",
+  "nvidia_smi_found": false,
+  "cpu": {
+    "Name": "AMD Ryzen 7 4800U with Radeon Graphics         ",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "computer": {
+    "Manufacturer": "LENOVO",
+    "Model": "82GL",
+    "TotalPhysicalMemory": 12741038080
+  },
+  "gpu": {
+    "Name": "AMD Radeon(TM) Graphics",
+    "AdapterRAM": 4293918720,
+    "DriverVersion": "27.20.11028.10001"
+  },
+  "date": "2026-12-03"
+}

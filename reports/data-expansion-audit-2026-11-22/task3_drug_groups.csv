@@ -1,0 +1,319 @@
+source,normalized_drug_group,present_in_PTDS
+PTDS,5-fluorouracil,True
+PTDS,abemaciclib,True
+PTDS,afatinib dimaleate,True
+PTDS,alpelisib,True
+PTDS,aminolevulinic acid hydrochloride,True
+PTDS,anastrozole,True
+PTDS,azacytidine,True
+PTDS,bexarotene,True
+PTDS,bosutinib monohydrate,True
+PTDS,capecitabine,True
+PTDS,carboplatin,True
+PTDS,chlorambucil,True
+PTDS,cisplatin,True
+PTDS,cobimetinib fumarate,True
+PTDS,cyclophosphamide,True
+PTDS,dasatinib hydrate,True
+PTDS,decitabine,True
+PTDS,docetaxel,True
+PTDS,doxorubicin hydrochloride,True
+PTDS,entrectinib,True
+PTDS,enzalutamide,True
+PTDS,epirubicin hydrochloride,True
+PTDS,eribulin mesylate,True
+PTDS,erlotinib hydrochloride,True
+PTDS,estradiol,True
+PTDS,everolimus,True
+PTDS,fulvestrant,True
+PTDS,gemcitabine hydrochloride,True
+PTDS,hydrocortisone,True
+PTDS,indocyanine green,True
+PTDS,irinotecan hydrochloride,True
+PTDS,ixabepilone,True
+PTDS,lapatinib ditosylate hydrate,True
+PTDS,letrozole (=#52),True
+PTDS,lurbinectedin,True
+PTDS,medroxyprogesterone acetate,True
+PTDS,melphalan,True
+PTDS,methotrexate,True
+PTDS,n-descyclopropanecarbaldehyde olaparib,True
+PTDS,neratinib maleate,True
+PTDS,niraparib tosylate,True
+PTDS,olaparib,True
+PTDS,oxaliplatin,True
+PTDS,paclitaxel,True
+PTDS,pazopanib hydrochloride,True
+PTDS,pemetrexed disodium hydrate,True
+PTDS,phenylephrine hydrochloride,True
+PTDS,raloxifene hydrochloride,True
+PTDS,ribociclib succinate,True
+PTDS,selumetinib sulfate,True
+PTDS,sonidegib diphosphate,True
+PTDS,sorafenib tosylate,True
+PTDS,sunitinib malate,True
+PTDS,talazoparib,True
+PTDS,temozolomide,True
+PTDS,toremifene citrate,True
+PTDS,trilaciclib dihydrochloride,True
+PTDS,tucatinib,True
+PTDS,vandetanib,True
+PTDS,verteporfin,True
+PTDS,vincristine sulfate,True
+PTDS,vorinostat,True
+PTDS,zoledronic acid hydrate,True
+HepG2_all,6-mercaptopurine,False
+HepG2_all,abemaciclib,True
+HepG2_all,acetophenazine (dimaleate),False
+HepG2_all,adiphenine (hydrochloride),False
+HepG2_all,alcaftadine,False
+HepG2_all,alizapride (hydrochloride),False
+HepG2_all,almonertinib (hydrochloride),False
+HepG2_all,almotriptan (malate),False
+HepG2_all,ambroxol,False
+HepG2_all,amcinonide,False
+HepG2_all,amiodarone (hydrochloride),False
+HepG2_all,amisulpride,False
+HepG2_all,amodiaquine (dihydrochloride),False
+HepG2_all,anamorelin,False
+HepG2_all,andrographolide,False
+HepG2_all,aniracetam,False
+HepG2_all,antazoline (hydrochloride),False
+HepG2_all,antipyrine,False
+HepG2_all,asciminib,False
+HepG2_all,atazanavir (sulfate),False
+HepG2_all,atorvastatin (hemicalcium salt),False
+HepG2_all,atp (dimagnesium),False
+HepG2_all,azatadine (dimaleate),False
+HepG2_all,azelastine (hydrochloride),False
+HepG2_all,baicalein,False
+HepG2_all,balsalazide,False
+HepG2_all,belzutifan,False
+HepG2_all,benzamil (hydrochloride),False
+HepG2_all,benztropine (mesylate),False
+HepG2_all,bepotastine,False
+HepG2_all,betahistine,False
+HepG2_all,betamethasone dipropionate,False
+HepG2_all,betamethasone disodium phosphate,False
+HepG2_all,betamethasone valerate,False
+HepG2_all,betazole,False
+HepG2_all,bicyclol,False
+HepG2_all,binimetinib,False
+HepG2_all,bromhexine (hydrochloride),False
+HepG2_all,budesonide,False
+HepG2_all,butylphthalide,False
+HepG2_all,cabazitaxel,False
+HepG2_all,camphor,False
+HepG2_all,carbenoxolone (disodium),False
+HepG2_all,caroverine (hydrochloride),False
+HepG2_all,cetirizine (dihydrochloride),False
+HepG2_all,chloroprocaine (hydrochloride),False
+HepG2_all,chloropyramine hydrochloride,False
+HepG2_all,chlorpheniramine (maleate),False
+HepG2_all,chlorpropamide,False
+HepG2_all,ciclesonide,False
+HepG2_all,clobetasone butyrate,False
+HepG2_all,clomiphene (citrate),False
+HepG2_all,cobicistat,False
+HepG2_all,cromolyn (sodium),False
+HepG2_all,cyclothiazide,False
+HepG2_all,cytidine,False
+HepG2_all,danthron,False
+HepG2_all,daprodustat,False
+HepG2_all,deflazacort,False
+HepG2_all,delavirdine (mesylate),False
+HepG2_all,desloratadine,False
+HepG2_all,dexpramipexole (dihydrochloride),False
+HepG2_all,diacerein,False
+HepG2_all,digitoxin,False
+HepG2_all,dimenhydrinate,False
+HepG2_all,dimethyl fumarate,False
+HepG2_all,diphenhydramine (hydrochloride),False
+HepG2_all,diphenylpyraline (hydrochloride),False
+HepG2_all,efavirenz,False
+HepG2_all,eicosapentaenoic acid,False
+HepG2_all,emedastine,False
+HepG2_all,enclomiphene (citrate),False
+HepG2_all,epinastine (hydrochloride),False
+HepG2_all,eptifibatide,False
+HepG2_all,erlotinib hydrochloride,True
+HepG2_all,etravirine,False
+HepG2_all,ferulic acid,False
+HepG2_all,fexofenadine (hydrochloride),False
+HepG2_all,flumatinib,False
+HepG2_all,fluphenazine decanoate,False
+HepG2_all,flupirtine (maleate),False
+HepG2_all,fluticasone furoate,False
+HepG2_all,gliquidone,False
+HepG2_all,haloperidol,False
+HepG2_all,hydrocortisone cypionate,False
+HepG2_all,icotinib,False
+HepG2_all,idelalisib,False
+HepG2_all,ifenprodil (tartrate),False
+HepG2_all,imiquimod (maleate),False
+HepG2_all,ketotifen (fumarate),False
+HepG2_all,l-5-hydroxytryptophan,False
+HepG2_all,l-tryptophan,False
+HepG2_all,lapatinib ditosylate hydrate,True
+HepG2_all,latrepirdine (dihydrochloride),False
+HepG2_all,lazertinib,False
+HepG2_all,levocetirizine (dihydrochloride),False
+HepG2_all,liarozole,False
+HepG2_all,linaclotide,False
+HepG2_all,lipoic acid,False
+HepG2_all,liranaftate,False
+HepG2_all,lobeline (hydrochloride),False
+HepG2_all,lonafarnib,False
+HepG2_all,loratadine,False
+HepG2_all,masoprocol,False
+HepG2_all,mebhydrolin,False
+HepG2_all,mecamylamine (hydrochloride),False
+HepG2_all,meclofenoxate (hydrochloride),False
+HepG2_all,mefloquine (hydrochloride),False
+HepG2_all,mephenesin,False
+HepG2_all,methylene blue (trihydrate),False
+HepG2_all,methylthiouracil,False
+HepG2_all,mifepristone,False
+HepG2_all,mobocertinib (succinate),False
+HepG2_all,mometasone,False
+HepG2_all,monomethyl fumarate,False
+HepG2_all,moxonidine,False
+HepG2_all,nateglinide,False
+HepG2_all,neratinib maleate,True
+HepG2_all,nicotinamide,False
+HepG2_all,nitazoxanide,False
+HepG2_all,nitrendipine,False
+HepG2_all,nordihydroguaiaretic acid,False
+HepG2_all,olmutinib,False
+HepG2_all,olverembatinib (dimesylate),False
+HepG2_all,orelabrutinib,False
+HepG2_all,osimertinib,False
+HepG2_all,oteseconazole,False
+HepG2_all,oxybutynin (chloride),False
+HepG2_all,pamapimod,False
+HepG2_all,paritaprevir,False
+HepG2_all,peretinoin,False
+HepG2_all,pergolide (mesylate),False
+HepG2_all,pindolol,False
+HepG2_all,pipecuronium (bromide),False
+HepG2_all,pirlindole,False
+HepG2_all,pranlukast (hemihydrate),False
+HepG2_all,prednisolone tebutate,False
+HepG2_all,prednisone acetate,False
+HepG2_all,prilocaine,False
+HepG2_all,procyclidine (hydrochloride),False
+HepG2_all,prucalopride,False
+HepG2_all,remdesivir,False
+HepG2_all,rilpivirine,False
+HepG2_all,rocuronium (bromide),False
+HepG2_all,saquinavir (mesylate),False
+HepG2_all,savolitinib,False
+HepG2_all,simotinib,False
+HepG2_all,simvastatin acid (ammonium),False
+HepG2_all,stiripentol,False
+HepG2_all,teclozan,False
+HepG2_all,tenapanor (hydrochloride),False
+HepG2_all,tinoridine (hydrochloride),False
+HepG2_all,tirofiban (hydrochloride monohydrate),False
+HepG2_all,tolbutamide,False
+HepG2_all,topiroxostat,False
+HepG2_all,tranylcypromine (hemisulfate),False
+HepG2_all,tricaprilin,False
+HepG2_all,triclabendazole,False
+HepG2_all,trimethobenzamide (hydrochloride),False
+HepG2_all,tripelennamine (hydrochloride),False
+HepG2_all,tucatinib,True
+HepG2_all,tucidinostat,False
+HepG2_all,umbralisib,False
+HepG2_all,vadadustat,False
+HepG2_all,vardenafil,False
+HepG2_all,varenicline (hydrochloride),False
+HepG2_all,vasopressin,False
+HepG2_all,vecuronium (bromide),False
+HepG2_all,vemurafenib,False
+HepG2_all,zanubrutinib,False
+HepG2_all,î±-lipoic acid,False
+HepG2_all,î³-oryzanol,False
+Basu_FDA,5-fluorouracil,True
+Basu_FDA,albendazole,False
+Basu_FDA,amisulpride,False
+Basu_FDA,amonafide,False
+Basu_FDA,amphotericin b,False
+Basu_FDA,artemisinin,False
+Basu_FDA,asenapine maleate,False
+Basu_FDA,aztreonam,False
+Basu_FDA,cefdinir,False
+Basu_FDA,celecoxib,False
+Basu_FDA,cilnidipine,False
+Basu_FDA,cilostazol,False
+Basu_FDA,cinacalcet hcl,False
+Basu_FDA,clotrimazole,False
+Basu_FDA,daptomycin,False
+Basu_FDA,dienogest,False
+Basu_FDA,doripenem hydrate,False
+Basu_FDA,doxorubicin hydrochloride,True
+Basu_FDA,drospirenone,False
+Basu_FDA,dyphylline,False
+Basu_FDA,enzastaurin (ly317615),False
+Basu_FDA,epirubicin hydrochloride,True
+Basu_FDA,etodolac,False
+Basu_FDA,etoposide,False
+Basu_FDA,everolimus,True
+Basu_FDA,felbamate,False
+Basu_FDA,fluconazole,False
+Basu_FDA,fluoxetine hcl,False
+Basu_FDA,fluvoxamine maleate,False
+Basu_FDA,fulvestrant,True
+Basu_FDA,gatifloxacin,False
+Basu_FDA,gestodene,False
+Basu_FDA,glimepiride,False
+Basu_FDA,ibuprofen,False
+Basu_FDA,iloperidone,False
+Basu_FDA,ivermectin,False
+Basu_FDA,lansoprazole,False
+Basu_FDA,levetiracetam,False
+Basu_FDA,linezolid,False
+Basu_FDA,meropenem,False
+Basu_FDA,methotrexate,True
+Basu_FDA,mosapride citrate,False
+Basu_FDA,moxifloxacin hcl,False
+Basu_FDA,naproxen sodium,False
+Basu_FDA,naratriptan hcl,False
+Basu_FDA,natamycin,False
+Basu_FDA,nepafenac,False
+Basu_FDA,nitrofural,False
+Basu_FDA,omeprazole,False
+Basu_FDA,ondansetron hcl,False
+Basu_FDA,oxcarbazepine,False
+Basu_FDA,pirarubicin,False
+Basu_FDA,pizotifen malate,False
+Basu_FDA,posaconazole,False
+Basu_FDA,prilocaine,False
+Basu_FDA,pyridostigmine bromide,False
+Basu_FDA,raloxifene hydrochloride,True
+Basu_FDA,raltitrexed,False
+Basu_FDA,ranolazine 2hcl,False
+Basu_FDA,rapamycin (sirolimus),False
+Basu_FDA,"ridaforolimus (deforolimus, mk-8669)",False
+Basu_FDA,riluzole,False
+Basu_FDA,rizatriptan benzoate,False
+Basu_FDA,rocuronium (bromide),False
+Basu_FDA,rolipram,False
+Basu_FDA,rufinamide,False
+Basu_FDA,sildenafil citrate,False
+Basu_FDA,sulfameter,False
+Basu_FDA,sumatriptan succinate,False
+Basu_FDA,tamoxifen,False
+Basu_FDA,"temsirolimus (cci-779, nsc 683864)",False
+Basu_FDA,tianeptine sodium,False
+Basu_FDA,tigecycline,False
+Basu_FDA,topotecan hcl,False
+Basu_FDA,vecuronium (bromide),False
+Basu_FDA,venlafaxine hcl,False
+Basu_FDA,voriconazole,False
+Basu_FDA,zileuton,False
+HSP90beta,ndnb1,False
+HSP90beta,ndnb1182,False
+Sun_24h,everolimus,True
+Sun_24h,lapatinib ditosylate hydrate,True
+Sun_24h,mk-2206,False

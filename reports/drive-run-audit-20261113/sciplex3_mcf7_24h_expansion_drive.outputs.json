@@ -1,0 +1,50 @@
+[
+  {
+    "cell": 3,
+    "text": "\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\ngoogle-colab 1.0.0 requires pandas==2.2.3, but you have pandas 2.3.3 which is incompatible.\ngoogle-colab 1.0.0 requires requests==2.32.4, but you have requests 2.32.5 which is incompatible.\ndatasets 4.8.5 requires pyarrow>=21.0.0, but you have pyarrow 20.0.0 which is incompatible.\nbigframes 2.51.0 requires pyarrow>=23.0.1, but you have pyarrow 20.0.0 which is incompatible.\u001b[0m\u001b[31m\n\u001b[0m"
+  },
+  {
+    "cell": 4,
+    "text": "Mounted at /content/drive\n"
+  },
+  {
+    "cell": 5,
+    "text": "已载入五个蛋白组的 24 h 元数据： {'Basu_FDA': 96, 'HSP90beta': 45, 'HepG2_Mississippi': 1052, 'PTDS': 5063, 'Sun_breast': 83}\n"
+  },
+  {
+    "cell": 7,
+    "text": "连接下载源： GSM4150378_sciPlex3_pData.txt.gz\n"
+  },
+  {
+    "cell": 7,
+    "text": "下载与校验完成： GSM4150378_sciPlex3_pData.txt.gz\n连接下载源： GSM4150378_sciPlex3_A549_MCF7_K562_screen_cell.annotations.txt.gz\n"
+  },
+  {
+    "cell": 7,
+    "text": "下载与校验完成： GSM4150378_sciPlex3_A549_MCF7_K562_screen_cell.annotations.txt.gz\n连接下载源： GSM4150378_sciPlex3_A549_MCF7_K562_screen_gene.annotations.txt.gz\n"
+  },
+  {
+    "cell": 9,
+    "text": "连接下载源： GSM4150378_sciPlex3_A549_MCF7_K562_screen_UMI.count.matrix.gz\n"
+  },
+  {
+    "cell": 9,
+    "text": "下载与校验完成： GSM4150378_sciPlex3_A549_MCF7_K562_screen_UMI.count.matrix.gz\n开始扫描本地 gzip 计数文件；此处进度是已读取压缩字节，不是重新下载。\n"
+  },
+  {
+    "cell": 9,
+    "text": "计数扫描结束： 1007419688 条记录；全量： True\n"
+  },
+  {
+    "cell": 9,
+    "text": "正在压缩写出 H5AD；该步骤没有可靠百分比，请等待后续 Drive 复制进度。\n"
+  },
+  {
+    "cell": 9,
+    "text": "正在写出 NPZ、样本表、基因表及校验清单。\n"
+  },
+  {
+    "cell": 9,
+    "text": "{'complete': True, 'n_samples': 1536, 'n_genes': 110983, 'n_controls': 32, 'selected_cells': 344862, 'source_umi_mismatches': 0}\n输出目录: /content/drive/MyDrive/virtualcell_sciplex3_mcf7_24h_v1/results\n"
+  }
+]

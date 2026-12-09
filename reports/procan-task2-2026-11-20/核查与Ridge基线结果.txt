@@ -1,0 +1,71 @@
+ProCan任务2：文件核查、配对质控、PTDS重叠与首轮Ridge
+日期：2026-11-20
+
+结论
+无需RTX 5090。已在当前AMD Ryzen 7 4800U（8核16线程，约12GB系统内存）电脑上，用4个CPU计算线程完成首轮普通Ridge。脚本记录的训练阶段（包含特征准备、选参、预测、评价与模型保存）7.44秒；不包含Python启动、此前的文件校验和数据整理。未使用GPU。
+
+文件核查
+四个正式文件均可读取；两个ZIP已遍历全部成员并通过CRC校验。SHA256见 data/procan-task2/verification/file_integrity.json。
+model_list_20261013.csv：953924字节，2292行，无重复model_id。
+model_dataset_availability_20260727.csv：305142字节，2039行。
+Proteomics_20250211.zip：132153900字节；实际蛋白矩阵948个模型 × 8453个UniProt蛋白。
+rnaseq_merged_20260323.zip：1291769946字节；TPM宽表1898个模型 × 41145个基因。
+author_processed_protein.zip为此前自动下载留下的不完整文件，已按用户要求删除，不参与任何分析。
+RNA大长表解压后约5.29GB，本次直接读取ZIP中的TPM宽表，不需要将长表全部载入内存。
+
+配对与样本QC
+按稳定model_id取RNA与蛋白组交集：923个模型。当前蛋白组中25个模型不在此版本RNA宽表中，详见 protein_models_without_merged_rna.csv。
+配对层级为跨实验的同一细胞系身份，不是同一份生物样本分样配对。
+新版文件与此前作者跨组学元数据版本不同，因此不能沿用935这个旧版本元数据交集数。版本增减见 pairing_version_changes.csv。
+所有配对模型均有至少2517种实测蛋白。
+数值QC要求：至少2000种实测蛋白、至少10000个有限RNA值、至少5000个正值RNA基因、无无穷值。
+MZ1-PC（SIDM00053）只有61个正值RNA基因，未通过QC；数值QC通过922个模型。
+额外采用保守模型纳入规则，排除明确标注EBV转化的IM-9和RPMI-6666。Unknown/空白model_treatment保留；这并不等于逐样本证明完全没有历史处理。最终纳入920个细胞系身份。
+Broad每个样本36439个可用RNA基因，Sanger每个样本40876个。合并基因注释范围不同产生的固定空值不是样本失败，不能按整个联合基因集的缺失比例删除Broad样本。
+最终RNA来源：Broad 534；Sanger 386。RNA已是log2(TPM+1)，未再次取log。蛋白使用protein_intensity，未使用全队列zscore。
+
+PTDS覆盖
+原始01_sample_info.xlsx中19个名称记录，合并M468/MDA-MB-468以及MDA-MB-453/MDA-MB-453(ATCC)后，对应17个规范化细胞系身份。17个均有RNA和ProCan蛋白测量，均通过本次纳入规则。
+BT20、BT549、DU4475、HCC1143、HCC1187、HCC1395、HCC1806、HCC1937、HCC38、HCC70、HS578T、MCF7、MDA-MB-231、MDA-MB-436、MDA-MB-453、MDA-MB-468、T47D。
+供应商后缀在来源记录中保留，只在细胞系身份统计中合并；不据此证明不同来源培养批次等价。
+匹配优先稳定ID与正式名称。例如HCC1143与HCC1143-BL不是同一模型，不按截断CCLE名称合并。
+完整对应见 ptds_overlap.csv。
+
+首轮实验设计
+普通多输出Ridge，带截距，使用对偶谱分解求解；无PCA、无GPU。
+17个PTDS对应细胞系及同患者/父子模型组保留为单独holdout，不进入训练与选参。
+其余903个模型：577训练、145验证、181独立测试；随机种子20261120。按patient_id/parent_id连通组分组；当前920个纳入模型属于920个不同的元数据关联组。
+RNA特征仅在577个训练样本中筛选：覆盖率>=99%、至少10%正值、方差非零，选方差最高5000个；训练中位数插补RNA、训练均值/标准差缩放。
+蛋白目标仅按训练样本筛选：所有训练样本中均实测且有变化，得到1002个蛋白。无蛋白标签插补。测试与验证仅在真实观测位置评分。
+alpha候选为1、10、100、1000、10000、100000；按验证集逐蛋白MSE/训练方差的平均值选择，最终alpha=10000。
+不使用测试集调参，不在选参后重新拟合；这是一次固定划分的初始实验，并非五折交叉验证结果。
+
+结果（逐蛋白跨测试细胞系计算）
+独立测试集：181个细胞系，1002个蛋白，观测标签覆盖率99.966%。
+Pearson中位数：0.57846。
+Spearman中位数：0.57372。
+R2中位数：0.32080。
+Ridge宏平均MSE：0.333644；训练均值基线宏平均MSE：0.524667。
+宏平均MSE相对降低36.408%。此处为各蛋白MSE先平均后求相对改善，不是每个蛋白百分比改善的平均。
+来源内测试：Broad（110个）Pearson中位数0.58362；Sanger（71个）0.59051。此检查不能替代跨来源留一实验。
+
+PTDS身份留出：17个细胞系，仍以ProCan自身蛋白测量为真值。
+Pearson中位数0.40749；R2中位数0.05613；宏平均MSE比训练均值基线降低18.163%。
+这不是与用户本地PTDS蛋白矩阵的跨平台外部验证，也没有比较两套平台的绝对强度。
+
+解释范围
+当前成绩只代表1002个高覆盖蛋白面板，不代表全部8453个蛋白，也不能外推至扰动后蛋白预测。
+下一轮可在锁定测试集后扩展缺失标签建模，增加重复/交叉验证、同基因一元回归、按组织留出与实际PTDS平台迁移测试。应明确新的模型开发使用验证集而非反复查看测试集选方案。
+文件检查是公开处理后矩阵层面的QC，不包括FASTQ测序质控或原始质谱重新检索。
+
+结果位置
+data/procan-task2/processed：RNA/蛋白.npy、配对样本与特征注释。
+reports/procan-task2-2026-11-20/ridge_cpu_pilot：固定划分、选参表、模型、预测、逐蛋白指标、配置与汇总。
+script/procan_task2.py：prepare与train两个阶段；使用numpy、pandas、scipy、openpyxl。
+script/test_procan_task2.py：5个核心行为测试均通过。
+script/verify_procan_task2.py：独立重算保存模型的预测、MSE、R2、Pearson，核对患者/模型组不跨集合、PTDS留出和缺失掩码；全部通过。
+
+官方来源
+https://cellmodelpassports.sanger.ac.uk/downloads
+https://depmap.sanger.ac.uk/documentation/datasets/expression/
+https://depmap.sanger.ac.uk/documentation/datasets/proteomics/

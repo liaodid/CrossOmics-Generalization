@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-22",
+  "completed_runs": 12,
+  "all_prediction_verifications_passed": true,
+  "worklog": "D:\\research\\杭医所\\CrossOmics-Generalization\\outputs\\weekly_report\\硕士研究工作记录_第1至4周_截至2026-11-09.md",
+  "worklog_section": "6.12",
+  "worklog_line": 1059,
+  "previous_worklog_bytes": 111465,
+  "previous_worklog_sha256": "9f347f398a4f0116f53bb6b34579ced7e4b58193568254be923e02fbd1dff729",
+  "previous_content_preserved": true,
+  "worklog_sha256": "44f5d7a9f89502af2fea6a2814318fa58b1a545bd17a1acd9181abfa6d79aebd",
+  "evidence_links_checked": 11,
+  "task1_total_model_rows_separate_cohorts": 111972,
+  "task3_total_model_rows_separate_cohorts": 2337,
+  "hsp90_status": "6 conditions prepared, excluded from training: unverified molecular structures and only two drug groups"
+}

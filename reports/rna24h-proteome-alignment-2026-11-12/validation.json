@@ -1,0 +1,38 @@
+[
+  {
+    "accession": "GSE186341",
+    "notebook": "gse186341_hcc1143_24h_proteome_alignment_drive.ipynb",
+    "executed_code_cells": 5,
+    "shape": [
+      136,
+      25040
+    ],
+    "n_treated": 16,
+    "n_controls": 120,
+    "real_matrix_equality": true,
+    "csv_npz_h5ad_row_column_identity": true,
+    "compressed_input_equivalent": true,
+    "strict_time_and_single_agent_check": true,
+    "drive_copy_test": "local_filesystem_simulation_only",
+    "no_overwrite_check": true,
+    "actual_google_colab_or_drive_execution": false
+  },
+  {
+    "accession": "GSE99116",
+    "notebook": "gse99116_24h_proteome_alignment_drive.ipynb",
+    "executed_code_cells": 5,
+    "shape": [
+      40,
+      49885
+    ],
+    "n_treated": 33,
+    "n_controls": 7,
+    "real_matrix_equality": true,
+    "csv_npz_h5ad_row_column_identity": true,
+    "compressed_input_equivalent": true,
+    "strict_time_and_single_agent_check": true,
+    "drive_copy_test": "local_filesystem_simulation_only",
+    "no_overwrite_check": true,
+    "actual_google_colab_or_drive_execution": false
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "seed": 20261120,
+  "split_counts": {
+    "train": 577,
+    "test": 181,
+    "validation": 145,
+    "ptds_holdout": 17,
+    "excluded": 3
+  },
+  "train_groups": 577,
+  "validation_groups": 145,
+  "test_groups": 181,
+  "n_rna_features": 5000,
+  "n_protein_targets": 1002,
+  "selected_alpha": 10000.0,
+  "alpha_grid": [
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0,
+    100000.0
+  ],
+  "rna_preprocessing": "already log2(TPM+1); train coverage>=99%, >=10% positive, top5000 variance; train median and zscore",
+  "target_panel": "100% observed in training rows and variable; all test labels scored with missing mask",
+  "tuning": "single fixed internal validation; mean per-protein MSE / training variance; no test-driven changes, no refit",
+  "group_rule": "connected components from patient_id and parent_id; PTDS groups reserved",
+  "model": "ordinary multivariate Ridge with intercept, dual spectral solution, no PCA; CPU numpy",
+  "paired_state": "same cell-line identity across studies, not same specimen",
+  "elapsed_seconds": 7.44,
+  "linear_algebra_and_evaluation_seconds": 6.44,
+  "numpy_version": "2.3.5",
+  "pandas_version": "3.0.1",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "cpu_threads": "4"
+}

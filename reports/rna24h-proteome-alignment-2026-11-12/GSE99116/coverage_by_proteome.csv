@@ -1,0 +1,6 @@
+﻿protein_dataset,common_cell_keys,n_matched_cell_drug_pairs,n_rna_treated_samples,n_protein_treated_samples,status
+PTDS,BT20|BT549|HCC1806|HS578T|MCF7|T47D,12,33,33,matched
+Sun_breast,BT549|HS578T|MCF7|T47D,0,0,0,same_cell_but_no_verified_drug_overlap
+HepG2_Mississippi,,0,0,0,no_same_cell
+Basu_FDA,,0,0,0,no_same_cell
+HSP90beta,,0,0,0,no_same_cell

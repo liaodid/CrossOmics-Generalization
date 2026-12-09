@@ -1,0 +1,53 @@
+{
+  "oldbase": "tmp\\rna_expansion\\hs578t_local_snapshot",
+  "exists": true,
+  "complete_verified": false,
+  "notes": [
+    "没有旧 checkpoint，不能仅凭文件数量确认全扫描；零命中分片可以不产生表达文件。"
+  ],
+  "previous_summary": {
+    "scope": "946c2dde4ebaa65b",
+    "complete": true,
+    "scan_complete": true,
+    "status": "complete",
+    "total_source_shards": 3388,
+    "scanned_shards": 3388,
+    "candidate_shards": 3312,
+    "completed_candidate_shards": 3312,
+    "index_errors": 0,
+    "extraction_errors": 0,
+    "selected_cells": 161217,
+    "single_cell_saved": true,
+    "parts_directory": "/content/drive/MyDrive/virtualcell_ptds_tahoe_alignment_v1/results/parts_946c2dde4ebaa65b",
+    "revision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+    "validation_passed": true,
+    "matched_ptds_drugs": 27,
+    "matched_cell_lines": [
+      "CVCL_0332"
+    ],
+    "actual_cell_drug_pairs": 27,
+    "pseudobulk_rows": 119,
+    "genes": 62710,
+    "missing_control_groups": 0,
+    "unresolved_ptds_drugs": 1,
+    "generated_utc": "2026-10-16T10:03:17.566092+00:00"
+  },
+  "matrix_shape": [
+    119,
+    62710
+  ],
+  "nonnegative_integer_counts": true,
+  "unique_ids": true,
+  "cell_lines": [
+    "CVCL_0332"
+  ],
+  "n_cells": 161217,
+  "only_HS578T": true,
+  "time_24h": true,
+  "matrix_sha256": "e6d46590c4686e1d9f53179bedbd119d850d416c416bda36cf2e30fc0fdb4d98",
+  "treated_groups_missing_plate_controls": 0,
+  "checkpoint_count": 0,
+  "zero_hit_checkpoints": 0,
+  "expected_part_files": 0,
+  "part_errors": 0
+}

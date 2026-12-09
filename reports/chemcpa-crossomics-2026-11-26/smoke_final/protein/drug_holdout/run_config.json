@@ -1,0 +1,15 @@
+{
+  "arm": "protein",
+  "protocol": "drug_holdout",
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "epochs_max": 3,
+  "seeds": [
+    20261126
+  ],
+  "train": 818,
+  "validation": 288,
+  "test": 274,
+  "status": "smoke_only",
+  "test_previously_used": true
+}

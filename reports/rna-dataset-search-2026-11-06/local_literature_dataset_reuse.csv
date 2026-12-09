@@ -1,0 +1,7 @@
+﻿dataset,local_papers_with_use,interpretation,scope
+LINCS L1000,chemCPA;cpa;UniPert-G2CP;PerturbNet;XPert,Drug perturbation modeling; different processed versions are not independent datasets,manually checked local PDFs; not a global citation ranking
+sci-Plex3,chemCPA;cpa;biolord;PerturbNet;UniPert-G2CP,Drug perturbation benchmark; cell counts and gene selections differ across papers,manually checked local PDFs; not a global citation ranking
+PANACEA,XPert,"External RNA-seq benchmark; GEO says two replicates, XPert says three",manually checked local PDFs; not a global citation ranking
+Norman 2019,GEARS;linear-baselines;UniPert-G2CP;biolord,"Genetic perturbation, not small-molecule matched data",manually checked local PDFs; not a global citation ranking
+Adamson 2016,GEARS;linear-baselines,Genetic perturbation; check corrected labels in recent reusability work,manually checked local PDFs; not a global citation ranking
+Replogle 2022,GEARS;linear-baselines,Genetic perturbation; distinguish K562/RPE1 and essential/full versions,manually checked local PDFs; not a global citation ranking

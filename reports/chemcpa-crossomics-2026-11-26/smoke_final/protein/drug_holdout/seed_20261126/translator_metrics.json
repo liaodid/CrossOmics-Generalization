@@ -1,0 +1,12 @@
+{
+  "cross": {
+    "true_test_standardized_mse": 0.6877372860908508,
+    "train_mean_baseline_mse": 0.9866660237312317,
+    "n_test": 181
+  },
+  "shuffled": {
+    "true_test_standardized_mse": 0.9872664213180542,
+    "train_mean_baseline_mse": 0.9866660237312317,
+    "n_test": 181
+  }
+}

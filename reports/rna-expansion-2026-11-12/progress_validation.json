@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-12",
+  "unit_tests_passed": 12,
+  "progress_and_source_inventory_tests": 5,
+  "full_cloud_run": false,
+  "checks": [
+    "gzip compressed-byte accounting and payload preservation",
+    "HTTP known/unknown Content-Length",
+    "truncated HTTP download not published",
+    "Tahoe Range traffic excludes cache hits",
+    "sci-Plex configured files present in official GEO inventory",
+    "real-metadata and partial-expression regression validation passed",
+    "unknown-total byte progress omits ETA/percentage",
+    "quiet Tahoe resume preserves scope and target keys; concurrent-run guard; 6 workers is a trial setting"
+  ],
+  "notebooks": {
+    "lincs_full_24h_expansion_drive.ipynb": "cac1bbca1ad45f68b5ada7006996b4c6573f2d14ca27cbeb698d5496d9cd788a",
+    "sciplex3_mcf7_24h_expansion_drive.ipynb": "1f087771ff57affbc997c2d88c2fe19236f5aa6cea85524eee76951fd465881c",
+    "tahoe_hepg2c3a_24h_hs578t_audit_drive.ipynb": "5fab111a9ca86a2b4f6f9dab33d27d606a7c5b6cba853d200e45c26b4f1d028d"
+  },
+  "remote_speedup_verified": false,
+  "blank_text_cell_root_cause": "not established from screenshot; no runtime notebook-editing code found"
+}

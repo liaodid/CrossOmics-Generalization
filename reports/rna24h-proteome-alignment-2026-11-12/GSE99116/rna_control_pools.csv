@@ -1,0 +1,7 @@
+﻿control_pool_id,cell_key,time_h,control_type,n_samples,rna_sample_ids_json,status
+GSE99116|BT20|24h|control_vehicle_unspecified,BT20,24,control_vehicle_unspecified,1,"[""GSE99116_col0001""]",candidate_only_batch_not_resolved
+GSE99116|BT549|24h|control_vehicle_unspecified,BT549,24,control_vehicle_unspecified,1,"[""GSE99116_col0005""]",candidate_only_batch_not_resolved
+GSE99116|HCC1806|24h|control_vehicle_unspecified,HCC1806,24,control_vehicle_unspecified,1,"[""GSE99116_col0007""]",candidate_only_batch_not_resolved
+GSE99116|HS578T|24h|control_vehicle_unspecified,HS578T,24,control_vehicle_unspecified,1,"[""GSE99116_col0008""]",candidate_only_batch_not_resolved
+GSE99116|T47D|24h|control_vehicle_unspecified,T47D,24,control_vehicle_unspecified,1,"[""GSE99116_col0009""]",candidate_only_batch_not_resolved
+GSE99116|MCF7|24h|control_vehicle_unspecified,MCF7,24,control_vehicle_unspecified,2,"[""GSE99116_col0109"", ""GSE99116_col0117""]",candidate_only_batch_not_resolved

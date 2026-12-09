@@ -1,0 +1,47 @@
+{
+  "cohort": "task1_c3a",
+  "seed": 20261120,
+  "protocol": "pool_controls_A_shared",
+  "n_targets": 2000,
+  "n_state": 128,
+  "n_design": 128,
+  "counts": {
+    "train": 454,
+    "validation": 47,
+    "test": 64
+  },
+  "test_train_pool_overlap": 0.0,
+  "models": {
+    "no_change": {
+      "mse": 0.03853028554247883,
+      "mae": 0.13359092943323622,
+      "delta_pearson_median": null
+    },
+    "cell_mean": {
+      "mse": 0.03733490737488181,
+      "mae": 0.13102229972350637,
+      "delta_pearson_median": 0.3708159867773095
+    },
+    "pool_mean": {
+      "mse": 0.03733490737488181,
+      "mae": 0.13102229972350637,
+      "delta_pearson_median": 0.3708159867773095
+    },
+    "state": {
+      "mse": 0.034363827474944465,
+      "mae": 0.12554716141605912,
+      "delta_pearson_median": 0.39968949036148044,
+      "validation_mse": 0.01175452694916458,
+      "state_alpha": 1000.0,
+      "drug_alpha": null
+    }
+  },
+  "verification": {
+    "state": {
+      "passed": true,
+      "normal_equation_relative_residual": 1.3779125202187768e-15,
+      "validation_reconstructed": 0.01175452694916458
+    }
+  },
+  "elapsed_seconds": 0.3
+}

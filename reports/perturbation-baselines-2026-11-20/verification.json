@@ -1,0 +1,281 @@
+[
+  {
+    "cohort": "task1_sciplex3",
+    "seed": 20261120,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 3.670319263435115e-14,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      },
+      "test": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      }
+    }
+  },
+  {
+    "cohort": "task1_sciplex3",
+    "seed": 20261121,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 3.0355635713961604e-14,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      },
+      "test": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      }
+    }
+  },
+  {
+    "cohort": "task1_sciplex3",
+    "seed": 20261122,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 3.426753357417887e-14,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      },
+      "test": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      }
+    }
+  },
+  {
+    "cohort": "task1",
+    "seed": 20261120,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 6.127662812577371e-15,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      },
+      "test": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      }
+    }
+  },
+  {
+    "cohort": "task1",
+    "seed": 20261121,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 1.4749842345145807e-15,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      },
+      "test": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      }
+    }
+  },
+  {
+    "cohort": "task1",
+    "seed": 20261122,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 1.835898389318111e-15,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      },
+      "test": {
+        "min_observed": 2000,
+        "max_observed": 2000,
+        "fraction": 1.0
+      }
+    }
+  },
+  {
+    "cohort": "task3",
+    "seed": 20261120,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 6.661733881720673e-14,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 320,
+        "max_observed": 331,
+        "fraction": 0.999496475327291
+      },
+      "test": {
+        "min_observed": 273,
+        "max_observed": 331,
+        "fraction": 0.9991068868943921
+      }
+    }
+  },
+  {
+    "cohort": "task3",
+    "seed": 20261121,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 5.822529358106899e-14,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 265,
+        "max_observed": 312,
+        "fraction": 0.9991321855040266
+      },
+      "test": {
+        "min_observed": 308,
+        "max_observed": 312,
+        "fraction": 0.9998775110240078
+      }
+    }
+  },
+  {
+    "cohort": "task3",
+    "seed": 20261122,
+    "passed": true,
+    "checks": [
+      "source alignment",
+      "unique feature IDs",
+      "drug and identical fingerprint split isolation",
+      "train-only state imputation and scaling",
+      "training-complete targets",
+      "saved model reconstruction",
+      "Ridge normal equations",
+      "training mean and cell mean baselines",
+      "observed masks",
+      "independent per-condition MSE/MAE and macro-drug MSE",
+      "validation-selected alpha"
+    ],
+    "ridge_relative_normal_equation_residual": 6.670205196048497e-13,
+    "target_coverage": {
+      "validation": {
+        "min_observed": 266,
+        "max_observed": 313,
+        "fraction": 0.999378771742989
+      },
+      "test": {
+        "min_observed": 293,
+        "max_observed": 313,
+        "fraction": 0.9996968354282783
+      }
+    }
+  }
+]

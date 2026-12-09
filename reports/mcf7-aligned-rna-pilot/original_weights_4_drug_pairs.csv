@@ -1,0 +1,55 @@
+drug_a,drug_b,model,seed,correct,contrast_mse
+Chlorambucil,5-Fluorouracil,original,20261126,0.0,0.082569405
+Chlorambucil,5-Fluorouracil,original,20261127,1.0,0.06055892
+Chlorambucil,5-Fluorouracil,original,20261128,1.0,0.059762027
+Chlorambucil,5-Fluorouracil,calibrated,20261126,0.0,0.082569405
+Chlorambucil,5-Fluorouracil,calibrated,20261127,1.0,0.06055892
+Chlorambucil,5-Fluorouracil,calibrated,20261128,1.0,0.059762027
+Chlorambucil,5-Fluorouracil,rna,20261126,0.0,0.09232169
+Chlorambucil,5-Fluorouracil,rna,20261127,1.0,0.06609144
+Chlorambucil,5-Fluorouracil,rna,20261128,1.0,0.063388474
+Dasatinib Hydrate,5-Fluorouracil,original,20261126,0.0,0.06988961
+Dasatinib Hydrate,5-Fluorouracil,original,20261127,1.0,0.04052778
+Dasatinib Hydrate,5-Fluorouracil,original,20261128,1.0,0.03330801
+Dasatinib Hydrate,5-Fluorouracil,calibrated,20261126,0.0,0.06988961
+Dasatinib Hydrate,5-Fluorouracil,calibrated,20261127,1.0,0.04052778
+Dasatinib Hydrate,5-Fluorouracil,calibrated,20261128,1.0,0.03330801
+Dasatinib Hydrate,5-Fluorouracil,rna,20261126,0.0,0.084987335
+Dasatinib Hydrate,5-Fluorouracil,rna,20261127,1.0,0.044428818
+Dasatinib Hydrate,5-Fluorouracil,rna,20261128,1.0,0.035781868
+Dasatinib Hydrate,Chlorambucil,original,20261126,1.0,0.06811
+Dasatinib Hydrate,Chlorambucil,original,20261127,1.0,0.06355272
+Dasatinib Hydrate,Chlorambucil,original,20261128,1.0,0.07588763
+Dasatinib Hydrate,Chlorambucil,calibrated,20261126,1.0,0.06811
+Dasatinib Hydrate,Chlorambucil,calibrated,20261127,1.0,0.06355272
+Dasatinib Hydrate,Chlorambucil,calibrated,20261128,1.0,0.07588763
+Dasatinib Hydrate,Chlorambucil,rna,20261126,1.0,0.076305516
+Dasatinib Hydrate,Chlorambucil,rna,20261127,1.0,0.06838047
+Dasatinib Hydrate,Chlorambucil,rna,20261128,1.0,0.07745421
+Raloxifene Hydrochloride,5-Fluorouracil,original,20261126,0.0,0.09739839
+Raloxifene Hydrochloride,5-Fluorouracil,original,20261127,1.0,0.079963796
+Raloxifene Hydrochloride,5-Fluorouracil,original,20261128,1.0,0.061060287
+Raloxifene Hydrochloride,5-Fluorouracil,calibrated,20261126,0.0,0.09739839
+Raloxifene Hydrochloride,5-Fluorouracil,calibrated,20261127,1.0,0.079963796
+Raloxifene Hydrochloride,5-Fluorouracil,calibrated,20261128,1.0,0.061060287
+Raloxifene Hydrochloride,5-Fluorouracil,rna,20261126,0.0,0.10244395
+Raloxifene Hydrochloride,5-Fluorouracil,rna,20261127,1.0,0.08229995
+Raloxifene Hydrochloride,5-Fluorouracil,rna,20261128,1.0,0.06391135
+Raloxifene Hydrochloride,Chlorambucil,original,20261126,1.0,0.06057843
+Raloxifene Hydrochloride,Chlorambucil,original,20261127,1.0,0.063786
+Raloxifene Hydrochloride,Chlorambucil,original,20261128,1.0,0.06411821
+Raloxifene Hydrochloride,Chlorambucil,calibrated,20261126,1.0,0.06057843
+Raloxifene Hydrochloride,Chlorambucil,calibrated,20261127,1.0,0.063786
+Raloxifene Hydrochloride,Chlorambucil,calibrated,20261128,1.0,0.06411821
+Raloxifene Hydrochloride,Chlorambucil,rna,20261126,1.0,0.06273346
+Raloxifene Hydrochloride,Chlorambucil,rna,20261127,1.0,0.0664114
+Raloxifene Hydrochloride,Chlorambucil,rna,20261128,1.0,0.06351612
+Raloxifene Hydrochloride,Dasatinib Hydrate,original,20261126,0.0,0.07712734
+Raloxifene Hydrochloride,Dasatinib Hydrate,original,20261127,0.0,0.08022508
+Raloxifene Hydrochloride,Dasatinib Hydrate,original,20261128,1.0,0.070538275
+Raloxifene Hydrochloride,Dasatinib Hydrate,calibrated,20261126,0.0,0.07712734
+Raloxifene Hydrochloride,Dasatinib Hydrate,calibrated,20261127,0.0,0.08022508
+Raloxifene Hydrochloride,Dasatinib Hydrate,calibrated,20261128,1.0,0.070538275
+Raloxifene Hydrochloride,Dasatinib Hydrate,rna,20261126,0.0,0.08183836
+Raloxifene Hydrochloride,Dasatinib Hydrate,rna,20261127,0.0,0.08550029
+Raloxifene Hydrochloride,Dasatinib Hydrate,rna,20261128,1.0,0.07294662

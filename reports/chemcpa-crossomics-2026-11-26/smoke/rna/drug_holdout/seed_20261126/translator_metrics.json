@@ -1,0 +1,10 @@
+{
+  "cross": {
+    "true_test_standardized_mse": 0.7303415536880493,
+    "n_test": 181
+  },
+  "shuffled": {
+    "true_test_standardized_mse": 1.0200695991516113,
+    "n_test": 181
+  }
+}

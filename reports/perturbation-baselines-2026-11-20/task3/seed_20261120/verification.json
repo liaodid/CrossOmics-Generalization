@@ -1,0 +1,31 @@
+{
+  "cohort": "task3",
+  "seed": 20261120,
+  "passed": true,
+  "checks": [
+    "source alignment",
+    "unique feature IDs",
+    "drug and identical fingerprint split isolation",
+    "train-only state imputation and scaling",
+    "training-complete targets",
+    "saved model reconstruction",
+    "Ridge normal equations",
+    "training mean and cell mean baselines",
+    "observed masks",
+    "independent per-condition MSE/MAE and macro-drug MSE",
+    "validation-selected alpha"
+  ],
+  "ridge_relative_normal_equation_residual": 6.661733881720673e-14,
+  "target_coverage": {
+    "validation": {
+      "min_observed": 320,
+      "max_observed": 331,
+      "fraction": 0.999496475327291
+    },
+    "test": {
+      "min_observed": 273,
+      "max_observed": 331,
+      "fraction": 0.9991068868943921
+    }
+  }
+}

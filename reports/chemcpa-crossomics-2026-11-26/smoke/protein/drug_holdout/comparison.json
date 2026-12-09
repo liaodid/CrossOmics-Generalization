@@ -1,0 +1,26 @@
+{
+  "single": {
+    "cross_mse_reduction": -0.039181907559169504,
+    "paired_drug_bootstrap_95ci": [
+      -0.05174261637166716,
+      -0.024859045453951303
+    ],
+    "n_drugs": 13
+  },
+  "capacity": {
+    "cross_mse_reduction": 0.05720846438464422,
+    "paired_drug_bootstrap_95ci": [
+      0.042904239795081164,
+      0.07370310285039032
+    ],
+    "n_drugs": 13
+  },
+  "shuffled": {
+    "cross_mse_reduction": 0.017649682265689415,
+    "paired_drug_bootstrap_95ci": [
+      0.008035917017219918,
+      0.025092799020204906
+    ],
+    "n_drugs": 13
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "validation": {
+    "n_models": 145,
+    "n_proteins": 1002,
+    "n_scored_proteins": 1002,
+    "observed_fraction": 0.9988574574987955,
+    "median_pearson": 0.5358306989417964,
+    "median_spearman": 0.524535506219493,
+    "median_r2": 0.27635538947959243,
+    "mean_r2": 0.2861210818334637,
+    "median_baseline_r2": -0.0039586749554659795,
+    "macro_mse": 0.3449928442290921,
+    "macro_baseline_mse": 0.5139828412802318,
+    "relative_macro_mse_reduction": 0.3287852890773908,
+    "fraction_proteins_better_than_mean": 0.999001996007984
+  },
+  "test": {
+    "n_models": 181,
+    "n_proteins": 1002,
+    "n_scored_proteins": 1002,
+    "observed_fraction": 0.999663656113188,
+    "median_pearson": 0.5784631547069102,
+    "median_spearman": 0.573720478416611,
+    "median_r2": 0.3207974139088869,
+    "mean_r2": 0.3269914811556971,
+    "median_baseline_r2": -0.005090869003534282,
+    "macro_mse": 0.33364400678033185,
+    "macro_baseline_mse": 0.5246668338342003,
+    "relative_macro_mse_reduction": 0.3640840524602962,
+    "fraction_proteins_better_than_mean": 1.0
+  },
+  "ptds_holdout": {
+    "n_models": 17,
+    "n_proteins": 1002,
+    "n_scored_proteins": 1002,
+    "observed_fraction": 0.9994716449454033,
+    "median_pearson": 0.4074943938783584,
+    "median_spearman": 0.38480392156862747,
+    "median_r2": 0.05612829548681736,
+    "mean_r2": 0.03513339315970338,
+    "median_baseline_r2": -0.06044844057210064,
+    "macro_mse": 0.35319334950241954,
+    "macro_baseline_mse": 0.4315812541558521,
+    "relative_macro_mse_reduction": 0.18162953997331222,
+    "fraction_proteins_better_than_mean": 0.7654690618762475
+  },
+  "test_Broad": {
+    "n_models": 110,
+    "median_pearson": 0.5836207350809302,
+    "median_r2": 0.31866216343181386,
+    "relative_macro_mse_reduction": 0.35957298814676986
+  },
+  "test_Sanger": {
+    "n_models": 71,
+    "median_pearson": 0.5905112603361513,
+    "median_r2": 0.3175421250499203,
+    "relative_macro_mse_reduction": 0.3714790052620308
+  }
+}

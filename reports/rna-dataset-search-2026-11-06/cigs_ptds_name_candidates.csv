@@ -1,0 +1,48 @@
+﻿ptds_drug,cigs_drug,library,catalog_id,cas,match_basis,status,source_sheet
+5-Fluorouracil,5-Fluorouracil,MCE,HY_90006,51-21-8,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Abemaciclib,Abemaciclib,MCE,HY_16297A,1231929-97-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Afatinib Dimaleate,Afatinib (dimaleate),MCE,HY_10261A,850140-73-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Alpelisib,Alpelisib,MCE,HY_15244,1217486-61-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Anastrozole,Anastrozole,MCE,HY_14274,120511-73-1,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Bexarotene,Bexarotene,MCE,HY_14171,153559-49-0,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Capecitabine,Capecitabine,MCE,HY_B0016,154361-50-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Chlorambucil,Chlorambucil,MCE,HY_13593,305-03-3,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Decitabine,Decitabine,MCE,HY_A0004,2353-33-5,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Docetaxel,Docetaxel,MCE,HY_B0011,114977-28-5,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Doxorubicin Hydrochloride,Doxorubicin (hydrochloride),MCE,HY_15142,25316-40-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Entrectinib,Entrectinib,MCE,HY_12678,1108743-60-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Enzalutamide,Enzalutamide,MCE,HY_70002,915087-33-1,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Epirubicin Hydrochloride,Epirubicin (hydrochloride),MCE,HY_13624A,56390-09-1,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Erlotinib Hydrochloride,Erlotinib (Hydrochloride),MCE,HY_12008,183319-69-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Estradiol,Estradiol,MCE,HY_B0141,50-28-2,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Everolimus,Everolimus,MCE,HY_10218,159351-69-6,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Fulvestrant,Fulvestrant,MCE,HY_13636,129453-61-8,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Gemcitabine Hydrochloride,Gemcitabine (hydrochloride),MCE,HY_B0003,122111-03-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Indocyanine Green,Indocyanine green,MCE,HY_D0711,3599-32-4,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Irinotecan hydrochloride,Irinotecan (hydrochloride),MCE,HY_16562A,100286-90-6,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Ixabepilone,Ixabepilone,MCE,HY_10222,219989-84-1,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Medroxyprogesterone Acetate,Medroxyprogesterone acetate,MCE,HY_B0469,71-58-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Methotrexate,Methotrexate,MCE,HY_14519,59-05-2,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Niraparib Tosylate,Niraparib (tosylate),MCE,HY_10619B,1038915-73-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Olaparib,Olaparib,MCE,HY_10162,763113-22-0,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Oxaliplatin,Oxaliplatin,MCE,HY_17371,61825-94-3,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Paclitaxel,Paclitaxel,MCE,HY_B0015,33069-62-4,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Pazopanib Hydrochloride,Pazopanib (Hydrochloride),MCE,HY_12009,635702-64-6,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Phenylephrine Hydrochloride,Phenylephrine (hydrochloride),MCE,HY_B0471,61-76-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Raloxifene Hydrochloride,Raloxifene (hydrochloride),MCE,HY_13738A,82640-04-8,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Ribociclib Succinate,Ribociclib succinate,MCE,HY_15777B,1374639-75-4,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Selumetinib sulfate,Selumetinib (sulfate),MCE,HY_50706A,943332-08-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Sonidegib Diphosphate,Sonidegib (diphosphate),MCE,HY_16582,1218778-77-8,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Sorafenib Tosylate,Sorafenib (Tosylate),MCE,HY_10201A,475207-59-1,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Talazoparib,Talazoparib,MCE,HY_16106,1207456-01-6,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Temozolomide,Temozolomide,MCE,HY_17364,85622-93-1,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Toremifene citrate,Toremifene (citrate),MCE,HY_B0005,89778-27-8,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Tucatinib,Tucatinib,MCE,HY_16069,937263-43-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Vandetanib,Vandetanib,MCE,HY_10260,443913-73-3,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Verteporfin,Verteporfin,MCE,HY_B0146,129497-78-5,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Vincristine Sulfate,Vincristine (sulfate),MCE,HY_N0488,2068-78-2,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Vorinostat,Vorinostat,MCE,HY_10221,149647-78-9,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+hydrocortisone,Hydrocortisone,MCE,HY_N0583,50-23-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 3
+Paclitaxel,Paclitaxel,TCM,Cpd0707,33069-62-4,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 4
+Vincristine Sulfate,Vincristine sulfate,TCM,Cpd1472,2068-78-2,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 4
+hydrocortisone,Hydrocortisone,TCM,Cpd1171,50-23-7,case/punctuation/space-normalized name only,"library_candidate; structure, observed samples and QC NOT verified",Supplementary Table 4

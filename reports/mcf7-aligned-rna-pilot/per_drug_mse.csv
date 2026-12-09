@@ -1,0 +1,529 @@
+protocol,drug,seed,model,mse
+original_weights_4,5-Fluorouracil,20261126,original,0.026665518
+original_weights_4,5-Fluorouracil,20261127,original,0.019062905
+original_weights_4,5-Fluorouracil,20261128,original,0.017074442
+original_weights_4,5-Fluorouracil,20261126,calibrated,0.025216889
+original_weights_4,5-Fluorouracil,20261127,calibrated,0.019380825
+original_weights_4,5-Fluorouracil,20261128,calibrated,0.018994953
+original_weights_4,5-Fluorouracil,20261126,rna,0.028265357
+original_weights_4,5-Fluorouracil,20261127,rna,0.021604326
+original_weights_4,5-Fluorouracil,20261128,rna,0.0199928
+original_weights_4,5-Fluorouracil,20261126,shuffled,0.028176038
+original_weights_4,5-Fluorouracil,20261127,shuffled,0.021974672
+original_weights_4,5-Fluorouracil,20261128,shuffled,0.02188655
+original_weights_4,Chlorambucil,20261126,original,0.046556145
+original_weights_4,Chlorambucil,20261127,original,0.039091185
+original_weights_4,Chlorambucil,20261128,original,0.04771474
+original_weights_4,Chlorambucil,20261126,calibrated,0.053921632
+original_weights_4,Chlorambucil,20261127,calibrated,0.047839176
+original_weights_4,Chlorambucil,20261128,calibrated,0.06246273
+original_weights_4,Chlorambucil,20261126,rna,0.055196427
+original_weights_4,Chlorambucil,20261127,rna,0.049067207
+original_weights_4,Chlorambucil,20261128,rna,0.06307868
+original_weights_4,Chlorambucil,20261126,shuffled,0.054420542
+original_weights_4,Chlorambucil,20261127,shuffled,0.04811609
+original_weights_4,Chlorambucil,20261128,shuffled,0.0626101
+original_weights_4,Dasatinib Hydrate,20261126,original,0.026642019
+original_weights_4,Dasatinib Hydrate,20261127,original,0.01653155
+original_weights_4,Dasatinib Hydrate,20261128,original,0.013734233
+original_weights_4,Dasatinib Hydrate,20261126,calibrated,0.028069258
+original_weights_4,Dasatinib Hydrate,20261127,calibrated,0.019032646
+original_weights_4,Dasatinib Hydrate,20261128,calibrated,0.012418052
+original_weights_4,Dasatinib Hydrate,20261126,rna,0.037899468
+original_weights_4,Dasatinib Hydrate,20261127,rna,0.02200065
+original_weights_4,Dasatinib Hydrate,20261128,rna,0.015083627
+original_weights_4,Dasatinib Hydrate,20261126,shuffled,0.028050791
+original_weights_4,Dasatinib Hydrate,20261127,shuffled,0.019545492
+original_weights_4,Dasatinib Hydrate,20261128,shuffled,0.012969537
+original_weights_4,Raloxifene Hydrochloride,20261126,original,0.07215285
+original_weights_4,Raloxifene Hydrochloride,20261127,original,0.07270214
+original_weights_4,Raloxifene Hydrochloride,20261128,original,0.05957373
+original_weights_4,Raloxifene Hydrochloride,20261126,calibrated,0.07709517
+original_weights_4,Raloxifene Hydrochloride,20261127,calibrated,0.082888335
+original_weights_4,Raloxifene Hydrochloride,20261128,calibrated,0.06806496
+original_weights_4,Raloxifene Hydrochloride,20261126,rna,0.078519374
+original_weights_4,Raloxifene Hydrochloride,20261127,rna,0.086807474
+original_weights_4,Raloxifene Hydrochloride,20261128,rna,0.07230004
+original_weights_4,Raloxifene Hydrochloride,20261126,shuffled,0.07980954
+original_weights_4,Raloxifene Hydrochloride,20261127,shuffled,0.084503956
+original_weights_4,Raloxifene Hydrochloride,20261128,shuffled,0.069721796
+leave_drug_out_20,5-Fluorouracil,20261126,original,0.031677652
+leave_drug_out_20,5-Fluorouracil,20261127,original,0.020978741
+leave_drug_out_20,5-Fluorouracil,20261128,original,0.019100428
+leave_drug_out_20,5-Fluorouracil,20261126,calibrated,0.03617988
+leave_drug_out_20,5-Fluorouracil,20261127,calibrated,0.03659005
+leave_drug_out_20,5-Fluorouracil,20261128,calibrated,0.031586606
+leave_drug_out_20,5-Fluorouracil,20261126,rna,0.051379528
+leave_drug_out_20,5-Fluorouracil,20261127,rna,0.04151425
+leave_drug_out_20,5-Fluorouracil,20261128,rna,0.034833595
+leave_drug_out_20,5-Fluorouracil,20261126,shuffled,0.043977663
+leave_drug_out_20,5-Fluorouracil,20261127,shuffled,0.044892687
+leave_drug_out_20,5-Fluorouracil,20261128,shuffled,0.039555475
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261126,original,0.027887994
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261127,original,0.0139630325
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261128,original,0.015318799
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261126,calibrated,0.034727536
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261127,calibrated,0.033704698
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261128,calibrated,0.030083992
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261126,rna,0.039515648
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261127,rna,0.038517725
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261128,rna,0.03579166
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261126,shuffled,0.034835123
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261127,shuffled,0.033759154
+leave_drug_out_20,Aminolevulinic Acid Hydrochloride,20261128,shuffled,0.030193202
+leave_drug_out_20,Anastrozole,20261126,original,0.02516923
+leave_drug_out_20,Anastrozole,20261127,original,0.051629182
+leave_drug_out_20,Anastrozole,20261128,original,0.03231173
+leave_drug_out_20,Anastrozole,20261126,calibrated,0.017997509
+leave_drug_out_20,Anastrozole,20261127,calibrated,0.024509761
+leave_drug_out_20,Anastrozole,20261128,calibrated,0.014177995
+leave_drug_out_20,Anastrozole,20261126,rna,0.0160455
+leave_drug_out_20,Anastrozole,20261127,rna,0.022320967
+leave_drug_out_20,Anastrozole,20261128,rna,0.0111446185
+leave_drug_out_20,Anastrozole,20261126,shuffled,0.018784724
+leave_drug_out_20,Anastrozole,20261127,shuffled,0.025384312
+leave_drug_out_20,Anastrozole,20261128,shuffled,0.01500053
+leave_drug_out_20,Bexarotene,20261126,original,0.0267838
+leave_drug_out_20,Bexarotene,20261127,original,0.026541108
+leave_drug_out_20,Bexarotene,20261128,original,0.02390116
+leave_drug_out_20,Bexarotene,20261126,calibrated,0.03066836
+leave_drug_out_20,Bexarotene,20261127,calibrated,0.020176264
+leave_drug_out_20,Bexarotene,20261128,calibrated,0.019516872
+leave_drug_out_20,Bexarotene,20261126,rna,0.033148024
+leave_drug_out_20,Bexarotene,20261127,rna,0.02349747
+leave_drug_out_20,Bexarotene,20261128,rna,0.022865802
+leave_drug_out_20,Bexarotene,20261126,shuffled,0.031376705
+leave_drug_out_20,Bexarotene,20261127,shuffled,0.021075163
+leave_drug_out_20,Bexarotene,20261128,shuffled,0.020183198
+leave_drug_out_20,Bosutinib Monohydrate,20261126,original,0.023737438
+leave_drug_out_20,Bosutinib Monohydrate,20261127,original,0.038897958
+leave_drug_out_20,Bosutinib Monohydrate,20261128,original,0.022374302
+leave_drug_out_20,Bosutinib Monohydrate,20261126,calibrated,0.016852407
+leave_drug_out_20,Bosutinib Monohydrate,20261127,calibrated,0.02082448
+leave_drug_out_20,Bosutinib Monohydrate,20261128,calibrated,0.01320711
+leave_drug_out_20,Bosutinib Monohydrate,20261126,rna,0.015726317
+leave_drug_out_20,Bosutinib Monohydrate,20261127,rna,0.0191436
+leave_drug_out_20,Bosutinib Monohydrate,20261128,rna,0.013313916
+leave_drug_out_20,Bosutinib Monohydrate,20261126,shuffled,0.019160857
+leave_drug_out_20,Bosutinib Monohydrate,20261127,shuffled,0.023645947
+leave_drug_out_20,Bosutinib Monohydrate,20261128,shuffled,0.015382466
+leave_drug_out_20,Chlorambucil,20261126,original,0.037407488
+leave_drug_out_20,Chlorambucil,20261127,original,0.03313751
+leave_drug_out_20,Chlorambucil,20261128,original,0.035144728
+leave_drug_out_20,Chlorambucil,20261126,calibrated,0.03621367
+leave_drug_out_20,Chlorambucil,20261127,calibrated,0.030928254
+leave_drug_out_20,Chlorambucil,20261128,calibrated,0.03710289
+leave_drug_out_20,Chlorambucil,20261126,rna,0.037923004
+leave_drug_out_20,Chlorambucil,20261127,rna,0.030726993
+leave_drug_out_20,Chlorambucil,20261128,rna,0.037868213
+leave_drug_out_20,Chlorambucil,20261126,shuffled,0.036473684
+leave_drug_out_20,Chlorambucil,20261127,shuffled,0.03131087
+leave_drug_out_20,Chlorambucil,20261128,shuffled,0.037479226
+leave_drug_out_20,Cyclophosphamide,20261126,original,0.034014437
+leave_drug_out_20,Cyclophosphamide,20261127,original,0.022436429
+leave_drug_out_20,Cyclophosphamide,20261128,original,0.024307702
+leave_drug_out_20,Cyclophosphamide,20261126,calibrated,0.03512063
+leave_drug_out_20,Cyclophosphamide,20261127,calibrated,0.040325366
+leave_drug_out_20,Cyclophosphamide,20261128,calibrated,0.027880196
+leave_drug_out_20,Cyclophosphamide,20261126,rna,0.035997868
+leave_drug_out_20,Cyclophosphamide,20261127,rna,0.045078065
+leave_drug_out_20,Cyclophosphamide,20261128,rna,0.03104336
+leave_drug_out_20,Cyclophosphamide,20261126,shuffled,0.03518501
+leave_drug_out_20,Cyclophosphamide,20261127,shuffled,0.040156234
+leave_drug_out_20,Cyclophosphamide,20261128,shuffled,0.027889822
+leave_drug_out_20,Dasatinib Hydrate,20261126,original,0.024285123
+leave_drug_out_20,Dasatinib Hydrate,20261127,original,0.03641675
+leave_drug_out_20,Dasatinib Hydrate,20261128,original,0.029784372
+leave_drug_out_20,Dasatinib Hydrate,20261126,calibrated,0.018801646
+leave_drug_out_20,Dasatinib Hydrate,20261127,calibrated,0.016308459
+leave_drug_out_20,Dasatinib Hydrate,20261128,calibrated,0.0134545835
+leave_drug_out_20,Dasatinib Hydrate,20261126,rna,0.019228594
+leave_drug_out_20,Dasatinib Hydrate,20261127,rna,0.01744112
+leave_drug_out_20,Dasatinib Hydrate,20261128,rna,0.014646255
+leave_drug_out_20,Dasatinib Hydrate,20261126,shuffled,0.020408792
+leave_drug_out_20,Dasatinib Hydrate,20261127,shuffled,0.017837545
+leave_drug_out_20,Dasatinib Hydrate,20261128,shuffled,0.0148303965
+leave_drug_out_20,Enzalutamide,20261126,original,0.012787954
+leave_drug_out_20,Enzalutamide,20261127,original,0.025853042
+leave_drug_out_20,Enzalutamide,20261128,original,0.029397015
+leave_drug_out_20,Enzalutamide,20261126,calibrated,0.009232261
+leave_drug_out_20,Enzalutamide,20261127,calibrated,0.010870514
+leave_drug_out_20,Enzalutamide,20261128,calibrated,0.012234806
+leave_drug_out_20,Enzalutamide,20261126,rna,0.0072713727
+leave_drug_out_20,Enzalutamide,20261127,rna,0.009192735
+leave_drug_out_20,Enzalutamide,20261128,rna,0.009475649
+leave_drug_out_20,Enzalutamide,20261126,shuffled,0.010104762
+leave_drug_out_20,Enzalutamide,20261127,shuffled,0.011652776
+leave_drug_out_20,Enzalutamide,20261128,shuffled,0.012950989
+leave_drug_out_20,Erlotinib Hydrochloride,20261126,original,0.021789767
+leave_drug_out_20,Erlotinib Hydrochloride,20261127,original,0.016856834
+leave_drug_out_20,Erlotinib Hydrochloride,20261128,original,0.023660969
+leave_drug_out_20,Erlotinib Hydrochloride,20261126,calibrated,0.014719867
+leave_drug_out_20,Erlotinib Hydrochloride,20261127,calibrated,0.016160192
+leave_drug_out_20,Erlotinib Hydrochloride,20261128,calibrated,0.012671236
+leave_drug_out_20,Erlotinib Hydrochloride,20261126,rna,0.019221934
+leave_drug_out_20,Erlotinib Hydrochloride,20261127,rna,0.021078054
+leave_drug_out_20,Erlotinib Hydrochloride,20261128,rna,0.014390355
+leave_drug_out_20,Erlotinib Hydrochloride,20261126,shuffled,0.014954966
+leave_drug_out_20,Erlotinib Hydrochloride,20261127,shuffled,0.016480196
+leave_drug_out_20,Erlotinib Hydrochloride,20261128,shuffled,0.013144883
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261126,original,0.025083035
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261127,original,0.024268277
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261128,original,0.021872247
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261126,calibrated,0.017148731
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261127,calibrated,0.015165422
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261128,calibrated,0.0154951345
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261126,rna,0.01743342
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261127,rna,0.015460158
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261128,rna,0.016555287
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261126,shuffled,0.017732127
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261127,shuffled,0.015717857
+leave_drug_out_20,Lapatinib Ditosylate Hydrate,20261128,shuffled,0.01596975
+leave_drug_out_20,Letrozole (=#52),20261126,original,0.08086804
+leave_drug_out_20,Letrozole (=#52),20261127,original,0.15116389
+leave_drug_out_20,Letrozole (=#52),20261128,original,0.10692312
+leave_drug_out_20,Letrozole (=#52),20261126,calibrated,0.08726969
+leave_drug_out_20,Letrozole (=#52),20261127,calibrated,0.11440317
+leave_drug_out_20,Letrozole (=#52),20261128,calibrated,0.082759716
+leave_drug_out_20,Letrozole (=#52),20261126,rna,0.08673878
+leave_drug_out_20,Letrozole (=#52),20261127,rna,0.111679964
+leave_drug_out_20,Letrozole (=#52),20261128,rna,0.07990485
+leave_drug_out_20,Letrozole (=#52),20261126,shuffled,0.08845795
+leave_drug_out_20,Letrozole (=#52),20261127,shuffled,0.115937226
+leave_drug_out_20,Letrozole (=#52),20261128,shuffled,0.084102765
+leave_drug_out_20,Olaparib,20261126,original,0.027491542
+leave_drug_out_20,Olaparib,20261127,original,0.014322174
+leave_drug_out_20,Olaparib,20261128,original,0.015537439
+leave_drug_out_20,Olaparib,20261126,calibrated,0.033985324
+leave_drug_out_20,Olaparib,20261127,calibrated,0.03035811
+leave_drug_out_20,Olaparib,20261128,calibrated,0.031538647
+leave_drug_out_20,Olaparib,20261126,rna,0.036801264
+leave_drug_out_20,Olaparib,20261127,rna,0.031262856
+leave_drug_out_20,Olaparib,20261128,rna,0.033149473
+leave_drug_out_20,Olaparib,20261126,shuffled,0.034027983
+leave_drug_out_20,Olaparib,20261127,shuffled,0.030377897
+leave_drug_out_20,Olaparib,20261128,shuffled,0.031480767
+leave_drug_out_20,Pazopanib Hydrochloride,20261126,original,0.022861952
+leave_drug_out_20,Pazopanib Hydrochloride,20261127,original,0.023109375
+leave_drug_out_20,Pazopanib Hydrochloride,20261128,original,0.022807743
+leave_drug_out_20,Pazopanib Hydrochloride,20261126,calibrated,0.01693727
+leave_drug_out_20,Pazopanib Hydrochloride,20261127,calibrated,0.019579351
+leave_drug_out_20,Pazopanib Hydrochloride,20261128,calibrated,0.020306554
+leave_drug_out_20,Pazopanib Hydrochloride,20261126,rna,0.016522948
+leave_drug_out_20,Pazopanib Hydrochloride,20261127,rna,0.019405477
+leave_drug_out_20,Pazopanib Hydrochloride,20261128,rna,0.02064627
+leave_drug_out_20,Pazopanib Hydrochloride,20261126,shuffled,0.018017162
+leave_drug_out_20,Pazopanib Hydrochloride,20261127,shuffled,0.02069589
+leave_drug_out_20,Pazopanib Hydrochloride,20261128,shuffled,0.021151077
+leave_drug_out_20,Raloxifene Hydrochloride,20261126,original,0.061709676
+leave_drug_out_20,Raloxifene Hydrochloride,20261127,original,0.08156849
+leave_drug_out_20,Raloxifene Hydrochloride,20261128,original,0.07585856
+leave_drug_out_20,Raloxifene Hydrochloride,20261126,calibrated,0.06040938
+leave_drug_out_20,Raloxifene Hydrochloride,20261127,calibrated,0.06788386
+leave_drug_out_20,Raloxifene Hydrochloride,20261128,calibrated,0.068797186
+leave_drug_out_20,Raloxifene Hydrochloride,20261126,rna,0.064550936
+leave_drug_out_20,Raloxifene Hydrochloride,20261127,rna,0.073657565
+leave_drug_out_20,Raloxifene Hydrochloride,20261128,rna,0.07011928
+leave_drug_out_20,Raloxifene Hydrochloride,20261126,shuffled,0.062237497
+leave_drug_out_20,Raloxifene Hydrochloride,20261127,shuffled,0.069901496
+leave_drug_out_20,Raloxifene Hydrochloride,20261128,shuffled,0.07074131
+leave_drug_out_20,Selumetinib sulfate,20261126,original,0.036686968
+leave_drug_out_20,Selumetinib sulfate,20261127,original,0.055697788
+leave_drug_out_20,Selumetinib sulfate,20261128,original,0.04741434
+leave_drug_out_20,Selumetinib sulfate,20261126,calibrated,0.039638806
+leave_drug_out_20,Selumetinib sulfate,20261127,calibrated,0.03541778
+leave_drug_out_20,Selumetinib sulfate,20261128,calibrated,0.033730082
+leave_drug_out_20,Selumetinib sulfate,20261126,rna,0.041408215
+leave_drug_out_20,Selumetinib sulfate,20261127,rna,0.033488706
+leave_drug_out_20,Selumetinib sulfate,20261128,rna,0.031667113
+leave_drug_out_20,Selumetinib sulfate,20261126,shuffled,0.040164806
+leave_drug_out_20,Selumetinib sulfate,20261127,shuffled,0.036449734
+leave_drug_out_20,Selumetinib sulfate,20261128,shuffled,0.034565765
+leave_drug_out_20,Sorafenib Tosylate,20261126,original,0.023079028
+leave_drug_out_20,Sorafenib Tosylate,20261127,original,0.04166329
+leave_drug_out_20,Sorafenib Tosylate,20261128,original,0.041115206
+leave_drug_out_20,Sorafenib Tosylate,20261126,calibrated,0.01395099
+leave_drug_out_20,Sorafenib Tosylate,20261127,calibrated,0.017275209
+leave_drug_out_20,Sorafenib Tosylate,20261128,calibrated,0.018618785
+leave_drug_out_20,Sorafenib Tosylate,20261126,rna,0.02185499
+leave_drug_out_20,Sorafenib Tosylate,20261127,rna,0.035615187
+leave_drug_out_20,Sorafenib Tosylate,20261128,rna,0.03641626
+leave_drug_out_20,Sorafenib Tosylate,20261126,shuffled,0.018486984
+leave_drug_out_20,Sorafenib Tosylate,20261127,shuffled,0.021253226
+leave_drug_out_20,Sorafenib Tosylate,20261128,shuffled,0.022139462
+leave_drug_out_20,Temozolomide,20261126,original,0.022947555
+leave_drug_out_20,Temozolomide,20261127,original,0.048732262
+leave_drug_out_20,Temozolomide,20261128,original,0.054631654
+leave_drug_out_20,Temozolomide,20261126,calibrated,0.019541932
+leave_drug_out_20,Temozolomide,20261127,calibrated,0.029005116
+leave_drug_out_20,Temozolomide,20261128,calibrated,0.032673106
+leave_drug_out_20,Temozolomide,20261126,rna,0.016831683
+leave_drug_out_20,Temozolomide,20261127,rna,0.024726996
+leave_drug_out_20,Temozolomide,20261128,rna,0.0282063
+leave_drug_out_20,Temozolomide,20261126,shuffled,0.02094814
+leave_drug_out_20,Temozolomide,20261127,shuffled,0.030302387
+leave_drug_out_20,Temozolomide,20261128,shuffled,0.033856023
+leave_drug_out_20,Vandetanib,20261126,original,0.01891176
+leave_drug_out_20,Vandetanib,20261127,original,0.013349494
+leave_drug_out_20,Vandetanib,20261128,original,0.015871942
+leave_drug_out_20,Vandetanib,20261126,calibrated,0.014408086
+leave_drug_out_20,Vandetanib,20261127,calibrated,0.018973239
+leave_drug_out_20,Vandetanib,20261128,calibrated,0.012675959
+leave_drug_out_20,Vandetanib,20261126,rna,0.0152929695
+leave_drug_out_20,Vandetanib,20261127,rna,0.019601861
+leave_drug_out_20,Vandetanib,20261128,rna,0.01315683
+leave_drug_out_20,Vandetanib,20261126,shuffled,0.015440624
+leave_drug_out_20,Vandetanib,20261127,shuffled,0.020036606
+leave_drug_out_20,Vandetanib,20261128,shuffled,0.01374048
+leave_drug_out_20,Vorinostat,20261126,original,0.061423574
+leave_drug_out_20,Vorinostat,20261127,original,0.03280405
+leave_drug_out_20,Vorinostat,20261128,original,0.035558537
+leave_drug_out_20,Vorinostat,20261126,calibrated,0.07180901
+leave_drug_out_20,Vorinostat,20261127,calibrated,0.056876175
+leave_drug_out_20,Vorinostat,20261128,calibrated,0.056306433
+leave_drug_out_20,Vorinostat,20261126,rna,0.08139629
+leave_drug_out_20,Vorinostat,20261127,rna,0.07053731
+leave_drug_out_20,Vorinostat,20261128,rna,0.06405432
+leave_drug_out_20,Vorinostat,20261126,shuffled,0.08161001
+leave_drug_out_20,Vorinostat,20261127,shuffled,0.068254575
+leave_drug_out_20,Vorinostat,20261128,shuffled,0.06575293
+qc_pass_only,5-Fluorouracil,20261126,original,0.031677652
+qc_pass_only,5-Fluorouracil,20261127,original,0.020978741
+qc_pass_only,5-Fluorouracil,20261128,original,0.019100428
+qc_pass_only,5-Fluorouracil,20261126,calibrated,0.03617988
+qc_pass_only,5-Fluorouracil,20261127,calibrated,0.03659005
+qc_pass_only,5-Fluorouracil,20261128,calibrated,0.031586606
+qc_pass_only,5-Fluorouracil,20261126,rna,0.048804652
+qc_pass_only,5-Fluorouracil,20261127,rna,0.039850127
+qc_pass_only,5-Fluorouracil,20261128,rna,0.033294316
+qc_pass_only,5-Fluorouracil,20261126,shuffled,0.04405217
+qc_pass_only,5-Fluorouracil,20261127,shuffled,0.04502976
+qc_pass_only,5-Fluorouracil,20261128,shuffled,0.039760116
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261126,original,0.027887994
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261127,original,0.0139630325
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261128,original,0.015318799
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261126,calibrated,0.034727536
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261127,calibrated,0.033704698
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261128,calibrated,0.030083992
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261126,rna,0.03916814
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261127,rna,0.03774935
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261128,rna,0.03554894
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261126,shuffled,0.035186388
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261127,shuffled,0.0341763
+qc_pass_only,Aminolevulinic Acid Hydrochloride,20261128,shuffled,0.03052899
+qc_pass_only,Anastrozole,20261126,original,0.02516923
+qc_pass_only,Anastrozole,20261127,original,0.051629182
+qc_pass_only,Anastrozole,20261128,original,0.03231173
+qc_pass_only,Anastrozole,20261126,calibrated,0.017997509
+qc_pass_only,Anastrozole,20261127,calibrated,0.024509761
+qc_pass_only,Anastrozole,20261128,calibrated,0.014177995
+qc_pass_only,Anastrozole,20261126,rna,0.015264161
+qc_pass_only,Anastrozole,20261127,rna,0.021350995
+qc_pass_only,Anastrozole,20261128,rna,0.010914055
+qc_pass_only,Anastrozole,20261126,shuffled,0.018872065
+qc_pass_only,Anastrozole,20261127,shuffled,0.025499845
+qc_pass_only,Anastrozole,20261128,shuffled,0.015051227
+qc_pass_only,Bexarotene,20261126,original,0.0267838
+qc_pass_only,Bexarotene,20261127,original,0.026541108
+qc_pass_only,Bexarotene,20261128,original,0.02390116
+qc_pass_only,Bexarotene,20261126,calibrated,0.03066836
+qc_pass_only,Bexarotene,20261127,calibrated,0.020176264
+qc_pass_only,Bexarotene,20261128,calibrated,0.019516872
+qc_pass_only,Bexarotene,20261126,rna,0.03250804
+qc_pass_only,Bexarotene,20261127,rna,0.023111962
+qc_pass_only,Bexarotene,20261128,rna,0.023689969
+qc_pass_only,Bexarotene,20261126,shuffled,0.031336453
+qc_pass_only,Bexarotene,20261127,shuffled,0.020981615
+qc_pass_only,Bexarotene,20261128,shuffled,0.020071412
+qc_pass_only,Bosutinib Monohydrate,20261126,original,0.023737438
+qc_pass_only,Bosutinib Monohydrate,20261127,original,0.038897958
+qc_pass_only,Bosutinib Monohydrate,20261128,original,0.022374302
+qc_pass_only,Bosutinib Monohydrate,20261126,calibrated,0.016852407
+qc_pass_only,Bosutinib Monohydrate,20261127,calibrated,0.02082448
+qc_pass_only,Bosutinib Monohydrate,20261128,calibrated,0.01320711
+qc_pass_only,Bosutinib Monohydrate,20261126,rna,0.01473074
+qc_pass_only,Bosutinib Monohydrate,20261127,rna,0.018755704
+qc_pass_only,Bosutinib Monohydrate,20261128,rna,0.012452616
+qc_pass_only,Bosutinib Monohydrate,20261126,shuffled,0.018779727
+qc_pass_only,Bosutinib Monohydrate,20261127,shuffled,0.023157017
+qc_pass_only,Bosutinib Monohydrate,20261128,shuffled,0.015044465
+qc_pass_only,Chlorambucil,20261126,original,0.037407488
+qc_pass_only,Chlorambucil,20261127,original,0.03313751
+qc_pass_only,Chlorambucil,20261128,original,0.035144728
+qc_pass_only,Chlorambucil,20261126,calibrated,0.03621367
+qc_pass_only,Chlorambucil,20261127,calibrated,0.030928254
+qc_pass_only,Chlorambucil,20261128,calibrated,0.03710289
+qc_pass_only,Chlorambucil,20261126,rna,0.036857948
+qc_pass_only,Chlorambucil,20261127,rna,0.032134764
+qc_pass_only,Chlorambucil,20261128,rna,0.037727132
+qc_pass_only,Chlorambucil,20261126,shuffled,0.0366799
+qc_pass_only,Chlorambucil,20261127,shuffled,0.031372547
+qc_pass_only,Chlorambucil,20261128,shuffled,0.03761707
+qc_pass_only,Cyclophosphamide,20261126,original,0.034014437
+qc_pass_only,Cyclophosphamide,20261127,original,0.022436429
+qc_pass_only,Cyclophosphamide,20261128,original,0.024307702
+qc_pass_only,Cyclophosphamide,20261126,calibrated,0.03512063
+qc_pass_only,Cyclophosphamide,20261127,calibrated,0.040325366
+qc_pass_only,Cyclophosphamide,20261128,calibrated,0.027880196
+qc_pass_only,Cyclophosphamide,20261126,rna,0.03632222
+qc_pass_only,Cyclophosphamide,20261127,rna,0.04567248
+qc_pass_only,Cyclophosphamide,20261128,rna,0.031188028
+qc_pass_only,Cyclophosphamide,20261126,shuffled,0.035553366
+qc_pass_only,Cyclophosphamide,20261127,shuffled,0.04052593
+qc_pass_only,Cyclophosphamide,20261128,shuffled,0.028257586
+qc_pass_only,Dasatinib Hydrate,20261126,original,0.024285123
+qc_pass_only,Dasatinib Hydrate,20261127,original,0.03641675
+qc_pass_only,Dasatinib Hydrate,20261128,original,0.029784372
+qc_pass_only,Dasatinib Hydrate,20261126,calibrated,0.018801646
+qc_pass_only,Dasatinib Hydrate,20261127,calibrated,0.016308459
+qc_pass_only,Dasatinib Hydrate,20261128,calibrated,0.0134545835
+qc_pass_only,Dasatinib Hydrate,20261126,rna,0.018933225
+qc_pass_only,Dasatinib Hydrate,20261127,rna,0.017709397
+qc_pass_only,Dasatinib Hydrate,20261128,rna,0.014596399
+qc_pass_only,Dasatinib Hydrate,20261126,shuffled,0.020396316
+qc_pass_only,Dasatinib Hydrate,20261127,shuffled,0.017823473
+qc_pass_only,Dasatinib Hydrate,20261128,shuffled,0.014830852
+qc_pass_only,Enzalutamide,20261126,original,0.012787954
+qc_pass_only,Enzalutamide,20261127,original,0.025853042
+qc_pass_only,Enzalutamide,20261128,original,0.029397015
+qc_pass_only,Enzalutamide,20261126,calibrated,0.009232261
+qc_pass_only,Enzalutamide,20261127,calibrated,0.010870514
+qc_pass_only,Enzalutamide,20261128,calibrated,0.012234806
+qc_pass_only,Enzalutamide,20261126,rna,0.0075744935
+qc_pass_only,Enzalutamide,20261127,rna,0.0091458475
+qc_pass_only,Enzalutamide,20261128,rna,0.010056762
+qc_pass_only,Enzalutamide,20261126,shuffled,0.010163047
+qc_pass_only,Enzalutamide,20261127,shuffled,0.011775208
+qc_pass_only,Enzalutamide,20261128,shuffled,0.013025417
+qc_pass_only,Erlotinib Hydrochloride,20261126,original,0.021789767
+qc_pass_only,Erlotinib Hydrochloride,20261127,original,0.016856834
+qc_pass_only,Erlotinib Hydrochloride,20261128,original,0.023660969
+qc_pass_only,Erlotinib Hydrochloride,20261126,calibrated,0.014719867
+qc_pass_only,Erlotinib Hydrochloride,20261127,calibrated,0.016160192
+qc_pass_only,Erlotinib Hydrochloride,20261128,calibrated,0.012671236
+qc_pass_only,Erlotinib Hydrochloride,20261126,rna,0.02077622
+qc_pass_only,Erlotinib Hydrochloride,20261127,rna,0.024393143
+qc_pass_only,Erlotinib Hydrochloride,20261128,rna,0.01599143
+qc_pass_only,Erlotinib Hydrochloride,20261126,shuffled,0.015013193
+qc_pass_only,Erlotinib Hydrochloride,20261127,shuffled,0.016422205
+qc_pass_only,Erlotinib Hydrochloride,20261128,shuffled,0.013161993
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261126,original,0.025083035
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261127,original,0.024268277
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261128,original,0.021872247
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261126,calibrated,0.017148731
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261127,calibrated,0.015165422
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261128,calibrated,0.0154951345
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261126,rna,0.016324153
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261127,rna,0.014506973
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261128,rna,0.01500332
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261126,shuffled,0.017896473
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261127,shuffled,0.01588599
+qc_pass_only,Lapatinib Ditosylate Hydrate,20261128,shuffled,0.016125737
+qc_pass_only,Letrozole (=#52),20261126,original,0.08086804
+qc_pass_only,Letrozole (=#52),20261127,original,0.15116389
+qc_pass_only,Letrozole (=#52),20261128,original,0.10692312
+qc_pass_only,Letrozole (=#52),20261126,calibrated,0.08726969
+qc_pass_only,Letrozole (=#52),20261127,calibrated,0.11440317
+qc_pass_only,Letrozole (=#52),20261128,calibrated,0.082759716
+qc_pass_only,Letrozole (=#52),20261126,rna,0.07837428
+qc_pass_only,Letrozole (=#52),20261127,rna,0.10136238
+qc_pass_only,Letrozole (=#52),20261128,rna,0.072012655
+qc_pass_only,Letrozole (=#52),20261126,shuffled,0.08886939
+qc_pass_only,Letrozole (=#52),20261127,shuffled,0.1162313
+qc_pass_only,Letrozole (=#52),20261128,shuffled,0.08431199
+qc_pass_only,Olaparib,20261126,original,0.027491542
+qc_pass_only,Olaparib,20261127,original,0.014322174
+qc_pass_only,Olaparib,20261128,original,0.015537439
+qc_pass_only,Olaparib,20261126,calibrated,0.033985324
+qc_pass_only,Olaparib,20261127,calibrated,0.03035811
+qc_pass_only,Olaparib,20261128,calibrated,0.031538647
+qc_pass_only,Olaparib,20261126,rna,0.038102444
+qc_pass_only,Olaparib,20261127,rna,0.03311035
+qc_pass_only,Olaparib,20261128,rna,0.034564544
+qc_pass_only,Olaparib,20261126,shuffled,0.033942003
+qc_pass_only,Olaparib,20261127,shuffled,0.03030618
+qc_pass_only,Olaparib,20261128,shuffled,0.031430677
+qc_pass_only,Pazopanib Hydrochloride,20261126,original,0.022861952
+qc_pass_only,Pazopanib Hydrochloride,20261127,original,0.023109375
+qc_pass_only,Pazopanib Hydrochloride,20261128,original,0.022807743
+qc_pass_only,Pazopanib Hydrochloride,20261126,calibrated,0.01693727
+qc_pass_only,Pazopanib Hydrochloride,20261127,calibrated,0.019579351
+qc_pass_only,Pazopanib Hydrochloride,20261128,calibrated,0.020306554
+qc_pass_only,Pazopanib Hydrochloride,20261126,rna,0.016401954
+qc_pass_only,Pazopanib Hydrochloride,20261127,rna,0.018214792
+qc_pass_only,Pazopanib Hydrochloride,20261128,rna,0.01953119
+qc_pass_only,Pazopanib Hydrochloride,20261126,shuffled,0.018069737
+qc_pass_only,Pazopanib Hydrochloride,20261127,shuffled,0.020736076
+qc_pass_only,Pazopanib Hydrochloride,20261128,shuffled,0.021179086
+qc_pass_only,Raloxifene Hydrochloride,20261126,original,0.061709676
+qc_pass_only,Raloxifene Hydrochloride,20261127,original,0.08156849
+qc_pass_only,Raloxifene Hydrochloride,20261128,original,0.07585856
+qc_pass_only,Raloxifene Hydrochloride,20261126,calibrated,0.06040938
+qc_pass_only,Raloxifene Hydrochloride,20261127,calibrated,0.06788386
+qc_pass_only,Raloxifene Hydrochloride,20261128,calibrated,0.068797186
+qc_pass_only,Raloxifene Hydrochloride,20261126,rna,0.06335105
+qc_pass_only,Raloxifene Hydrochloride,20261127,rna,0.07251115
+qc_pass_only,Raloxifene Hydrochloride,20261128,rna,0.06933111
+qc_pass_only,Raloxifene Hydrochloride,20261126,shuffled,0.06184591
+qc_pass_only,Raloxifene Hydrochloride,20261127,shuffled,0.06941343
+qc_pass_only,Raloxifene Hydrochloride,20261128,shuffled,0.07036075
+qc_pass_only,Selumetinib sulfate,20261126,original,0.036686968
+qc_pass_only,Selumetinib sulfate,20261127,original,0.055697788
+qc_pass_only,Selumetinib sulfate,20261128,original,0.04741434
+qc_pass_only,Selumetinib sulfate,20261126,calibrated,0.039638806
+qc_pass_only,Selumetinib sulfate,20261127,calibrated,0.03541778
+qc_pass_only,Selumetinib sulfate,20261128,calibrated,0.033730082
+qc_pass_only,Selumetinib sulfate,20261126,rna,0.040522557
+qc_pass_only,Selumetinib sulfate,20261127,rna,0.0339411
+qc_pass_only,Selumetinib sulfate,20261128,rna,0.03152364
+qc_pass_only,Selumetinib sulfate,20261126,shuffled,0.04010448
+qc_pass_only,Selumetinib sulfate,20261127,shuffled,0.036301818
+qc_pass_only,Selumetinib sulfate,20261128,shuffled,0.034459226
+qc_pass_only,Sorafenib Tosylate,20261126,original,0.023079028
+qc_pass_only,Sorafenib Tosylate,20261127,original,0.04166329
+qc_pass_only,Sorafenib Tosylate,20261128,original,0.041115206
+qc_pass_only,Sorafenib Tosylate,20261126,calibrated,0.01395099
+qc_pass_only,Sorafenib Tosylate,20261127,calibrated,0.017275209
+qc_pass_only,Sorafenib Tosylate,20261128,calibrated,0.018618785
+qc_pass_only,Sorafenib Tosylate,20261126,rna,0.017052537
+qc_pass_only,Sorafenib Tosylate,20261127,rna,0.026236301
+qc_pass_only,Sorafenib Tosylate,20261128,rna,0.027680997
+qc_pass_only,Sorafenib Tosylate,20261126,shuffled,0.019208752
+qc_pass_only,Sorafenib Tosylate,20261127,shuffled,0.022233684
+qc_pass_only,Sorafenib Tosylate,20261128,shuffled,0.0231201
+qc_pass_only,Temozolomide,20261126,original,0.022947555
+qc_pass_only,Temozolomide,20261127,original,0.048732262
+qc_pass_only,Temozolomide,20261128,original,0.054631654
+qc_pass_only,Temozolomide,20261126,calibrated,0.019541932
+qc_pass_only,Temozolomide,20261127,calibrated,0.029005116
+qc_pass_only,Temozolomide,20261128,calibrated,0.032673106
+qc_pass_only,Temozolomide,20261126,rna,0.016247831
+qc_pass_only,Temozolomide,20261127,rna,0.024386324
+qc_pass_only,Temozolomide,20261128,rna,0.02759195
+qc_pass_only,Temozolomide,20261126,shuffled,0.020892702
+qc_pass_only,Temozolomide,20261127,shuffled,0.030093217
+qc_pass_only,Temozolomide,20261128,shuffled,0.033666342
+qc_pass_only,Vandetanib,20261126,original,0.01891176
+qc_pass_only,Vandetanib,20261127,original,0.013349494
+qc_pass_only,Vandetanib,20261128,original,0.015871942
+qc_pass_only,Vandetanib,20261126,calibrated,0.014408086
+qc_pass_only,Vandetanib,20261127,calibrated,0.018973239
+qc_pass_only,Vandetanib,20261128,calibrated,0.012675959
+qc_pass_only,Vandetanib,20261126,rna,0.015030466
+qc_pass_only,Vandetanib,20261127,rna,0.018693537
+qc_pass_only,Vandetanib,20261128,rna,0.012588892
+qc_pass_only,Vandetanib,20261126,shuffled,0.015454536
+qc_pass_only,Vandetanib,20261127,shuffled,0.02005096
+qc_pass_only,Vandetanib,20261128,shuffled,0.013750033
+qc_pass_only,Vorinostat,20261126,original,0.061423574
+qc_pass_only,Vorinostat,20261127,original,0.03280405
+qc_pass_only,Vorinostat,20261128,original,0.035558537
+qc_pass_only,Vorinostat,20261126,calibrated,0.07180901
+qc_pass_only,Vorinostat,20261127,calibrated,0.056876175
+qc_pass_only,Vorinostat,20261128,calibrated,0.056306433
+qc_pass_only,Vorinostat,20261126,rna,0.10410006
+qc_pass_only,Vorinostat,20261127,rna,0.09183733
+qc_pass_only,Vorinostat,20261128,rna,0.080164514
+qc_pass_only,Vorinostat,20261126,shuffled,0.08232647
+qc_pass_only,Vorinostat,20261127,shuffled,0.069039844
+qc_pass_only,Vorinostat,20261128,shuffled,0.06669985

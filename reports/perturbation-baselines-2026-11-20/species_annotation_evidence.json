@@ -1,0 +1,85 @@
+{
+  "purpose": "Evidence for annotation-only exclusion of eight known bovine ENSBTAP source rows from PTDS model targets and control-state features. Raw measurements retained. This is not a comprehensive species audit.",
+  "review_date": "2026-11-20",
+  "rule": "gene_name starts with ENSBTAP; Ensembl species prefix ENSBTA denotes Bos taurus, P denotes protein/translation",
+  "excluded_rows": [
+    {
+      "feature_id": "915|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000034412",
+      "source_row": 915
+    },
+    {
+      "feature_id": "1417|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000023055",
+      "source_row": 1417
+    },
+    {
+      "feature_id": "1705|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000011213",
+      "source_row": 1705
+    },
+    {
+      "feature_id": "2365|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000018574",
+      "source_row": 2365
+    },
+    {
+      "feature_id": "2425|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000024146",
+      "source_row": 2425
+    },
+    {
+      "feature_id": "2456|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000025008",
+      "source_row": 2456
+    },
+    {
+      "feature_id": "5038|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000007350",
+      "source_row": 5038
+    },
+    {
+      "feature_id": "5548|ENSEMBL",
+      "uniprot_id": "ENSEMBL",
+      "gene_name": "ENSBTAP00000032840",
+      "source_row": 5548
+    }
+  ],
+  "sources": {
+    "prefix_table": {
+      "url": "https://asia.ensembl.org/info/genome/stable_ids/prefixes.html",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>",
+      "retrieved_utc": "2026-11-20T07:14:35.642644+00:00"
+    },
+    "selected_protein_lookup": {
+      "url": "https://rest.ensembl.org/lookup/id/ENSBTAP00000018574?content-type=application/json",
+      "http_status": 200,
+      "retrieved_utc": "2026-11-20T07:14:36.836727+00:00",
+      "response": {
+        "length": 566,
+        "species": "bos_taurus",
+        "start": 72232163,
+        "id": "ENSBTAP00000018574",
+        "version": 6,
+        "end": 72238392,
+        "db_type": "core",
+        "object_type": "Translation",
+        "Parent": "ENSBTAT00000018574"
+      }
+    },
+    "prefix_table_search_evidence": {
+      "url": "https://asia.ensembl.org/info/genome/stable_ids/prefixes.html",
+      "access_method": "web search tool indexed page extract, observed during reviewer session",
+      "retrieved_utc": "2026-11-20T07:15:16.960129+00:00",
+      "matching_table_entry": "ENSBTA | Bos taurus (Cattle)",
+      "direct_fallback_error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+    }
+  }
+}

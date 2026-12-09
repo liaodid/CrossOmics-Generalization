@@ -1,0 +1,33 @@
+{
+  "cohort": "task3_hepg2",
+  "seed": 20261120,
+  "passed": true,
+  "ridge_equation_relative_residual": {
+    "ridge": 2.9857061701769897e-15,
+    "state_only_ridge": 1.4378209923411964e-15
+  },
+  "target_coverage": {
+    "validation": {
+      "fraction": 0.9999802955665025,
+      "min_observed": 1998,
+      "max_observed": 2000
+    },
+    "test": {
+      "fraction": 0.9998795811518325,
+      "min_observed": 1982,
+      "max_observed": 2000
+    }
+  },
+  "checks": [
+    "source rows",
+    "chemical identity and identical fingerprints in one split",
+    "train state median/scaling",
+    "source delta reconstruction",
+    "train complete targets",
+    "saved model predictions",
+    "normal equations and intercept",
+    "training mean baselines",
+    "masked errors and macro-group MSE",
+    "validation alpha choice"
+  ]
+}

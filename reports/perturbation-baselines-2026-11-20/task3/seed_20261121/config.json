@@ -1,0 +1,31 @@
+{
+  "cohort": "task3",
+  "seed": 20261121,
+  "n_conditions": 1380,
+  "n_drug_groups": 62,
+  "split_counts": {
+    "train": 789,
+    "validation": 277,
+    "test": 314
+  },
+  "split_drugs": {
+    "test": 13,
+    "train": 36,
+    "validation": 13
+  },
+  "excluded_conditions_no_drug_features": 0,
+  "n_targets": 312,
+  "n_control_state_features": 128,
+  "n_chemical_features": 881,
+  "n_variable_design_features": 1112,
+  "alpha": 100.0,
+  "excluded_known_bovine_features": 8,
+  "species_filter": "PTDS: exclude known ENSBTAP bovine rows from inputs and targets; not a comprehensive species audit",
+  "target_selection": "training-complete control and treated labels; top2000 delta variance; RNA positive>=10%",
+  "features": "train-selected control state + drug descriptor + log10dose + descriptor*log10dose; train zscore",
+  "splits": "chemical identity held out across all doses, cells, repetitions; 60/20/20 approximately",
+  "estimator": "ordinary residual Ridge with intercept; validation-selected alpha; no refit",
+  "baseline_mean": "training mean delta equal-weighted by drug; conditional baseline per cell with global fallback",
+  "evaluation": "observed treated/control mask; conditions macro-averaged within drug, then equal drugs",
+  "elapsed_seconds": 1.72
+}

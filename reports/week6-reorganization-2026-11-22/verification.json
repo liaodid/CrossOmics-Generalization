@@ -1,0 +1,25 @@
+{
+  "preserved_table_rows": 101,
+  "original_chapter_chars": 27801,
+  "new_chapter_chars": 27312,
+  "prefix_chars": 38276,
+  "original_prefix_preserved": true,
+  "before_sha256": "c9b86ac1c859f40a76ae9bc6cd28cdd97457b76a723c839c381ea758fe5684ff",
+  "after_sha256": "b5fbf61e4985b67ff728a6a9ef7db77c40688bbb9b6be82ab4abd6e2cdb6715e",
+  "backup": "D:\\research\\杭医所\\CrossOmics-Generalization\\outputs\\weekly_report\\.history\\硕士研究工作记录_重整第六周前_2026-11-22.md",
+  "document": "D:\\research\\杭医所\\CrossOmics-Generalization\\outputs\\weekly_report\\硕士研究工作记录_第1至4周_截至2026-11-09.md",
+  "image_embeds": 3,
+  "local_links_checked": 47,
+  "markdown_tables_verified": true,
+  "unique_heading_numbers": true,
+  "three_pngs_and_svgs_valid": true,
+  "old_to_new_sections": {
+    "initial": "6.2",
+    "expansion": "6.3",
+    "diagnosis": "6.4",
+    "baseline_roles": "6.5",
+    "literature": "6.6",
+    "remaining_candidates": "6.7",
+    "evidence": "6.8"
+  }
+}

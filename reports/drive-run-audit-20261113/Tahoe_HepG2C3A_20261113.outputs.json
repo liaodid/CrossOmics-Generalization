@@ -1,0 +1,54 @@
+[
+  {
+    "cell": 4,
+    "text": "当前环境版本：\nnumpy 2.4.6\npandas 2.2.3\nscipy 1.16.3\nanndata 0.12.19\nh5py 3.14.0\npyarrow 23.0.1\nrequests 2.32.4\ntqdm 4.67.3\n"
+  },
+  {
+    "cell": 5,
+    "text": "Mounted at /content/drive\n"
+  },
+  {
+    "cell": 6,
+    "text": "已载入五个蛋白组的 24 h 元数据： {'Basu_FDA': 96, 'HSP90beta': 45, 'HepG2_Mississippi': 1052, 'PTDS': 5063, 'Sun_breast': 83}\n"
+  },
+  {
+    "cell": 8,
+    "text": "{'oldbase': '/content/drive/MyDrive/virtualcell_ptds_tahoe_alignment_v1', 'exists': True, 'complete_verified': False, 'notes': [], 'matrix_shape': [119, 62710], 'nonnegative_integer_counts': True, 'unique_ids': True, 'cell_lines': ['CVCL_0332'], 'n_cells': 161217, 'only_HS578T': True, 'time_24h': True, 'matrix_sha256': 'e6d46590c4686e1d9f53179bedbd119d850d416c416bda36cf2e30fc0fdb4d98', 'treated_groups_missing_plate_controls': 0, 'checkpoint_count': 3312, 'zero_hit_checkpoints': 4, 'expected_part_files': 13232, 'part_errors': 13232}\n旧 HS578T 分片审计明细（不等于新 C3A 下载错误）：\nerror\nmissing    13232\n"
+  },
+  {
+    "cell": 12,
+    "text": "全部分片: 3388 本轮扫描: 3388 候选分片: 3388 索引失败: 0\n候选行组表达列读取量上界估计 GB: 336.63 （另有 footer 和元数据流量）\nTahoe 索引阶段：本轮实际读取 0.000 GiB；缓存读取不计入网络流量。\n"
+  },
+  {
+    "cell": 12,
+    "text": "候选表达列读取上界估计：336.63 GB（不含元数据、索引、重试）\n"
+  },
+  {
+    "cell": 12,
+    "text": "\n"
+  },
+  {
+    "cell": 14,
+    "text": "运行标识： 56a54056b1c57d58 ；并发： 6\n先复核旧 checkpoint，随后继续未完成分片；不会跳过哈希验证。\n"
+  },
+  {
+    "cell": 14,
+    "text": "提取并发数: 6 ；匹配范围与原版一致。\n"
+  },
+  {
+    "cell": 14,
+    "text": "{\n  \"scope\": \"56a54056b1c57d58\",\n  \"complete\": false,\n  \"scan_complete\": true,\n  \"status\": \"extracted_pending_validation\",\n  \"total_source_shards\": 3388,\n  \"scanned_shards\": 3388,\n  \"candidate_shards\": 3388,\n  \"completed_candidate_shards\": 3388,\n  \"index_errors\": 0,\n  \"extraction_errors\": 0,\n  \"selected_cells\": 1244192,\n  \"single_cell_saved\": false,\n  \"parts_directory\": \"/content/drive/MyDrive/virtualcell_tahoe_hepg2c3a_24h_v1/results/parts_56a54056b1c57d58\",\n  \"revision\": \"349e2a55f5538a3e73b32a06c6bdd8e9e87011e8\"\n}\nTahoe 提取阶段：本轮实际读取 94.400 GiB；缓存读取不计入网络流量。\n"
+  },
+  {
+    "cell": 14,
+    "text": "正在压缩写出 H5AD；该步骤没有可靠百分比，请等待后续 Drive 复制进度。\n"
+  },
+  {
+    "cell": 14,
+    "text": "正在写出 NPZ、样本表、基因表及校验清单。\n"
+  },
+  {
+    "cell": 14,
+    "text": "完整结果： True ；输出： /content/drive/MyDrive/virtualcell_tahoe_hepg2c3a_24h_v1/results\n"
+  }
+]

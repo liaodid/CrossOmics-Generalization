@@ -1,0 +1,143 @@
+{
+  "review_date": "2026-11-13",
+  "scope": "Saved notebook outputs, completion manifests, sample tables and condition links; expression matrices not independently downloaded or numerically revalidated.",
+  "datasets": {
+    "lincs1": {
+      "complete": true,
+      "samples": 75234,
+      "treated": 71736,
+      "controls": 3498,
+      "features": 978,
+      "drug_labels": 10794,
+      "cell_lines": [
+        "BT20",
+        "HEPG2",
+        "HS578T",
+        "MCF10A",
+        "MCF7",
+        "MDAMB231",
+        "SKBR3"
+      ],
+      "time_h_counts": {
+        "24": 75234
+      },
+      "missing_control_candidates": 0,
+      "matched_rna_samples": 1862,
+      "condition_link_rows": 10229,
+      "matched_by_proteome": {
+        "HepG2_Mississippi": 6,
+        "PTDS": 1774,
+        "Sun_breast": 127
+      },
+      "downloaded_files_hash_checks": {
+        "condition_links.csv.gz": true,
+        "missing_controls.csv": true,
+        "samples.csv": true
+      },
+      "duplicate_rna_ids": 0
+    },
+    "lincs2": {
+      "complete": true,
+      "samples": 54173,
+      "treated": 50975,
+      "controls": 3198,
+      "features": 978,
+      "drug_labels": 1732,
+      "cell_lines": [
+        "BT20",
+        "HEPG2",
+        "HS578T",
+        "MCF10A",
+        "MCF7",
+        "MDAMB231",
+        "SKBR3"
+      ],
+      "time_h_counts": {
+        "24": 54173
+      },
+      "missing_control_candidates": 0,
+      "matched_rna_samples": 1809,
+      "condition_link_rows": 10690,
+      "matched_by_proteome": {
+        "HepG2_Mississippi": 107,
+        "PTDS": 1591,
+        "Sun_breast": 220
+      },
+      "downloaded_files_hash_checks": {
+        "condition_links.csv.gz": true,
+        "missing_controls.csv": true,
+        "samples.csv": true
+      },
+      "duplicate_rna_ids": 0
+    },
+    "sciplex_results": {
+      "complete": true,
+      "samples": 1536,
+      "treated": 1504,
+      "controls": 32,
+      "features": 110983,
+      "drug_labels": 188,
+      "cell_lines": [
+        "MCF7"
+      ],
+      "time_h_counts": {
+        "24": 1536
+      },
+      "missing_control_candidates": 0,
+      "matched_rna_samples": 80,
+      "condition_link_rows": 384,
+      "matched_by_proteome": {
+        "PTDS": 80
+      },
+      "downloaded_files_hash_checks": {
+        "condition_links.csv.gz": true,
+        "genes.csv": true,
+        "missing_controls.csv": true,
+        "samples.csv": true
+      },
+      "duplicate_rna_ids": 0,
+      "selected_cells": 344862,
+      "low_cell_count_lt20": 13,
+      "low_count_matched": 1
+    },
+    "tahoe": {
+      "complete": true,
+      "samples": 1342,
+      "treated": 1314,
+      "controls": 28,
+      "features": 62710,
+      "drug_labels": 379,
+      "cell_lines": [
+        "HepG2/C3A"
+      ],
+      "time_h_counts": {
+        "24": 1342
+      },
+      "missing_control_candidates": 0,
+      "matched_rna_samples": 75,
+      "condition_link_rows": 113,
+      "matched_by_proteome": {
+        "Basu_FDA": 75
+      },
+      "downloaded_files_hash_checks": {
+        "condition_coverage.csv": true,
+        "condition_links.csv.gz": true,
+        "missing_controls.csv": true,
+        "samples.csv": true
+      },
+      "duplicate_rna_ids": 0,
+      "selected_cells": 1244192,
+      "low_cell_count_lt20": 11,
+      "low_count_matched": 0
+    }
+  },
+  "lincs_cross_phase_identical_inst_ids": 0,
+  "notes": [
+    "sci-Plex3 features: 58,347 human ENSG and 52,636 mouse ENSMUSG; human feature selection required before human cross-omics modeling.",
+    "Tahoe two unobserved target sample-cell conditions: smp_1499__CVCL_1098 and smp_1576__CVCL_1098. No evidence of shard extraction failure.",
+    "Old HS578T audit: matrix 119 x 62,710, 161,217 cells; 13,232 historical part paths missing; complete_verified false. Independent of new C3A completion.",
+    "LINCS phase I includes 3,203 vehicle and 295 untreated controls; phase II 3,198 vehicle controls. Control candidates are not experimentally validated matched controls; phase II uses detection plate.",
+    "LINCS and sci-Plex notebooks have pip dependency-conflict warnings, but no saved error output and final complete true.",
+    "Condition links are across-study matched conditions (cell, drug, 24 h; dose unrestricted), not physically paired samples and not independent one-to-one pairs."
+  ]
+}

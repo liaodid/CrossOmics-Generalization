@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-12",
+  "full_cloud_run": false,
+  "online_PubChem_full_run": false,
+  "checks": {
+    "GSE70138": {
+      "candidate_instances": 54173,
+      "n_controls": 3198,
+      "matching_instances_exact_and_frozen_aliases": 1318,
+      "landmark_genes": 978
+    },
+    "GSE92742": {
+      "candidate_instances": 75234,
+      "n_controls": 3498,
+      "matching_instances_exact_and_frozen_aliases": 1396,
+      "landmark_genes": 978
+    },
+    "gctx_two_orientations": "pass",
+    "sciplex_metadata": {
+      "selected_cells": 344862,
+      "source_cells": 799317,
+      "pseudobulk_wells": 1536,
+      "n_controls": 32,
+      "n_drugs": 188,
+      "matched_wells_exact_and_frozen_aliases": 48
+    },
+    "sciplex_chunk_sum_and_partial_marker": "pass",
+    "sciplex_real_prefix": {
+      "triplets": 100000,
+      "complete_selected_cells_checked": 30,
+      "source_umi_equal": true,
+      "whole_matrix_run": false
+    },
+    "tahoe_metadata": {
+      "candidate_conditions": 1344,
+      "candidate_drugs": 379,
+      "controls": 28,
+      "actual_expression_coverage_not_yet_confirmed": true
+    },
+    "tahoe_real_expression_block": {
+      "rows": 1000,
+      "genes": 62710,
+      "sum_counts": 1495467,
+      "strict_CLS_validation": true
+    },
+    "tahoe_real_block_end_to_end": {
+      "n_cells": 9,
+      "pseudobulk_rows": 2,
+      "checkpoint_hash_verified": true,
+      "partial_not_complete": true
+    },
+    "h5ad_npz_csv_export": "pass",
+    "lincs_full_24h_expansion_drive.ipynb": "schema, code compile, embedded module equality and hashes passed",
+    "sciplex3_mcf7_24h_expansion_drive.ipynb": "schema, code compile, embedded module equality and hashes passed",
+    "tahoe_hepg2c3a_24h_hs578t_audit_drive.ipynb": "schema, code compile, embedded module equality and hashes passed"
+  }
+}

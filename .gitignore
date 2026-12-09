@@ -64,3 +64,18 @@ tmp/literature/
 /output/**/*.toc
 /output/**/*.out
 /output/**/*.synctex.gz
+
+# 版权论文、外部克隆仓库与部署迁移包
+/baseline/proteintalks/*.pdf
+/baseline/chemcpa-upstream/
+/output/chemcpa-crossomics-5090-20261126/
+
+# reports/ 中的大型中间拆分与逐样本原始表（仅保留汇总报告、图表与小型 JSON/CSV）
+/reports/**/splits.csv
+/reports/**/*_conditions.csv
+/reports/**/discarded_discordant_assignments.csv
+/reports/**/cross_pool_repeated_conditions.csv
+/reports/**/*_treated_audit.csv
+/reports/**/*__samples.csv
+/reports/**/*.parquet
+/reports/**/matched_rna_expression.csv.gz

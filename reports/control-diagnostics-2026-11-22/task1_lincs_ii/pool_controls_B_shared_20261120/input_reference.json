@@ -1,0 +1,7 @@
+{
+  "target_panel": "pool_holdout training-selected targets fixed for all half comparisons",
+  "input_half": "B",
+  "target_control_half": "B",
+  "source_halves": "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\control-diagnostics-2026-11-22\\task1_lincs_ii\\pool_split_controls",
+  "warning": "disjoint source measurements do not prove biological independence; halving controls increases measurement noise"
+}

@@ -1,0 +1,32 @@
+{
+  "state_only": {
+    "macro_drug_delta_mse": 0.016231877729296684,
+    "parameters": 594642,
+    "active_parameters": 405776,
+    "best_epoch": 3
+  },
+  "single": {
+    "macro_drug_delta_mse": 0.015544508583843708,
+    "parameters": 594642,
+    "active_parameters": 545234,
+    "best_epoch": 3
+  },
+  "capacity": {
+    "macro_drug_delta_mse": 0.015559149906039238,
+    "parameters": 594642,
+    "active_parameters": 594642,
+    "best_epoch": 3
+  },
+  "cross": {
+    "macro_drug_delta_mse": 0.015566742047667503,
+    "parameters": 594642,
+    "active_parameters": 594642,
+    "best_epoch": 3
+  },
+  "shuffled": {
+    "macro_drug_delta_mse": 0.015584931708872318,
+    "parameters": 594642,
+    "active_parameters": 594642,
+    "best_epoch": 3
+  }
+}

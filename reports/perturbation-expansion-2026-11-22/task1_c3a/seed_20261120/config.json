@@ -1,0 +1,30 @@
+{
+  "cohort": "task1_c3a",
+  "seed": 20261120,
+  "n_conditions": 1288,
+  "n_drug_labels": 377,
+  "n_drug_groups": 353,
+  "n_cells": 1,
+  "split_counts": {
+    "train": 780,
+    "validation": 243,
+    "test": 265
+  },
+  "split_drugs": {
+    "test": 71,
+    "train": 211,
+    "validation": 71
+  },
+  "n_targets": 2000,
+  "n_state_features": 128,
+  "n_chemical_features": 1024,
+  "n_design_features": 2117,
+  "alpha": 10000.0,
+  "state_only_alpha": 10.0,
+  "elapsed_seconds": 12.06,
+  "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+  "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+  "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+  "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+  "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+}

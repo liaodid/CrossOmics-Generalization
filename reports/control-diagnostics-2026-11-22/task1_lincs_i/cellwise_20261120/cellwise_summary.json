@@ -1,0 +1,160 @@
+{
+  "cohort": "task1_lincs_i",
+  "seed": 20261120,
+  "passed": true,
+  "models": {
+    "cellwise_state": {
+      "mse": 0.6734581769773899,
+      "mae": 0.5232201183110445,
+      "delta_pearson_median": 0.33576361161708274
+    },
+    "cellwise_ordinary": {
+      "mse": 0.7460306331957492,
+      "mae": 0.5534202486292465,
+      "delta_pearson_median": 0.18001186363805038
+    }
+  },
+  "per_cell_models": [
+    {
+      "cell": "BT20",
+      "model": "cellwise_state",
+      "alpha": 100.0,
+      "validation_mse": 0.6733827293538298,
+      "train": 1503,
+      "validation": 472,
+      "test": 404,
+      "equation_residual": 6.3199715470189e-16
+    },
+    {
+      "cell": "BT20",
+      "model": "cellwise_ordinary",
+      "alpha": 10000.0,
+      "validation_mse": 0.6861721330069714,
+      "train": 1503,
+      "validation": 472,
+      "test": 404,
+      "equation_residual": 1.4319404275933598e-15
+    },
+    {
+      "cell": "HEPG2",
+      "model": "cellwise_state",
+      "alpha": 0.1,
+      "validation_mse": 0.773020361073427,
+      "train": 1711,
+      "validation": 566,
+      "test": 517,
+      "equation_residual": 1.1907963298717494e-15
+    },
+    {
+      "cell": "HEPG2",
+      "model": "cellwise_ordinary",
+      "alpha": 1000.0,
+      "validation_mse": 0.8210819748589331,
+      "train": 1711,
+      "validation": 566,
+      "test": 517,
+      "equation_residual": 5.812840879949458e-15
+    },
+    {
+      "cell": "HS578T",
+      "model": "cellwise_state",
+      "alpha": 100.0,
+      "validation_mse": 0.7349414532196874,
+      "train": 1293,
+      "validation": 398,
+      "test": 354,
+      "equation_residual": 1.4129670425508016e-15
+    },
+    {
+      "cell": "HS578T",
+      "model": "cellwise_ordinary",
+      "alpha": 10000.0,
+      "validation_mse": 0.7555489306448742,
+      "train": 1293,
+      "validation": 398,
+      "test": 354,
+      "equation_residual": 1.4150138902108706e-15
+    },
+    {
+      "cell": "MCF10A",
+      "model": "cellwise_state",
+      "alpha": 100.0,
+      "validation_mse": 1.0196226796250312,
+      "train": 1278,
+      "validation": 424,
+      "test": 338,
+      "equation_residual": 6.717650809083726e-16
+    },
+    {
+      "cell": "MCF10A",
+      "model": "cellwise_ordinary",
+      "alpha": 10000.0,
+      "validation_mse": 1.037461796862015,
+      "train": 1278,
+      "validation": 424,
+      "test": 338,
+      "equation_residual": 1.3808188352896662e-15
+    },
+    {
+      "cell": "MCF7",
+      "model": "cellwise_state",
+      "alpha": 1.0,
+      "validation_mse": 0.6858784515821646,
+      "train": 27673,
+      "validation": 8842,
+      "test": 9565,
+      "equation_residual": 2.091734839348611e-14
+    },
+    {
+      "cell": "MCF7",
+      "model": "cellwise_ordinary",
+      "alpha": 100000.0,
+      "validation_mse": 0.7549574416152324,
+      "train": 27673,
+      "validation": 8842,
+      "test": 9565,
+      "equation_residual": 1.7063725891577215e-15
+    },
+    {
+      "cell": "MDAMB231",
+      "model": "cellwise_state",
+      "alpha": 100.0,
+      "validation_mse": 0.6135662865622172,
+      "train": 1507,
+      "validation": 490,
+      "test": 407,
+      "equation_residual": 7.961806640170672e-16
+    },
+    {
+      "cell": "MDAMB231",
+      "model": "cellwise_ordinary",
+      "alpha": 10000.0,
+      "validation_mse": 0.6302905196328517,
+      "train": 1507,
+      "validation": 490,
+      "test": 407,
+      "equation_residual": 1.3811816554270427e-15
+    },
+    {
+      "cell": "SKBR3",
+      "model": "cellwise_state",
+      "alpha": 100.0,
+      "validation_mse": 0.8205456006176173,
+      "train": 1727,
+      "validation": 553,
+      "test": 460,
+      "equation_residual": 9.934747224946717e-16
+    },
+    {
+      "cell": "SKBR3",
+      "model": "cellwise_ordinary",
+      "alpha": 10000.0,
+      "validation_mse": 0.8296394138127529,
+      "train": 1727,
+      "validation": 553,
+      "test": 460,
+      "equation_residual": 1.7049881541914788e-15
+    }
+  ],
+  "protocol": "original drug splits and original training-selected/scaled input/targets; coefficients and alpha separately fitted per cell; exploratory single split"
+}

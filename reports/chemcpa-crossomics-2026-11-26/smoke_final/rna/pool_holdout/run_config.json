@@ -1,0 +1,15 @@
+{
+  "arm": "rna",
+  "protocol": "pool_holdout",
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "epochs_max": 3,
+  "seeds": [
+    20261126
+  ],
+  "train": 306,
+  "validation": 52,
+  "test": 52,
+  "status": "smoke_only",
+  "test_previously_used": true
+}

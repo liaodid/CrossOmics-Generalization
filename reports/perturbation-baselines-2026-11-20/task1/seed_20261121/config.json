@@ -1,0 +1,29 @@
+{
+  "cohort": "task1",
+  "seed": 20261121,
+  "n_conditions": 87,
+  "n_drug_groups": 26,
+  "split_counts": {
+    "train": 47,
+    "validation": 19,
+    "test": 21
+  },
+  "split_drugs": {
+    "test": 6,
+    "train": 14,
+    "validation": 6
+  },
+  "excluded_conditions_no_drug_features": 0,
+  "n_targets": 2000,
+  "n_control_state_features": 128,
+  "n_chemical_features": 1024,
+  "n_variable_design_features": 915,
+  "alpha": 1000.0,
+  "target_selection": "training-complete control and treated labels; top2000 delta variance; RNA positive>=10%",
+  "features": "train-selected control state + drug descriptor + log10dose + descriptor*log10dose; train zscore",
+  "splits": "chemical identity held out across all doses, cells, repetitions; 60/20/20 approximately",
+  "estimator": "ordinary residual Ridge with intercept; validation-selected alpha; no refit",
+  "baseline_mean": "training mean delta equal-weighted by drug; conditional baseline per cell with global fallback",
+  "evaluation": "observed treated/control mask; conditions macro-averaged within drug, then equal drugs",
+  "elapsed_seconds": 1.4
+}

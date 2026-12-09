@@ -1,0 +1,123 @@
+{
+  "audit_date": "2026-12-03",
+  "method": "fresh reads, full array numeric QC and raw file SHA256 comparison; no training",
+  "rna_shape": [
+    923,
+    41145
+  ],
+  "protein_shape": [
+    923,
+    8453
+  ],
+  "RNA_dtype": "float32",
+  "protein_dtype": "float32",
+  "paired_ids_unique": true,
+  "RNA_source_gene_ids_unique": true,
+  "RNA_duplicate_ensembl_groups": 7,
+  "RNA_columns_in_duplicate_ensembl_groups": 14,
+  "RNA_duplicate_symbol_excess": 1,
+  "protein_uniprot_ids_unique": true,
+  "numeric_qc_recomputed": 922,
+  "eligible_recomputed": 920,
+  "eligible_groups": 920,
+  "RNA_finite_range": [
+    0.0,
+    18.39550018310547
+  ],
+  "protein_finite_range": [
+    -5.444587707519531,
+    15.652688980102539
+  ],
+  "eligible_protein_observed_quantiles": [
+    2517.0,
+    4959.75,
+    5217.5,
+    5474.25,
+    6226.0
+  ],
+  "eligible_RNA_sources": {
+    "Broad": 534,
+    "Sanger": 386
+  },
+  "split_counts": {
+    "train": 577,
+    "test": 181,
+    "validation": 145,
+    "ptds_holdout": 17,
+    "excluded": 3
+  },
+  "group_and_patient_cross_split": false,
+  "existing_pilot_target_count": 1002,
+  "raw_file_checks": [
+    {
+      "file": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\procan-task2\\raw\\model_list_20261013.csv",
+      "bytes": 953924,
+      "sha256": "5e2868d7c063dfd83b8965cbab60f7531f5089968107999e316a2a38e07da6d9",
+      "matches_saved_sha256": true
+    },
+    {
+      "file": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\procan-task2\\raw\\model_dataset_availability_20260727.csv",
+      "bytes": 305142,
+      "sha256": "4fc3a65df0c48f1ea6a01ff87fc5d77c20eb83e90b148a857c4c1cadd6c28159",
+      "matches_saved_sha256": true
+    },
+    {
+      "file": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\procan-task2\\raw\\Proteomics_20250211.zip",
+      "bytes": 132153900,
+      "sha256": "b22c50f8a975655e9850a7018f45e4ef630ff3ccaaeb440f5a2e5c51b1a3529e",
+      "matches_saved_sha256": true,
+      "members": [
+        {
+          "name": "proteomics_all_20250211.csv",
+          "uncompressed_bytes": 252043276
+        },
+        {
+          "name": "Protein_matrix_averaged_20250211.tsv",
+          "uncompressed_bytes": 50924586
+        },
+        {
+          "name": "Protein_matrix_averaged_zscore_20250211.tsv",
+          "uncompressed_bytes": 56834336
+        }
+      ],
+      "zip_crc_note": "Current SHA256 equals file previously verified by full ZIP CRC; no repeat full decompression."
+    },
+    {
+      "file": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\procan-task2\\raw\\rnaseq_merged_20260323.zip",
+      "bytes": 1291769946,
+      "sha256": "d2a6acd70647cc4098a990cdedaca564c74411a87385b6f0d33e8081ce27b4c9",
+      "matches_saved_sha256": true,
+      "members": [
+        {
+          "name": "rnaseq_merged_20260323.csv",
+          "uncompressed_bytes": 5292877499
+        },
+        {
+          "name": "rnaseq_merged_rsem_fpkm_20260323.csv",
+          "uncompressed_bytes": 109155577
+        },
+        {
+          "name": "rnaseq_merged_rsem_tpm_20260323.csv",
+          "uncompressed_bytes": 355434794
+        },
+        {
+          "name": "rnaseq_merged_rsem_expected_count_20260323.csv",
+          "uncompressed_bytes": 260627745
+        }
+      ],
+      "zip_crc_note": "Current SHA256 equals file previously verified by full ZIP CRC; no repeat full decompression."
+    },
+    {
+      "file": "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\procan-task2\\raw\\author_processed_protein.zip",
+      "absent": true,
+      "expected": "old invalid partial download removed"
+    }
+  ],
+  "RNA_gene_symbols_nonempty": 41145,
+  "protein_symbols_nonempty": 8453,
+  "scTranslator_ID_mapping": "Not run; resolve repeated annotations consistently and quantify model-vocabulary coverage before fine-tuning.",
+  "RNA_scale": "existing processed log2(TPM+1); do not log twice",
+  "protein_scale": "processed protein_intensity with missing values; not raw counts; scale adaptation needed",
+  "pairing_level": "same cell-line identity across assays, not same biospecimen and not paired single cells",
+  "usability": "Usable for subsequent bulk baseline transfer evaluation after ID and scale adaptation; not original paired single-cell benchmark."
+}

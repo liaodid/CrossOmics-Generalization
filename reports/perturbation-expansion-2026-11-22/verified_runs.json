@@ -1,0 +1,762 @@
+{
+  "configs": [
+    {
+      "cohort": "task1_c3a",
+      "seed": 20261120,
+      "n_conditions": 1288,
+      "n_drug_labels": 377,
+      "n_drug_groups": 353,
+      "n_cells": 1,
+      "split_counts": {
+        "train": 780,
+        "validation": 243,
+        "test": 265
+      },
+      "split_drugs": {
+        "test": 71,
+        "train": 211,
+        "validation": 71
+      },
+      "n_targets": 2000,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2117,
+      "alpha": 10000.0,
+      "state_only_alpha": 10.0,
+      "elapsed_seconds": 12.06,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_c3a",
+      "seed": 20261121,
+      "n_conditions": 1288,
+      "n_drug_labels": 377,
+      "n_drug_groups": 353,
+      "n_cells": 1,
+      "split_counts": {
+        "train": 765,
+        "validation": 248,
+        "test": 275
+      },
+      "split_drugs": {
+        "test": 71,
+        "train": 211,
+        "validation": 71
+      },
+      "n_targets": 2000,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2133,
+      "alpha": 10000.0,
+      "state_only_alpha": 100.0,
+      "elapsed_seconds": 9.26,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_c3a",
+      "seed": 20261122,
+      "n_conditions": 1288,
+      "n_drug_labels": 377,
+      "n_drug_groups": 353,
+      "n_cells": 1,
+      "split_counts": {
+        "train": 771,
+        "validation": 268,
+        "test": 249
+      },
+      "split_drugs": {
+        "test": 71,
+        "train": 211,
+        "validation": 71
+      },
+      "n_targets": 2000,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2129,
+      "alpha": 10000.0,
+      "state_only_alpha": 1.0,
+      "elapsed_seconds": 8.75,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_lincs_i",
+      "seed": 20261120,
+      "n_conditions": 60482,
+      "n_drug_labels": 6756,
+      "n_drug_groups": 6744,
+      "n_cells": 7,
+      "split_counts": {
+        "train": 36692,
+        "validation": 11745,
+        "test": 12045
+      },
+      "split_drugs": {
+        "test": 1349,
+        "train": 4046,
+        "validation": 1349
+      },
+      "n_targets": 978,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2177,
+      "alpha": 100000.0,
+      "state_only_alpha": 1.0,
+      "elapsed_seconds": 131.77,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_lincs_i",
+      "seed": 20261121,
+      "n_conditions": 60482,
+      "n_drug_labels": 6756,
+      "n_drug_groups": 6744,
+      "n_cells": 7,
+      "split_counts": {
+        "train": 37436,
+        "validation": 11624,
+        "test": 11422
+      },
+      "split_drugs": {
+        "test": 1349,
+        "train": 4046,
+        "validation": 1349
+      },
+      "n_targets": 978,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2177,
+      "alpha": 10000.0,
+      "state_only_alpha": 0.1,
+      "elapsed_seconds": 69.57,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_lincs_i",
+      "seed": 20261122,
+      "n_conditions": 60482,
+      "n_drug_labels": 6756,
+      "n_drug_groups": 6744,
+      "n_cells": 7,
+      "split_counts": {
+        "train": 36105,
+        "validation": 12149,
+        "test": 12228
+      },
+      "split_drugs": {
+        "test": 1349,
+        "train": 4046,
+        "validation": 1349
+      },
+      "n_targets": 978,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2177,
+      "alpha": 10000.0,
+      "state_only_alpha": 0.1,
+      "elapsed_seconds": 74.2,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_lincs_ii",
+      "seed": 20261120,
+      "n_conditions": 49104,
+      "n_drug_labels": 1723,
+      "n_drug_groups": 1723,
+      "n_cells": 7,
+      "split_counts": {
+        "train": 28420,
+        "validation": 10412,
+        "test": 10272
+      },
+      "split_drugs": {
+        "test": 345,
+        "train": 1033,
+        "validation": 345
+      },
+      "n_targets": 978,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2177,
+      "alpha": 100000.0,
+      "state_only_alpha": 1.0,
+      "elapsed_seconds": 62.84,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_lincs_ii",
+      "seed": 20261121,
+      "n_conditions": 49104,
+      "n_drug_labels": 1723,
+      "n_drug_groups": 1723,
+      "n_cells": 7,
+      "split_counts": {
+        "train": 28768,
+        "validation": 10722,
+        "test": 9614
+      },
+      "split_drugs": {
+        "test": 345,
+        "train": 1033,
+        "validation": 345
+      },
+      "n_targets": 978,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2177,
+      "alpha": 100000.0,
+      "state_only_alpha": 1.0,
+      "elapsed_seconds": 66.13,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task1_lincs_ii",
+      "seed": 20261122,
+      "n_conditions": 49104,
+      "n_drug_labels": 1723,
+      "n_drug_groups": 1723,
+      "n_cells": 7,
+      "split_counts": {
+        "train": 29649,
+        "validation": 9525,
+        "test": 9930
+      },
+      "split_drugs": {
+        "test": 345,
+        "train": 1033,
+        "validation": 345
+      },
+      "n_targets": 978,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 2177,
+      "alpha": 100000.0,
+      "state_only_alpha": 1.0,
+      "elapsed_seconds": 67.21,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task3_hepg2",
+      "seed": 20261120,
+      "n_conditions": 957,
+      "n_drug_labels": 160,
+      "n_drug_groups": 155,
+      "n_cells": 1,
+      "split_counts": {
+        "train": 563,
+        "validation": 203,
+        "test": 191
+      },
+      "split_drugs": {
+        "test": 31,
+        "train": 93,
+        "validation": 31
+      },
+      "n_targets": 2000,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 1834,
+      "alpha": 1000.0,
+      "state_only_alpha": 0.1,
+      "elapsed_seconds": 8.15,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task3_hepg2",
+      "seed": 20261121,
+      "n_conditions": 957,
+      "n_drug_labels": 160,
+      "n_drug_groups": 155,
+      "n_cells": 1,
+      "split_counts": {
+        "train": 580,
+        "validation": 186,
+        "test": 191
+      },
+      "split_drugs": {
+        "test": 31,
+        "train": 93,
+        "validation": 31
+      },
+      "n_targets": 2000,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 1816,
+      "alpha": 10000.0,
+      "state_only_alpha": 100.0,
+      "elapsed_seconds": 5.59,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    },
+    {
+      "cohort": "task3_hepg2",
+      "seed": 20261122,
+      "n_conditions": 957,
+      "n_drug_labels": 160,
+      "n_drug_groups": 155,
+      "n_cells": 1,
+      "split_counts": {
+        "train": 573,
+        "validation": 192,
+        "test": 192
+      },
+      "split_drugs": {
+        "test": 31,
+        "train": 93,
+        "validation": 31
+      },
+      "n_targets": 2000,
+      "n_state_features": 128,
+      "n_chemical_features": 1024,
+      "n_design_features": 1822,
+      "alpha": 10000.0,
+      "state_only_alpha": 100.0,
+      "elapsed_seconds": 5.69,
+      "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+      "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+      "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+      "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+      "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+    }
+  ],
+  "verifications": [
+    {
+      "cohort": "task1_c3a",
+      "seed": 20261120,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.9527347805722934e-15,
+        "state_only_ridge": 2.121137062283325e-15
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 2000,
+          "max_observed": 2000
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 2000,
+          "max_observed": 2000
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_c3a",
+      "seed": 20261121,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.7711251405959747e-15,
+        "state_only_ridge": 1.8521254384924975e-15
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 2000,
+          "max_observed": 2000
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 2000,
+          "max_observed": 2000
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_c3a",
+      "seed": 20261122,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 2.0229608903803523e-15,
+        "state_only_ridge": 2.364312732385873e-15
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 2000,
+          "max_observed": 2000
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 2000,
+          "max_observed": 2000
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_lincs_i",
+      "seed": 20261120,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.92287046974117e-15,
+        "state_only_ridge": 1.1860387238233788e-14
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_lincs_i",
+      "seed": 20261121,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 3.010234394438526e-15,
+        "state_only_ridge": 1.374632169697921e-14
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_lincs_i",
+      "seed": 20261122,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 3.07064665651295e-15,
+        "state_only_ridge": 1.2331513597956562e-14
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_lincs_ii",
+      "seed": 20261120,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.9023950906550405e-15,
+        "state_only_ridge": 5.13754361629112e-14
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_lincs_ii",
+      "seed": 20261121,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.86842276149821e-15,
+        "state_only_ridge": 5.002822377956449e-14
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task1_lincs_ii",
+      "seed": 20261122,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 2.0363387207809207e-15,
+        "state_only_ridge": 4.2380295129068785e-14
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        },
+        "test": {
+          "fraction": 1.0,
+          "min_observed": 978,
+          "max_observed": 978
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task3_hepg2",
+      "seed": 20261120,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 2.9857061701769897e-15,
+        "state_only_ridge": 1.4378209923411964e-15
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 0.9999802955665025,
+          "min_observed": 1998,
+          "max_observed": 2000
+        },
+        "test": {
+          "fraction": 0.9998795811518325,
+          "min_observed": 1982,
+          "max_observed": 2000
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task3_hepg2",
+      "seed": 20261121,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.5266529804324868e-15,
+        "state_only_ridge": 1.3082551340553919e-15
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 0.9990887096774194,
+          "min_observed": 1672,
+          "max_observed": 2000
+        },
+        "test": {
+          "fraction": 0.9998560209424083,
+          "min_observed": 1990,
+          "max_observed": 2000
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    },
+    {
+      "cohort": "task3_hepg2",
+      "seed": 20261122,
+      "passed": true,
+      "ridge_equation_relative_residual": {
+        "ridge": 1.463721319047872e-15,
+        "state_only_ridge": 1.6789736406570212e-15
+      },
+      "target_coverage": {
+        "validation": {
+          "fraction": 0.9987994791666667,
+          "min_observed": 1808,
+          "max_observed": 2000
+        },
+        "test": {
+          "fraction": 0.9999140625,
+          "min_observed": 1992,
+          "max_observed": 2000
+        }
+      },
+      "checks": [
+        "source rows",
+        "chemical identity and identical fingerprints in one split",
+        "train state median/scaling",
+        "source delta reconstruction",
+        "train complete targets",
+        "saved model predictions",
+        "normal equations and intercept",
+        "training mean baselines",
+        "masked errors and macro-group MSE",
+        "validation alpha choice"
+      ]
+    }
+  ]
+}

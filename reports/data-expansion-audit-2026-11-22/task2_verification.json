@@ -1,0 +1,11 @@
+{
+  "assertions": "passed",
+  "raw_matrix_header_intersection_verified": true,
+  "candidate_rna_columns_streamed": 3,
+  "cached_control_evidence_used": true,
+  "fresh_HepG2_control_metadata_join": true,
+  "fresh_Sun_control_inventory_join": true,
+  "full_protein_numeric_QC_rerun": false,
+  "training_run": false,
+  "source_data_mutated": false
+}

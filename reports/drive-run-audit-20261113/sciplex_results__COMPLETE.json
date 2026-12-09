@@ -1,0 +1,30 @@
+{
+  "dataset": "GSM4150378 sci-Plex3",
+  "scale": "raw summed UMI counts",
+  "grouping": "cell_line + culture_plate + replicate + Combo (well) + drug + dose + time + control",
+  "source_matrix_sha256": "7d632716aa6ed0fc1780996003d0abc440ff78340609bceaaa4c8ade9345d00a",
+  "triplets_processed": 1007419688,
+  "selected_cells": 344862,
+  "source_umi_mismatches": 0,
+  "qc": "additional cell filtering disabled; qval flags, UMI and low_cell_count retained; biological replicate preserved",
+  "time_evidence": "pData.time_point == 24; GEO sample protocol",
+  "complete": true,
+  "n_samples": 1536,
+  "n_genes": 110983,
+  "n_controls": 32,
+  "matrix_axes": "samples x genes",
+  "files": {
+    "drug_match_evidence.csv": "9ac1291045e8596e7ce8facd90732184ee4fa99cc4ff8837822e0e1ac9189040",
+    "drug_review.csv": "6513a924e17df2db727bfb423c8297ce8fa9385f2af6de74028dd751b7a6f465",
+    "condition_links.csv.gz": "4ac7ec55547a36588335627ed7766d6ce35efcc1823a97a3ddeff498ba77a3b5",
+    "selected_cells.parquet": "13751fe8b887ebe5fc9ddbd6c3090470b075a02fa4a5ce9e8ff7cc78a825fd4f",
+    "candidate_samples.csv": "7f0191d1c4dae965dceebcf4a5ecb6a815318361df8be613eb0fb300e0ee149c",
+    "candidate_genes.csv": "ca550eed510e2a80f6e39fdf6733312325a0e91d6eaaf09c6426ea601c70c9b4",
+    "control_candidates.csv": "cad31930b67b0e175387362ac8d45c70728957b1586f50d1d9607862ba06387b",
+    "missing_controls.csv": "da9207d178288e7e3a07cdb55e6aaf85203330ba6eb1362ba0fbf2d20135cf91",
+    "expression.h5ad": "36406bf567d8e8bbb0c07797a93866b69693e675313c3c6cd6406df2e8c22953",
+    "expression.npz": "e9fd2e1fd2d4eccba9b13aba99880f9c86a2b9086a826308f96f4c9dd9623000",
+    "samples.csv": "aff8bb074c9a7a54d3939135a2cfc6375b0a494f942446c28662a177d139d492",
+    "genes.csv": "250e1f626de8a93733e9115c8095b0ad1631ec7f2f4496daf56b39325d930672"
+  }
+}

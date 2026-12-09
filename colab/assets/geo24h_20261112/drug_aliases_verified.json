@@ -1,0 +1,98 @@
+[
+  {
+    "alias": "Afatinib Dimaleate",
+    "parent": "Afatinib",
+    "alias_cid": 15606394,
+    "parent_cid": 10184653,
+    "verified_parent_cid": 10184653,
+    "parent_inchikey": "ULXXDDBFHOBEHA-CWDCEQMOSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Afatinib%20Dimaleate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Afatinib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/15606394/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Bosutinib Monohydrate",
+    "parent": "Bosutinib",
+    "alias_cid": 11990828,
+    "parent_cid": 5328940,
+    "verified_parent_cid": 5328940,
+    "parent_inchikey": "UBPYILGKFZZVDX-UHFFFAOYSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Bosutinib%20Monohydrate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Bosutinib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11990828/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Dasatinib Hydrate",
+    "parent": "Dasatinib",
+    "alias_cid": 11540687,
+    "parent_cid": 3062316,
+    "verified_parent_cid": 3062316,
+    "parent_inchikey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Dasatinib%20Hydrate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Dasatinib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11540687/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Lapatinib Ditosylate Hydrate",
+    "parent": "Lapatinib",
+    "alias_cid": 11557040,
+    "parent_cid": 208908,
+    "verified_parent_cid": 208908,
+    "parent_inchikey": "BCFGMOOMADDAQU-UHFFFAOYSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Lapatinib%20Ditosylate%20Hydrate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Lapatinib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11557040/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Neratinib Maleate",
+    "parent": "Neratinib",
+    "alias_cid": 67307512,
+    "parent_cid": 9915743,
+    "verified_parent_cid": 9915743,
+    "parent_inchikey": "JWNPDZNEKVCWMY-VQHVLOKHSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Neratinib%20Maleate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Neratinib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/67307512/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Sorafenib Tosylate",
+    "parent": "Sorafenib",
+    "alias_cid": 406563,
+    "parent_cid": 216239,
+    "verified_parent_cid": 216239,
+    "parent_inchikey": "MLDQJTXFUGDVEO-UHFFFAOYSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Sorafenib%20Tosylate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Sorafenib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/406563/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Sunitinib Malate",
+    "parent": "Sunitinib",
+    "alias_cid": 6456015,
+    "parent_cid": 5329102,
+    "verified_parent_cid": 5329102,
+    "parent_inchikey": "WINHZLLDWRZWRT-ATVHPVEESA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Sunitinib%20Malate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Sunitinib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6456015/cids/JSON?cids_type=parent"
+  },
+  {
+    "alias": "Ribociclib Succinate",
+    "parent": "Ribociclib",
+    "alias_cid": 57334219,
+    "parent_cid": 44631912,
+    "verified_parent_cid": 44631912,
+    "parent_inchikey": "RHXHGRAEPCAFML-UHFFFAOYSA-N",
+    "evidence": "PubChem_exact_parent_CID_salt_parent_equivalence",
+    "alias_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Ribociclib%20Succinate/property/InChI,InChIKey/JSON",
+    "parent_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Ribociclib/property/InChI,InChIKey/JSON",
+    "parent_relation_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/57334219/cids/JSON?cids_type=parent"
+  }
+]

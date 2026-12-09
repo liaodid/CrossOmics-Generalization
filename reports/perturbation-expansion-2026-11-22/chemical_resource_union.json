@@ -1,0 +1,14 @@
+{
+  "fingerprint_dimensions": 1024,
+  "radius": 2,
+  "includeChirality": false,
+  "counts": {
+    "task1_sciplex3": 126,
+    "task1": 26,
+    "task1_c3a": 353,
+    "task1_lincs_i": 6744,
+    "task1_lincs_ii": 1723
+  },
+  "all_five_RNA_cohort_fingerprint_union": 7583,
+  "caveat": "Source-independent fixed descriptor grouping, not verified distinct biological chemical identities."
+}

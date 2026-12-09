@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "sha256": {
+    "all_rna_columns_audit.csv": "9df9cbfe801d7ef72a03f31589f31008bd5348f6ad381ce54d8124c3451620fa",
+    "condition_links.csv": "129682496c3dad12168db00c49e5ec23034b9c1c440a1f3c11d72ed94c39c06b",
+    "coverage_by_proteome.csv": "946a70a089cfe80339b485741d6e61ef4f3a50607f1a59fc3a7e1c72aa548f27",
+    "excluded_rna_columns.csv": "d59ff6d72c45f0a686b2a22d8b2c5c7dbf8ccfebfd9830acb4b807855a45e1da",
+    "genes.csv": "1263fe6cfefe89875c7fbb561ce470a9f8206cd5d0f2af457ae51423a50c25df",
+    "matched_protein_samples.csv": "77320107e7a20e656577dd71d488b5153edf2edda3cb4ec2d6dc5a79c18c0a1d",
+    "matched_rna_expression.csv.gz": "03c944088151e73e8811216c4522afd3f533e1fa0a229d5dfbb60821af9de331",
+    "matched_rna_expression.npz": "90a7105c42080912e019951b8d224322608783bfef9db24e7b17d389315e814e",
+    "matched_rna_obs.csv": "c106e162a9b931a0d36f342d04a126e6025f44abb273e19d9621e95a8461b575",
+    "matched_rna_with_controls.h5ad": "5162d7449ee22ec3d6ba625fe08dac057fe8310b6e5200e53e1a041adf116ceb",
+    "protein_control_candidates.csv": "f1d44635c61a5009f89e895d23d21c92e9bbe1dec645356122c7c853a6af1a45",
+    "provenance.json": "b9a3fd7ab2dacacc40524ca98bb77d350de787204aa24775f2614727010fc1af",
+    "rna_control_candidates.csv": "4922b8773d872ba6429152c232c3066bc889b900af407163170df8af235f590c",
+    "rna_control_pools.csv": "14f17b3d91be333698253a79d77e587cff0e646305b35aa5d0f23f646191b1eb",
+    "sample_qc.csv": "597060286a515121f4968fca4ac0beb03b2e120b2ed744cc7c252c4a4ee681a2",
+    "summary.json": "11897e3684b838b5464924f4aa341e930e064b7679e12716ac7bc63fd4e6cdfb",
+    "verified_drug_aliases.csv": "ec10d5a403eb732c146f023310ad8eba22501dd20d49be449a7e0f407d42a685"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "audit_date": "2026-11-22",
+  "task": "baseline RNA -> baseline mass-spectrometry protein",
+  "strict_existing_eligible_identities": 920,
+  "strict_existing_groups": 920,
+  "strict_new_verified_training_pairs": 0,
+  "strict_total_eligible_identities": 920,
+  "raw_procan_protein_identities": 948,
+  "raw_procan_rna_identities": 1898,
+  "raw_procan_identity_intersection": 923,
+  "raw_rna_without_procan_protein": 975,
+  "procan_protein_without_rna": 25,
+  "rescued_from_audited_other_rna_controls": 0,
+  "new_local_identity_candidates": 3,
+  "conditional_identity_total": 923,
+  "conditional_independent_group_total": 921,
+  "conditional_increment_in_independent_groups": 1,
+  "new_candidates_all_rna_numeric_thresholds_pass": true,
+  "source_cell_candidates_with_procan_rna": 29,
+  "distinct_protein_identities_with_procan_rna": 21,
+  "protein_source_inventory": [
+    {
+      "dataset": "Basu_FDA",
+      "n_control_measurements": 18,
+      "n_distinct_identities": 1,
+      "n_with_procan_rna": 1,
+      "n_already_in_eligible920": 1,
+      "n_new_identity_candidates": 0,
+      "new_identity_candidate_labels": [],
+      "note": "counts are source-specific; do not sum overlapping identities or treat replicate controls as pairs"
+    },
+    {
+      "dataset": "HSP90beta",
+      "n_control_measurements": 15,
+      "n_distinct_identities": 3,
+      "n_with_procan_rna": 2,
+      "n_already_in_eligible920": 2,
+      "n_new_identity_candidates": 0,
+      "new_identity_candidate_labels": [],
+      "note": "counts are source-specific; do not sum overlapping identities or treat replicate controls as pairs"
+    },
+    {
+      "dataset": "HepG2_Mississippi",
+      "n_control_measurements": 23,
+      "n_distinct_identities": 1,
+      "n_with_procan_rna": 1,
+      "n_already_in_eligible920": 0,
+      "n_new_identity_candidates": 1,
+      "new_identity_candidate_labels": [
+        "HEPG2"
+      ],
+      "note": "counts are source-specific; do not sum overlapping identities or treat replicate controls as pairs"
+    },
+    {
+      "dataset": "PTDS",
+      "n_control_measurements": 1116,
+      "n_distinct_identities": 17,
+      "n_with_procan_rna": 17,
+      "n_already_in_eligible920": 17,
+      "n_new_identity_candidates": 0,
+      "new_identity_candidate_labels": [],
+      "note": "counts are source-specific; do not sum overlapping identities or treat replicate controls as pairs"
+    },
+    {
+      "dataset": "Sun_breast",
+      "n_control_measurements": 32,
+      "n_distinct_identities": 9,
+      "n_with_procan_rna": 8,
+      "n_already_in_eligible920": 6,
+      "n_new_identity_candidates": 2,
+      "new_identity_candidate_labels": [
+        "ZR751",
+        "SKBR3"
+      ],
+      "note": "counts are source-specific; do not sum overlapping identities or treat replicate controls as pairs"
+    }
+  ],
+  "saved_initial_audit_candidates": {
+    "backgrounds": 12,
+    "same24h_backgrounds": 11,
+    "local_same24h_backgrounds": 8,
+    "status": "candidate backgrounds, not additive independent paired states"
+  },
+  "additional_remote_candidate": {
+    "cell": "MCF10A",
+    "protein_control_measurements": 5,
+    "rna_sources": [
+      "LINCS_GSE92742",
+      "LINCS_GSE70138"
+    ],
+    "rna_control_measurements": 228,
+    "rna_DMSO_control_measurements": 209,
+    "rna_feature_scope": "978 measured landmarks",
+    "rna_level": "Level 3 normalized expression, not UMI/counts or fold change",
+    "remote_completion_manifests_verified": true,
+    "conditional_total_if_remote_matrix_and_cross_platform_QC_pass": 924,
+    "status": "additional cloud-backed candidate; this task2 audit has cached completion/sample metadata, not local numeric RNA; excluded from main 923",
+    "limitations": [
+      "No current ProCan model ID match; independently verify MCF10A identity before admission.",
+      "978 measured L1000 landmark genes are not the full ProCan RNA panel; require a separate shared-feature/scale experiment.",
+      "DMSO controls and H2O controls remain separate; no cross-study culture/solvent-concentration equivalence established.",
+      "Remote RNA numeric and batch QC not rerun in this audit; no 924-sample training cohort built."
+    ]
+  },
+  "hepg2_c3a_identity_evidence": [
+    {
+      "model_id": "SIDM00904",
+      "model_name": "Hep-G2",
+      "synonyms": "",
+      "species": "Homo sapiens",
+      "RRID": "CVCL_0027",
+      "BROAD_ID": "ACH-000739",
+      "parent_id": "",
+      "patient_id": "SIDP00073",
+      "sample_id": "SIDS00090",
+      "model_relations_comment": "C3A is clonal derivative of Hep-G2 that was selected for strong contact inhibition of growth, high albumin production, high production of alpha fetoprotein (AFP) and ability to grow in glucose deficient medium (ATCC)."
+    },
+    {
+      "model_id": "SIDM01237",
+      "model_name": "C3A",
+      "synonyms": "Hep-G2/C3A",
+      "species": "Homo sapiens",
+      "RRID": "CVCL_1098",
+      "BROAD_ID": "ACH-001021",
+      "parent_id": "SIDM00904",
+      "patient_id": "SIDP00073",
+      "sample_id": "SIDS00090",
+      "model_relations_comment": "C3A is clonal derivative of Hep-G2 that was selected for strong contact inhibition of growth, high albumin production, high production of alpha fetoprotein (AFP) and ability to grow in glucose deficient medium (ATCC)."
+    }
+  ],
+  "prdb_exclusion": {
+    "path": "data/prdb/PRDBTISSUE_4236_proteins_aggregated.csv",
+    "shape": [
+      22162,
+      8
+    ],
+    "columns": [
+      "Entry name",
+      "Gene name",
+      "Unique identifier",
+      "Database",
+      "Protein description",
+      "Median normalized iBAQ expression",
+      "Sample count",
+      "Actions"
+    ],
+    "reason_excluded": "protein-entry aggregate table; no per-cell-line sample matrix or paired RNA identifiers; filename 4236 is not verified task2 sample count"
+  },
+  "rules": [
+    "No perturbed sample is reused as an initial state.",
+    "Drug count is not a task2 expansion axis.",
+    "Cell line identity is distinct from independent biological state and patient/lineage group.",
+    "DMSO/vehicle and untreated are separate; no culture or solvent equivalence established.",
+    "The existing 920 are cross-assay cell-line identities, not same-biospecimen pairs.",
+    "Use same group/split for HepG2+C3A and SKBR3+AU565 if candidates are later admitted.",
+    "No current split or source matrix changed; no candidate is declared ready for training.",
+    "1900 paired states cannot be produced from 1898 RNA profiles without corresponding measured MS labels."
+  ]
+}

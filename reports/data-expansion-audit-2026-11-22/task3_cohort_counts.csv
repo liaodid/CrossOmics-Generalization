@@ -1,0 +1,7 @@
+source,model_rows,nominal_conditions,treated_measurements,control_measurements,drug_labels,culture_labels
+PTDS_24h_single,1380,1111,3131,284,63,18
+HepG2_same_batch_control,160,160,957,23,160,1
+HepG2_RedMix_pending,12,12,72,0,12,1
+Basu_FDA_processed_cohort,78,78,78,18,78,1
+HSP90beta,6,6,30,15,2,3
+Sun_separate_t0_protocol,27,27,83,32,3,9

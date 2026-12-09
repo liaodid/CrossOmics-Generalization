@@ -1,0 +1,102 @@
+{
+  "validation": {
+    "no_change": {
+      "n_drugs": 13,
+      "n_conditions": 288,
+      "macro_drug_delta_mse": 0.2766080145683707,
+      "macro_drug_delta_mae": 0.3278580551516247,
+      "median_drug_delta_pearson": null,
+      "mean_drug_delta_pearson": null,
+      "median_drug_absolute_pearson": 0.9596887050049506,
+      "n_drugs_with_defined_delta_pearson": 0,
+      "relative_mse_reduction_vs_no_change": 0.0,
+      "relative_mse_reduction_vs_mean_delta": -0.06646514818320481
+    },
+    "mean_delta": {
+      "n_drugs": 13,
+      "n_conditions": 288,
+      "macro_drug_delta_mse": 0.25936901458016803,
+      "macro_drug_delta_mae": 0.3289621482490316,
+      "median_drug_delta_pearson": 0.24235841935025754,
+      "mean_drug_delta_pearson": 0.22086269676853806,
+      "median_drug_absolute_pearson": 0.9654174740430798,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.06232285067771093,
+      "relative_mse_reduction_vs_mean_delta": 0.0
+    },
+    "cell_mean_delta": {
+      "n_drugs": 13,
+      "n_conditions": 288,
+      "macro_drug_delta_mse": 0.12378029770935789,
+      "macro_drug_delta_mae": 0.20954975237146017,
+      "median_drug_delta_pearson": 0.6354400851516697,
+      "mean_drug_delta_pearson": 0.6080387044893267,
+      "median_drug_absolute_pearson": 0.9861546627722819,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.5525064669492342,
+      "relative_mse_reduction_vs_mean_delta": 0.5227637429639893
+    },
+    "ridge": {
+      "n_drugs": 13,
+      "n_conditions": 288,
+      "macro_drug_delta_mse": 0.09768854169986703,
+      "macro_drug_delta_mae": 0.18727919436675783,
+      "median_drug_delta_pearson": 0.6347462207018539,
+      "mean_drug_delta_pearson": 0.6204672039586918,
+      "median_drug_absolute_pearson": 0.9866504035057377,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.6468340158100487,
+      "relative_mse_reduction_vs_mean_delta": 0.6233607863375963
+    }
+  },
+  "test": {
+    "no_change": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.2775805879919631,
+      "macro_drug_delta_mae": 0.334226018126268,
+      "median_drug_delta_pearson": null,
+      "mean_drug_delta_pearson": null,
+      "median_drug_absolute_pearson": 0.9573855869610911,
+      "n_drugs_with_defined_delta_pearson": 0,
+      "relative_mse_reduction_vs_no_change": 0.0,
+      "relative_mse_reduction_vs_mean_delta": -0.06790827368322616
+    },
+    "mean_delta": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.2599292418950786,
+      "macro_drug_delta_mae": 0.33392597373509353,
+      "median_drug_delta_pearson": 0.17189760889448877,
+      "mean_drug_delta_pearson": 0.21068579525909453,
+      "median_drug_absolute_pearson": 0.9622256494215607,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.06358998741437771,
+      "relative_mse_reduction_vs_mean_delta": 0.0
+    },
+    "cell_mean_delta": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.11305428754723446,
+      "macro_drug_delta_mae": 0.20884380827353574,
+      "median_drug_delta_pearson": 0.657301454246999,
+      "mean_drug_delta_pearson": 0.6470896521335738,
+      "median_drug_absolute_pearson": 0.9837422206495517,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.5927154403516584,
+      "relative_mse_reduction_vs_mean_delta": 0.5650574490081064
+    },
+    "ridge": {
+      "n_drugs": 13,
+      "n_conditions": 274,
+      "macro_drug_delta_mse": 0.089004558101166,
+      "macro_drug_delta_mae": 0.18334007233141478,
+      "median_drug_delta_pearson": 0.6660073295413858,
+      "mean_drug_delta_pearson": 0.6705159574211581,
+      "median_drug_absolute_pearson": 0.9858129685979813,
+      "n_drugs_with_defined_delta_pearson": 13,
+      "relative_mse_reduction_vs_no_change": 0.67935597101717,
+      "relative_mse_reduction_vs_mean_delta": 0.6575815885421117
+    }
+  }
+}

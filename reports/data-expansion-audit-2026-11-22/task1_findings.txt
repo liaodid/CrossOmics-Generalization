@@ -1,0 +1,97 @@
+Task1 RNA expansion audit, 2026-11-22
+
+Scope: existing local metadata, local matrices/archives, and previously completed
+Drive artifacts only. No download, new normalization, training or source edits.
+Reproduce: script/audit_expansion_task1.py (requires existing tmp/rna24_deps).
+Machine-readable detailed counts: task1_summary.json and task1_source_summary.csv.
+
+Current prepared baseline:
+  sciPlex3 MCF7: 1011 chemistry-eligible aggregated conditions; 127 labels,
+  126 chemical groups. Before chemistry: 1486 conditions, 187 labels.
+  Tahoe HS578T: 87 aggregated conditions; 27 labels, 26 chemical groups.
+  Combined prepared: 1098 conditions, 146 chemical groups, 2 cell backgrounds.
+
+Priority count-cohort expansion: Tahoe HepG2/C3A (distinct from HepG2).
+  1342 source pseudobulk wells = 1314 treated + 28 control; 379 labels.
+  1244192 source single cells. n_cells>=30 retains 1302 treated and all 28
+  controls; all retained treated wells have same-cell/plate/24h QC-passing control.
+  Local structure mapping retains 1296 treated wells, 377 labels, 354 groups.
+  Existing Tahoe baseline aggregation cell+plate+drug label+dose+24h collapses
+  these 1296 wells into 1288 candidate conditions (8 repeated well conditions).
+  Therefore three-cohort candidate core is 1011+87+1288=2386 conditions,
+  454 chemical groups (+308 over combined current baseline), 3 cell backgrounds.
+  This is a feasible metadata/grouping ceiling, not a newly prepared dataset.
+  C3A expression matrix is documented in completed Drive extraction; it was not
+  downloaded or numerically revalidated in this audit. Time is study-level 24h.
+
+Large separate L1000 cohort:
+  Phase I 75234 observations = 71736 treated + 3498 controls, 10794 drug labels,
+  11299 pert_ids, 7 cells. Controls: 3057 DMSO, 146 H2O, 295 untreated.
+  Phase II 54173 observations = 50975 treated + 3198 DMSO controls,
+  1732 labels, 1750 pert_ids, same 7 cells.
+  Combined: 129407 observations = 122711 treated + 6696 controls.
+  No shared inst_id across phases. Label overlap1002/union11524;
+  pert_id overlap871/union12178.
+  Direct pert_id mapping preferred, then existing local-name/declared-alias
+  policy: 71131/71736 Phase I and 50975/50975 Phase II treated rows mapped.
+  122106 mapped rows have same-cell/plate/24h vehicle candidates; structure
+  groups I6756, II1723, intersection1010, union7469. These are groups in the
+  stored local SMILES representation, not independent biological samples.
+  Relative to current primary/combined baselines: 7349/7334 new groups.
+  Mapped cell+chemical_id+dose+24h conditions: I16925, II15739,
+  overlap1445, union31219. Retaining plate: I60482, II49104, union109586.
+  Raw pert_id conditions: I20057, II15861, overlap1269, union34649;
+  with plate: I67301, II49174, union116475.
+  These are metadata distinct conditions; no expression averaging performed.
+  Phase II plate is detection plate, not validated treatment plate. Vehicle
+  identities cannot be pooled indiscriminately. Matrix availability relies on
+  saved Drive COMPLETE manifests, not local expression verification. Level3
+  normalized 978-landmark expression requires a separate cohort from UMI counts.
+
+Previously protein-filtered GEO subsets omit useful Task1 rows:
+  GSE186341 full local matrix: 184 all-24h columns =64 treated+120 controls,
+  HCC1143, 32 drugs/32 dose conditions; 2 observations per treated condition.
+  Compared with old136-column selected subset: +48 treated/+24 drug labels.
+  120 controls comprise60 DMSO+60 untreated, not one exchangeable pool.
+  52 treated/26 labels map locally to structures (15 groups new vs primary,
+  14 new vs combined baseline). Batch, duplicated source-header sample IDs and
+  numeric dose units remain unresolved. 0 newly prepared strict paired rows.
+  Source: data/GSE18/GSE186341_HCC1143_dream_counts.csv.gz; raw counts.
+
+  GSE99116 full local matrix contains120 columns, half6h/half24h. Task1 uses
+  only60 24h columns =52 treated+8 controls, 7cells, 3drugs,43dose conditions.
+  Drugs: Abemaciclib24 rows, Palbociclib14, Ribociclib14. All52 map locally.
+  Compared with old40-column subset: +19treated/+1control, new HCC1419 cell,
+  and Palbociclib. Other cells BT20,BT549,HCC1806,HS578T,MCF7,T47D.
+  Batch matching remains unresolved; control vehicle unspecified. Already
+  log2(RPKM+1), so keep as separate cohort and do not log-transform again.
+  Source: data/GSE99/GSE99116_RPKM_acute.csv.gz.
+
+GSE51952 availability correction (older README says Drive-only):
+  A local archive exists at D:/research/杭医所/杭医所项目/google colab/
+  virtualcell_hepg2_alignment_v1-20261015T133656Z-1-001.zip.
+  Verified archive metadata plus series-matrix table18988genes x105samples,
+  HepG2, all24h. 33vehicle controls:21DMSO (7groups),12PBS (4groups).
+  Nonvehicle compounds72observations/22labels/24dose conditions, including
+  D-mannitol6observations at2doses. Report conservative pharmaceutical expansion
+  as66observations/21labels, with6D-mannitol compound controls separately.
+  Local literal-name mapping covers33nonvehicle rows/10chemical groups.
+  GEO metadata records RMA normalization. Archived controls_review_v2 has no
+  assigned control pairs; exact batch controls and scale usage need resolution.
+  No cross-proteome drug match is required for Task1, so do not discard this source.
+
+Meaningful cross-source totals:
+  13cell backgrounds: BT20,BT549,HCC1143,HCC1419,HCC1806,HEPG2,HEPG2C3A,
+  HS578T,MCF10A,MCF7,MDAMB231,SKBR3,T47D. This is +12 over primary MCF7,
+  or +11 over primary+sensitivity; HepG2/C3A remains a distinct background.
+  Source inventory including full GEO, archived GSE51952 and historical HS578T:
+  132753 observations =125808 nonvehicle treated +6945 vehicle/untreated controls.
+  Of the125808,6areD-mannitol; conservative pharmaceutical count125802.
+  This heterogeneous inventory is NOT one trainable matrix or an independent
+  condition total; no sum across Level3/counts/log2RPKM/RMA is claimed as ready.
+
+Mapping caveat: generated chemical IDs follow the baseline largest molecular
+fragment RDKit InChIKey policy on existing SMILES. Name aliases are only those
+declared in source labels; no fuzzy names or external chemical lookup. Missing
+and ambiguous structures excluded. Source structure correctness is inherited,
+not experimentally reverified. Baseline and candidate chemistry use same policy.

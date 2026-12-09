@@ -1,0 +1,74 @@
+{
+  "snapshot_date": "2026-11-12",
+  "datasets": [
+    "PTDS",
+    "Sun_breast",
+    "HepG2_Mississippi",
+    "Basu_FDA",
+    "HSP90beta"
+  ],
+  "sources": [
+    {
+      "path": "baseline/proteintalks/01_sample_info.xlsx",
+      "sha256": "01b2497c43c0de79621c383fe9686854a1c58e22b779837d76270190f58f2007",
+      "note": "Original PTDS sample metadata; dose unit from paper."
+    },
+    {
+      "path": "baseline\\proteintalks\\02_protein_intensity_matrix.xlsx",
+      "sha256": "",
+      "note": "Header-only availability check: all 5063 metadata entries at 24 h are present."
+    },
+    {
+      "path": "outputs/weekly_report/worklog_assets/sun_mmc3_column_inventory_20261109.csv",
+      "sha256": "074c52fc3b4a7d07618f9577517607cd15217026888d6b6c014e87487c266265",
+      "note": "Existing audited header inventory of data/mmc3/mmc3.xlsx; no inferred doses."
+    },
+    {
+      "path": "outputs/weekly_report/worklog_assets/hepg2_local_sample_inventory_20261109.csv",
+      "sha256": "c8fac6c22ff5a9c51f1130555d8003ffdf86895b9b2eadbcd5fbf7a1322a4081",
+      "note": "Existing audited obs inventory of data/hepg2/raw.h5ad."
+    },
+    {
+      "path": "data/hepg2-drug-proteome-msv000101671/README.md",
+      "sha256": "1b166732ca84e99babbb60a1ae99f6c1df96542e36b956370340b25999627dfb",
+      "note": "24 h and 10 uM supported at study level, not per-row h5ad fields."
+    },
+    {
+      "path": "data/hepg2-degrader-proteome-basu2026/verification/FDA_metadata_control_verified.csv",
+      "sha256": "6fa4e126085052c183696edcac8165bf6324c28be273c98d77bd5adcfdb9de72",
+      "note": "FDA 78 treated and 18 verified DMSO; HepG2 C3a is not collapsed into parental HepG2."
+    },
+    {
+      "path": "data/breast-hsp90beta-reynolds2025/processed/20261109/sample_metadata.csv",
+      "sha256": "4b28b52dd6b8fd58db8892e72ed945c9b6c63c6eb7da5bf7f2e7214494b77710",
+      "note": "Technical replicates merged; biological replicates retained."
+    }
+  ],
+  "rna_inputs": {
+    "GSE186341": {
+      "filename": "GSE186341_HCC1143_dream_counts.csv",
+      "sha256_uncompressed": "1e1a05b89acb4fd1672f81e7dab946c1c3dd59292e99477da4f7c61f6a7d4143",
+      "size": 11447974
+    },
+    "GSE99116": {
+      "filename": "GSE99116_RPKM_acute.csv",
+      "sha256_uncompressed": "ab450f2d20206b54884778aeb88b90d252f8c419a972e17d52deb36477c0f462",
+      "size": 60268513
+    }
+  },
+  "rule": "cell + verified drug identity + 24 h; dose not required to match; single agents only",
+  "snapshot_counts": {
+    "Basu_FDA": 96,
+    "HSP90beta": 45,
+    "HepG2_Mississippi": 1052,
+    "PTDS": 5063,
+    "Sun_breast": 83
+  },
+  "asset_sha256": {
+    "drug_aliases_verified.json": "e78301458aeb695625c227349657ea93a415d71d27220fc984090ec7bc5ae229",
+    "GSE186341_family.soft.gz": "78568a56394d250f968a892cc2b5d0220b832c8ae70952564ba70aeb4a53a8b6",
+    "GSE99116_family.soft.gz": "20083859df5bb2b44c81b5a6cc3e27b3c5fc83c8b5ba9455ce45d43e7f1b6b90",
+    "proteome_samples_24h.csv.gz": "2d50cec8baf40af476e53672eb1cc4aa281aae4c8e5b7db68e64a7777f831da1",
+    "pubchem_properties.json": "8999d0aecf0ab91d1d6488f0bbedafee733a3bb5173657717e7d51a956c258bf"
+  }
+}

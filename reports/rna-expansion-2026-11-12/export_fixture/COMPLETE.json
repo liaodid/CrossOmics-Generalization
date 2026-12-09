@@ -1,0 +1,15 @@
+{
+  "fixture": true,
+  "complete": true,
+  "n_samples": 2,
+  "n_genes": 2,
+  "n_controls": 1,
+  "matrix_axes": "samples x genes",
+  "files": {
+    "expression.csv.gz": "2258ac978d6fdc114559a1a0b0db7c91c7ddb48594d2ba5955aff84f76af0bb1",
+    "expression.h5ad": "d170a5e27d137a251ae662b58ab1e70d55e6c5da2d0f7b6e9ab010ec36e56e18",
+    "expression.npz": "3ce8a8cb6c62d9e052e618e199fda80d7d5664bbcb03f1985edd3f4fe076ff1a",
+    "genes.csv": "81f73abeeaba85950a38b234dfc76c1d0664069ac2dccc06fe6abb5e51851fd6",
+    "samples.csv": "dd0dca283edd14b511525ac92629ab4c833d10ac840b4e19f7449ea216e4116a"
+  }
+}

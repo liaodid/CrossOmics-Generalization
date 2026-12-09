@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "reviewer": "independent review_control_diagnostics agent",
+  "reviewed_at": "2026-11-22T13:48:27.631790+00:00",
+  "scope": "Read-only independent code, scientific interpretation, and saved artifact checks; worklog not modified. This review is separate from the required 36-protocol + 2-cellwise-cohort reconstruction gate.",
+  "important_findings": [],
+  "minor_findings": [],
+  "addressed_interpretation_risk": {
+    "shared_pool_control_cancellation": "Report explicitly says unchanged pool-mean error under control replacement is algebraic cancellation and does not exclude control noise.",
+    "unseen_pool_controls": "Report uses joint pool/drug holdout and fixed target control when comparing input A versus B.",
+    "holdout_confounding": "Report states training size, test rows, and C3A target panel change; no causal batch magnitude claim.",
+    "replicate_independence": "Report states source-disjoint halves, swapped orientations, seeds, and pair records do not establish independent biological replicates.",
+    "cellwise_confounding": "Report states changes in sample size and information sharing prevent attributing gains solely to cell-drug interactions."
+  },
+  "code_review": {
+    "block_ridge": "Schur complement, centered sufficient statistics, unpenalized intercept, state-only limit, and macro-drug validation objective are correct. Ordinary selected Ridge is also a validation candidate.",
+    "original_comparability": "Original design/targets/scaling reused; all nine original split CSVs independently compared to old runs and equal.",
+    "pool_holdout": "Drug/pool intersection protocol and train-only feature selection/scaling checked; all three saved splits independently confirmed drug and pool isolation.",
+    "cellwise": "Each cell trains only original training rows; alpha selected on that cell validation rows; test predictions correctly reassembled before equal-weight drug macro aggregation. No test-based model selection.",
+    "repeated_conditions": "Pairwise correlation is averaged within nominal condition before median; all sources verified to contain only 24 h rows."
+  },
+  "independent_tests": {
+    "unit_test": "python -m unittest discover -s script -p test_block_ridge.py: 1 test passed",
+    "extra_small_solver_checks": "p>n, duplicated and constant columns, state penalties .1/1e5 and chemical penalties 1/1e8; direct normal-equation coefficient maximum error 1.4058199049316045e-14; direct macro validation scores matched.",
+    "fixed_target_artifacts": "All 3 cohorts x 2 backgrounds: A_shared delta equals B_disjoint delta; B_shared delta equals A_disjoint delta exactly, with equal split CSVs.",
+    "protocol_inventory": 36,
+    "cellwise_inventory": "2 cohorts, 14 saved cell models each; recorded training equation residual maxima 2.091734839348611e-14 and 3.258454818440208e-14.",
+    "repeated_summary_recomputed": {
+      "task1_c3a": {
+        "pairs": 242,
+        "conditions": 146,
+        "condition_median": 0.5891246134439374
+      },
+      "task1_lincs_i": {
+        "pairs": 159868,
+        "conditions": 16341,
+        "condition_median": 0.0631346240237779
+      },
+      "task1_lincs_ii": {
+        "pairs": 65914,
+        "conditions": 15652,
+        "condition_median": 0.05483911102916183
+      }
+    }
+  },
+  "release_gate": "Append only after independent_verification_index.json separately confirms all 36 protocol runs and 2 cellwise cohorts passed. This record does not assert that still-running verifier has completed.",
+  "reviewed_sha256": {
+    "script/block_ridge.py": "ace1c62882981ce639f705ef7a346110ca4db8e608fe99428e7124fbac97d041",
+    "script/test_block_ridge.py": "7da0cafb02fc7fc22a01884dadb1442b0b02502897d68c29abe468b45ab6f8c2",
+    "script/run_control_diagnostics.py": "9e13b309ee250fcfe5425a3f68776936fc745a209376b32435a88490867d560b",
+    "script/control_split_diagnostics.py": "9dee430bf3a1f0164cd7f9df4bd10edd052253167833a991c986c88def20f45a",
+    "script/run_cellwise_diagnostic.py": "01e05d0a563b7c75979954fe4954c7716f5ecb5faa004c0e16331c3fd7d53aef",
+    "script/verify_control_diagnostics.py": "cd22c2eecd2d934bc521daac5b4ec5456107c024e88c4df28572048c4da0e403",
+    "script/update_control_diagnostic_worklog.py": "c22a3acb627d0fd429f6a8c01b2054676f6bb0c360b3897bb572cedf692b4afb",
+    "reports/control-diagnostics-2026-11-22/worklog_append_preview.txt": "ab16e1e221e6310baf33df2accabe560e79557a823764038dad1b0a8617600ad"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "data/procan-task2/raw/model_list_20261013.csv": {
+    "bytes": 953924,
+    "sha256": "5e2868d7c063dfd83b8965cbab60f7531f5089968107999e316a2a38e07da6d9"
+  },
+  "data/procan-task2/processed/paired_samples.csv": {
+    "bytes": 448223,
+    "sha256": "63afb8a9305bdc03c0ce8cecd9433385f7e689d5dadb42fc015cc1d783ddc5f6"
+  },
+  "reports/initial-state-audit-2026-11-20/control_samples.csv": {
+    "bytes": 2553815,
+    "sha256": "63bee2254e08f8ba4913bb094255c0333dea9751cb116a84357ea0fd9a4bf018"
+  },
+  "reports/initial-state-audit-2026-11-20/control_pools.csv": {
+    "bytes": 10392,
+    "sha256": "4b433f27970937fac6fb56bc810b1c049948daa1add1c49a04a06a46bfd00a5f"
+  },
+  "reports/initial-state-audit-2026-11-20/candidate_correspondences.csv": {
+    "bytes": 33910,
+    "sha256": "58499f0390ea2250b0360ba2ccbbca5e5dc38f35691a82e5c653be32d1e760c1"
+  },
+  "reports/procan-task2-2026-11-20/protein_models_without_merged_rna.csv": {
+    "bytes": 1253,
+    "sha256": "1014541afc7e2d82f61da3160939ddd44ef771f0ccfeab39ba3e72755b94ccd6"
+  },
+  "reports/procan-task2-2026-11-20/qc_summary.json": {
+    "bytes": 1157,
+    "sha256": "7019cc59cef66467c0b295ec591be25cc0a2d8244c469ef824a1ec78d84d550d"
+  },
+  "reports/initial-state-audit-2026-11-20/summary.json": {
+    "bytes": 4706,
+    "sha256": "0456bb55c8d2b4a7275dd284b7678d421d9d3a07b60d055d4f36b153ccef1600"
+  },
+  "data/procan-task2/raw/rnaseq_merged_20260323.zip": {
+    "bytes": 1291769946
+  },
+  "data/procan-task2/raw/Proteomics_20250211.zip": {
+    "bytes": 132153900
+  },
+  "data/hepg2/raw.h5ad": {
+    "bytes": 85495592
+  },
+  "outputs/weekly_report/worklog_assets/sun_mmc3_column_inventory_20261109.csv": {
+    "bytes": 12947,
+    "sha256": "074c52fc3b4a7d07618f9577517607cd15217026888d6b6c014e87487c266265"
+  },
+  "data/mmc3/mmc3.xlsx": {
+    "bytes": 17494158
+  },
+  "data/prdb/PRDBTISSUE_4236_proteins_aggregated.csv": {
+    "bytes": 1962921,
+    "sha256": "18183aa9453ae91879b729d4ecb3422b351d50acd558babcad5f89d618424561"
+  },
+  "reports/drive-run-audit-20261113/lincs1__COMPLETE.json": {
+    "bytes": 1702,
+    "sha256": "94ec3b73472dc0455d30249f2f1c37912a1e387e0c179cf93e9945e2bffded60"
+  },
+  "reports/drive-run-audit-20261113/lincs2__COMPLETE.json": {
+    "bytes": 1702,
+    "sha256": "6cf68778b7e45f98e3cbe9d83438676c2f708ff3e81e5b125082eec61794398f"
+  }
+}

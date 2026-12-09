@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "n_pools": 146,
+  "n_control_disjoint_orientations": 2,
+  "source_pool_means_reconstructed": true,
+  "n_cross_pool_condition_pairs": 65914,
+  "median_pair_delta_pearson": 0.1108612903934014,
+  "note": "descriptive only; pairwise records not independent biological replicate counts"
+}

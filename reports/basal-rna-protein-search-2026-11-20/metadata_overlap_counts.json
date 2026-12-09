@@ -1,0 +1,13 @@
+{
+  "source": "https://raw.githubusercontent.com/EmanuelGoncalves/cancer_proteomics/master/multiomics_integration/plots/DIANN/Datasets_overlap.csv",
+  "rows": 1303,
+  "unique_ids": 1303,
+  "procan": 949,
+  "rna": 1071,
+  "ccle_protein": 371,
+  "procan_rna": 935,
+  "ccle_rna": 323,
+  "procan_ccle": 291,
+  "both_proteins_rna": 290,
+  "union_proteins_rna": 968
+}

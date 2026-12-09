@@ -1,0 +1,6 @@
+﻿protein_dataset,common_cell_keys,n_matched_cell_drug_pairs,n_rna_treated_samples,n_protein_treated_samples,status
+PTDS,HCC1143,8,16,24,matched
+Sun_breast,,0,0,0,no_same_cell
+HepG2_Mississippi,,0,0,0,no_same_cell
+Basu_FDA,,0,0,0,no_same_cell
+HSP90beta,,0,0,0,no_same_cell

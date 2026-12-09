@@ -1,0 +1,91 @@
+元数据快照已还原： ['GSE99116_family.soft.gz', 'drug_aliases_verified.json', 'proteome_samples_24h.csv.gz', 'pubchem_properties.json', 'source_manifest.json']
+矩阵已就绪： GSE99116_RPKM_acute.csv 60268513 bytes
+{
+  "accession": "GSE99116",
+  "input_shape_genes_by_samples": [
+    49885,
+    120
+  ],
+  "output_shape_samples_by_genes": [
+    40,
+    49885
+  ],
+  "n_treated": 33,
+  "n_control_candidates": 7,
+  "n_control_pools": 6,
+  "n_cell_drug_pairs": 12,
+  "n_dose_specific_conditions": 25,
+  "n_unique_matched_protein_samples": 33,
+  "value_scale": "log2_RPKM_plus1",
+  "matched_cells": [
+    "BT20",
+    "BT549",
+    "HCC1806",
+    "HS578T",
+    "MCF7",
+    "T47D"
+  ],
+  "matched_drugs": [
+    "Abemaciclib",
+    "Ribociclib"
+  ],
+  "n_all_zero_selected_samples": 0,
+  "original_header_duplicates": 0,
+  "coverage": [
+    {
+      "protein_dataset": "PTDS",
+      "common_cell_keys": "BT20|BT549|HCC1806|HS578T|MCF7|T47D",
+      "n_matched_cell_drug_pairs": 12,
+      "n_rna_treated_samples": 33,
+      "n_protein_treated_samples": 33,
+      "status": "matched"
+    },
+    {
+      "protein_dataset": "Sun_breast",
+      "common_cell_keys": "BT549|HS578T|MCF7|T47D",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "same_cell_but_no_verified_drug_overlap"
+    },
+    {
+      "protein_dataset": "HepG2_Mississippi",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    },
+    {
+      "protein_dataset": "Basu_FDA",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    },
+    {
+      "protein_dataset": "HSP90beta",
+      "common_cell_keys": "",
+      "n_matched_cell_drug_pairs": 0,
+      "n_rna_treated_samples": 0,
+      "n_protein_treated_samples": 0,
+      "status": "no_same_cell"
+    }
+  ],
+  "time_h": 24,
+  "dose_match_required": false,
+  "no_averaging": true,
+  "no_normalization": true,
+  "no_cross_omics_gene_mapping": true,
+  "no_same_sample_pairing": true,
+  "caveats": [
+    "Cross-study links are not paired biological specimens.",
+    "Controls are candidates; plate/batch pairing unresolved.",
+    "HCC1143 duplicate column names do not identify individual GEO accessions.",
+    "HCC1143 numeric doses retained; header does not encode units.",
+    "GSE99116 values already log2(RPKM+1); do not log-transform again."
+  ]
+}
+保存完成： D:\research\杭医所\CrossOmics-Generalization\tmp\GSE99116_c5yiowq2\simulated_drive\results\local_validation_4e75c639
+完成标记： D:\research\杭医所\CrossOmics-Generalization\tmp\GSE99116_c5yiowq2\simulated_drive\results\local_validation_4e75c639\COMPLETE.json

@@ -1,0 +1,166 @@
+[
+  {
+    "model_id": "SIDM00314",
+    "model_name": "ZR-75-1",
+    "synonyms": "",
+    "species": "Homo sapiens",
+    "RRID": "CVCL_0588",
+    "BROAD_ID": "ACH-000097",
+    "parent_id": "",
+    "patient_id": "SIDP00978",
+    "sample_id": "SIDS01089",
+    "model_treatment": "",
+    "model_relations_comment": "YMB-1 and YMB-1-E have been shown to be derivatives of ZR-75-1 (JCRB, ICLAC, PMID: 23136038).",
+    "rna_name": "ZR-75-1",
+    "rna_source": "Broad",
+    "group_id": "SIDM00314",
+    "eligible_relatives": "",
+    "new_independent_group": true,
+    "protein_sources": [
+      "Sun_breast"
+    ],
+    "n_protein_control_measurements": 3,
+    "protein_control_types": [
+      "CTRL_unspecified"
+    ],
+    "protein_time_h": [
+      0.0
+    ],
+    "protein_sample_ids": [
+      "ZR75_CTRL_t0a_rep",
+      "ZR75_CTRL_t0b",
+      "ZR75_CTRL_t0c"
+    ],
+    "n_canonical_measurement_labels": 3,
+    "pairing_status": "candidate_only_requires_platform_control_culture_and_missingness_QC",
+    "same_biospecimen_verified": false,
+    "verified_added_training_states": 0,
+    "replicate_warning": "measurement count is not a number of new cell identities",
+    "rna_numeric_qc": {
+      "n_genes": 41145,
+      "n_finite": 36439,
+      "n_positive": 20813,
+      "n_infinite": 0,
+      "minimum": 0.0,
+      "maximum": 14.3296,
+      "passes_existing_rna_count_thresholds": true,
+      "scale": "as-stored values in downloaded RSEM TPM wide table; no transformation applied; this audit checks positive/finite counts and does not infer scale from filename"
+    }
+  },
+  {
+    "model_id": "SIDM00897",
+    "model_name": "SK-BR-3",
+    "synonyms": "",
+    "species": "Homo sapiens",
+    "RRID": "CVCL_0033",
+    "BROAD_ID": "ACH-000017",
+    "parent_id": "",
+    "patient_id": "SIDP00064",
+    "sample_id": "SIDS00081",
+    "model_treatment": "",
+    "model_relations_comment": "AU565 and SK-BR-3 were derived from the same patient (ATCC).",
+    "rna_name": "SK-BR-3",
+    "rna_source": "Broad",
+    "group_id": "SIDM00897",
+    "eligible_relatives": "SIDM00898",
+    "new_independent_group": false,
+    "protein_sources": [
+      "Sun_breast"
+    ],
+    "n_protein_control_measurements": 3,
+    "protein_control_types": [
+      "CTRL_unspecified"
+    ],
+    "protein_time_h": [
+      0.0
+    ],
+    "protein_sample_ids": [
+      "SKBR3_CTRL_t0a",
+      "SKBR3_CTRL_t0b",
+      "SKBR3_CTRL_t0c"
+    ],
+    "n_canonical_measurement_labels": 3,
+    "pairing_status": "candidate_only_requires_platform_control_culture_and_missingness_QC",
+    "same_biospecimen_verified": false,
+    "verified_added_training_states": 0,
+    "replicate_warning": "measurement count is not a number of new cell identities",
+    "rna_numeric_qc": {
+      "n_genes": 41145,
+      "n_finite": 36439,
+      "n_positive": 22647,
+      "n_infinite": 0,
+      "minimum": 0.0,
+      "maximum": 15.7914,
+      "passes_existing_rna_count_thresholds": true,
+      "scale": "as-stored values in downloaded RSEM TPM wide table; no transformation applied; this audit checks positive/finite counts and does not infer scale from filename"
+    }
+  },
+  {
+    "model_id": "SIDM00904",
+    "model_name": "Hep-G2",
+    "synonyms": "",
+    "species": "Homo sapiens",
+    "RRID": "CVCL_0027",
+    "BROAD_ID": "ACH-000739",
+    "parent_id": "",
+    "patient_id": "SIDP00073",
+    "sample_id": "SIDS00090",
+    "model_treatment": "",
+    "model_relations_comment": "C3A is clonal derivative of Hep-G2 that was selected for strong contact inhibition of growth, high albumin production, high production of alpha fetoprotein (AFP) and ability to grow in glucose deficient medium (ATCC).",
+    "rna_name": "Hep-G2",
+    "rna_source": "Broad",
+    "group_id": "SIDM00904",
+    "eligible_relatives": "SIDM01237",
+    "new_independent_group": false,
+    "protein_sources": [
+      "HepG2_Mississippi"
+    ],
+    "n_protein_control_measurements": 23,
+    "protein_control_types": [
+      "DMSO"
+    ],
+    "protein_time_h": [
+      24.0
+    ],
+    "protein_sample_ids": [
+      "Blue1_E1",
+      "Blue1_F1",
+      "Blue2_E1",
+      "Blue2_F1",
+      "Blue3_E1",
+      "Blue4_E1",
+      "Blue4_F1",
+      "Blue5_E1",
+      "Blue5_F1",
+      "Blue6_E1",
+      "Blue6_F1",
+      "Red1_E1",
+      "Red1_F1",
+      "Red2_E1",
+      "Red2_F1",
+      "Red3_E1",
+      "Red3_F1",
+      "Red4_E1",
+      "Red4_F1",
+      "Red5_E1",
+      "Red5_F1",
+      "Red6_E1",
+      "Red6_F1"
+    ],
+    "n_canonical_measurement_labels": 0,
+    "pairing_status": "candidate_only_requires_platform_control_culture_and_missingness_QC",
+    "same_biospecimen_verified": false,
+    "verified_added_training_states": 0,
+    "replicate_warning": "measurement count is not a number of new cell identities",
+    "rna_numeric_qc": {
+      "n_genes": 41145,
+      "n_finite": 36439,
+      "n_positive": 20714,
+      "n_infinite": 0,
+      "minimum": 0.0,
+      "maximum": 16.6151,
+      "passes_existing_rna_count_thresholds": true,
+      "scale": "as-stored values in downloaded RSEM TPM wide table; no transformation applied; this audit checks positive/finite counts and does not infer scale from filename"
+    }
+  }
+]

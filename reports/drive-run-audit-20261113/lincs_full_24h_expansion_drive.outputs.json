@@ -1,0 +1,22 @@
+[
+  {
+    "cell": 3,
+    "text": "\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\ngoogle-colab 1.0.0 requires pandas==2.2.3, but you have pandas 2.3.3 which is incompatible.\ngoogle-colab 1.0.0 requires requests==2.32.4, but you have requests 2.32.5 which is incompatible.\ndatasets 4.8.5 requires pyarrow>=21.0.0, but you have pyarrow 20.0.0 which is incompatible.\nbigframes 2.51.0 requires pyarrow>=23.0.1, but you have pyarrow 20.0.0 which is incompatible.\u001b[0m\u001b[31m\n\u001b[0m"
+  },
+  {
+    "cell": 4,
+    "text": "Mounted at /content/drive\n"
+  },
+  {
+    "cell": 5,
+    "text": "已载入五个蛋白组的 24 h 元数据： {'Basu_FDA': 96, 'HSP90beta': 45, 'HepG2_Mississippi': 1052, 'PTDS': 5063, 'Sun_breast': 83}\n"
+  },
+  {
+    "cell": 7,
+    "text": "下一单元会下载大型 Level 3 矩阵。可先查看各期 candidate_samples / cell_coverage。\n"
+  },
+  {
+    "cell": 9,
+    "text": "开始流式下载并解压： https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_Level3_INF_mlr12k_n345976x12328_2017-03-06.gctx.gz ；约 13 GiB 网络流量，不保留压缩副本。\nGSE70138 54173 样本 × 978 基因 完整: True\n开始流式下载并解压： https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_Level3_INF_mlr12k_n1319138x12328.gctx.gz ；约 49 GiB 网络流量，不保留压缩副本。\nGSE92742 75234 样本 × 978 基因 完整: True\n"
+  }
+]

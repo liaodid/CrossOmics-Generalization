@@ -1,0 +1,41 @@
+[
+  {
+    "cohort": "task1_c3a",
+    "n_control_pools": 14,
+    "train_control_pools": 14,
+    "test_control_pools": 14,
+    "test_rows_using_train_control_pool_fraction": 1.0,
+    "test_macro_mse": {
+      "full": 0.021753746485737614,
+      "full_state_block_only": 0.02194449649098989,
+      "state_only": 0.01957304852413591
+    },
+    "note": "full_state_block_only sets standardized chemical/dose columns to zero, retains joint-fit intercept/state coefficients; diagnostic ablation, not independently fitted model or deployable chemistry."
+  },
+  {
+    "cohort": "task1_lincs_i",
+    "n_control_pools": 214,
+    "train_control_pools": 214,
+    "test_control_pools": 214,
+    "test_rows_using_train_control_pool_fraction": 1.0,
+    "test_macro_mse": {
+      "full": 0.749854912121076,
+      "full_state_block_only": 0.7583734901863249,
+      "state_only": 0.6929227989917367
+    },
+    "note": "full_state_block_only sets standardized chemical/dose columns to zero, retains joint-fit intercept/state coefficients; diagnostic ablation, not independently fitted model or deployable chemistry."
+  },
+  {
+    "cohort": "task1_lincs_ii",
+    "n_control_pools": 146,
+    "train_control_pools": 146,
+    "test_control_pools": 146,
+    "test_rows_using_train_control_pool_fraction": 1.0,
+    "test_macro_mse": {
+      "full": 0.5140680073899968,
+      "full_state_block_only": 0.5125241255161147,
+      "state_only": 0.4953825321615309
+    },
+    "note": "full_state_block_only sets standardized chemical/dose columns to zero, retains joint-fit intercept/state coefficients; diagnostic ablation, not independently fitted model or deployable chemistry."
+  }
+]

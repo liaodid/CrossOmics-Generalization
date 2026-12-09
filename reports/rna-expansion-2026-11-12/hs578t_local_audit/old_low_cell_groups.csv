@@ -1,0 +1,2 @@
+pseudobulk_id,sample,cell_line_id,plate,n_cells,alignment_role,drug,drugname_drugconc,dose,dose_unit,time_h_from_paper,cell_name
+pb_00001,smp_1499,CVCL_0332,plate1,1,matched_drug,Abemaciclib,"[('Abemaciclib', 0.05, 'uM')]",0.05,uM,24,HS-578T

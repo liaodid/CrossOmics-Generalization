@@ -1,0 +1,62 @@
+任务2公开数据筛选（2026-11-20）
+
+目标：未扰动/基础培养状态 RNA -> 对应基础状态的质谱蛋白组。
+推荐：ProCan-DepMapSanger 主基线；CCLE-MS 第二队列复现；乳腺癌60细胞系作为领域补充候选。
+
+配对含义必须保留：ProCan和CCLE是按细胞系身份关联既有RNA与MS蛋白数据，不能据此声称同次培养、同一份生物样本分样测量。未扰动指基线培养，没有本次实验施加的药物/基因扰动，不代表正常细胞。
+
+1. ProCan-DepMapSanger（Goncalves et al., Cancer Cell 2022）
+949个人类癌细胞系，8498种蛋白，DIA/SWATH-MS。
+作者公开的Datasets_overlap.csv实算：949个蛋白组模型中935个同时标记有Transcriptomics。作者代码读取rnaseq_voom.csv.gz，确认RNA-seq来源。935是作者版本的元数据候选交集，不是本次完成表达矩阵质控后的最终训练数，也不保证最新版门户相同。
+作者方法说明RNA来自之前研究，因此属于细胞系身份配对。
+论文：https://pmc.ncbi.nlm.nih.gov/articles/PMC9387775/
+文档：https://depmap.sanger.ac.uk/documentation/datasets/proteomics/
+下载：https://cellmodelpassports.sanger.ac.uk/downloads
+RNA处理说明：https://depmap.sanger.ac.uk/documentation/datasets/expression/
+原始质谱：PXD030304。
+门户当前文件：Proteomics_20250211.zip（约126MB）；rnaseq_merged_20260323.zip（约1.2GB）；model_list_20261013.csv；model_dataset_availability_20260727.csv。
+RNA文档说明TPM字段已为log2(TPM+1)，载入必须确认字段，不可重复取log。不要选下载页的Synthetically Augmented Multiomics Datasets作为实测标签。
+
+2. CCLE-MS（Nusinow et al., Cell 2020）
+原论文375个人类癌细胞系、22个谱系，TMT10plex LC-MS/MS；与CCLE/DepMap RNA-seq按细胞系ID对应。
+作者ProCan跨组学表包含371个映射后的CCLE蛋白组模型，其中323个同时有该表所用的Sanger整合RNA。323不等于CCLE搭配自身Broad RNA后的最大可用数；后者仍需固定RNA版本并重新求交集。不能将375直接报告为已验证配对数。
+论文：https://pmc.ncbi.nlm.nih.gov/articles/PMC7339254/
+论文补充表S1：细胞系信息；S2：标准化蛋白表达（约57.7MB）；S3：生物重复；S4：蛋白-mRNA相关。
+门户：https://depmap.org/portal/
+应选择Nusinow质谱蛋白组，不能误选CCLE RPPA。
+
+3. 乳腺癌60细胞系蛋白图谱（Kalocsay et al., Scientific Data 2023）
+60个人来源乳腺癌细胞系模型，约13000种蛋白，TMT LC-MS。可按细胞系名称和稳定ID连接CCLE/Sanger基线RNA，但本次未核实RNA交集，不能称为60个已确认RNA-MS配对。
+适合作为乳腺癌专项验证；优先匹配现有BT20、BT549、HCC1806、HS578T、MCF7、T47D等背景，尚未完成逐个覆盖核对。
+论文：https://www.nature.com/articles/s41597-023-02355-0
+蛋白Level 3：https://doi.org/10.7303/syn32672858
+Figshare：https://doi.org/10.6084/m9.figshare.c.6443633.v2
+正式60细胞系论文原始数据编号PXD026581。PXD017494对应较早43细胞系数据，不应混用样本数。
+
+4. 人原代细胞28类型图谱（Nucleic Acids Research 2026）
+28种正常培养人原代细胞类型，同研究RNA-seq与无标记质谱蛋白测量。
+这28是细胞类型数，不能替代供体/培养批次/独立生物样本数；同一生物样本分样关系仍需样本表核查。
+可作为正常细胞的外部域验证，不能与癌细胞系直接混合后只报一个随机划分分数。
+论文：https://doi.org/10.1093/nar/gkaf1498
+RNA：GSE190615；蛋白：PXD062642。
+
+严格同细胞资源的筛选结果：nanoSPLITS（Nature Communications 2024）有同一单细胞RNA与MS蛋白测量，但细胞系演示包括小鼠C10、SVEC，另有人胰岛原代细胞。其物种、采样层级和背景数不适合作为当前人bulk癌细胞系主训练集。GSE201575；https://www.nature.com/articles/s41467-024-54099-z 。
+
+实算交集（来自作者表，1303个唯一SIDM）：
+ProCan蛋白949；RNA1071；已映射CCLE蛋白371。
+ProCan+RNA935；CCLE+同版本RNA323。
+两套蛋白重叠291；两套蛋白且有RNA290。
+两套蛋白的并集且有RNA968 = 935 + 323 - 290。
+968仅说明该作者版本的细胞系身份去重数，不说明平台值可直接合并，也不代表全新独立生物来源；相关衍生株仍须分组。
+作者表：https://github.com/EmanuelGoncalves/cancer_proteomics/blob/master/multiomics_integration/plots/DIANN/Datasets_overlap.csv
+
+建议第一轮实验：
+以ProCan单独构建细胞系级数据集，每个规范化model_id一行。重复测量聚合，相关衍生株分组，按细胞系划分训练测试；如测试PTDS已知背景泛化，训练中排除同一细胞系。
+模型：训练均值；同基因RNA的一元线性回归；全转录组Ridge（可选训练集PCA后Ridge）。先用5折外层评估和训练折内部选正则强度；另做按组织留出，分别回答同域新细胞系与跨组织泛化问题。
+预测目标使用实测蛋白，保留缺失掩码，不能把插补目标作为测试真值。特征筛选、标准化、PCA及插补参数在训练折拟合。
+主指标按蛋白跨测试细胞系计算Pearson/Spearman和R2，并报告相对训练均值预测的误差改善。ProCan官方不支持把不同蛋白的MS强度视作同一可比绝对丰度标尺；样本内跨蛋白相关不作为主证据。
+CCLE先独立复现；跨平台测试需预先定义可迁移目标/校准规则，排除重复细胞系，不能直接对DIA强度和TMT比例算原量纲RMSE。
+现有PTDS六状态用于小规模应用/域偏移检查，不能取代独立测试队列，也不能对六状态的逐蛋白相关作强泛化结论。
+
+本次已完成：文献和官方入口核验；作者跨组学表下载、唯一ID与交集统计；保存候选SIDM清单。
+未完成：大型RNA/蛋白表达矩阵下载与逐值QC；最新门户交集；与PTDS及乳腺癌面板逐个名称匹配。部分Sanger/Figshare文件直连在当前环境SSL握手超时，门户列出公开下载不等于本次下载成功。

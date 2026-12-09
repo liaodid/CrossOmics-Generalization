@@ -1,0 +1,14 @@
+[
+  {
+    "epoch": 1,
+    "validation_mse": 0.032973624765872955
+  },
+  {
+    "epoch": 2,
+    "validation_mse": 0.03054368495941162
+  },
+  {
+    "epoch": 3,
+    "validation_mse": 0.02911367639899254
+  }
+]

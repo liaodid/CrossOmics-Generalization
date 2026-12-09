@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "record_count": 8189,
+  "pool_count": 113,
+  "backgrounds": 12,
+  "same24h_backgrounds": 11,
+  "local_same24h_backgrounds": 8,
+  "recommended_backgrounds": 6,
+  "recommended_rna_columns": 7,
+  "recommended_protein_single_records": 94,
+  "source_files": 26,
+  "source_sizes_and_recorded_hashes_verified": true
+}

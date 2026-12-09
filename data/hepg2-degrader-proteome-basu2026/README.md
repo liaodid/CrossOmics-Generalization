@@ -17,7 +17,14 @@
 
 ## 状态
 
-📝 已获取正式论文 PDF，并核对数据入口；**实验数据尚未下载**。此前“全文未读到、编号未找到”的记录已由本轮核查更新。PDF 在根目录 `pdf/`，不是 `docs/papers/`。
+2026-11-08：**FDA 筛选蛋白定量矩阵和样本信息表已下载**，保存于 `raw/fda/`；HBD 数据未下载。矩阵为 96 个样本 × 3,331 个特征，样本 ID 与信息表顺序完全一致。78 个药物标签各对应一行，另有 18 个 DMSO 对照；空白标签的对照身份已由作者公开的 Python/R 代码确认。
+
+- [FDA 原始蛋白定量矩阵](raw/fda/SB_FDA_prmatrix_filtered_50_imputed_50_ltrfm_batched_summarized_250304.tsv)
+- [FDA 原始样本信息表](raw/fda/SB_FDA_metadata_250304a.tsv)
+- [保留原标签并补充对照标注的样本表](verification/FDA_metadata_control_verified.csv)
+- [下载与核实说明](verification/FDA_下载与对照核实说明.txt)
+
+注意：上述 `.tsv` 原始文件实际为逗号分隔；对照不能标成实测 0 h。代码快照、下载 SHA-256 和结构检查结果位于 `verification/`。本轮未检查转录组交集或生成对齐样本。正式论文 PDF 在根目录 `pdf/`，不是 `docs/papers/`。
 
 ## 已知信息及可信度
 

@@ -1,0 +1,30 @@
+{
+  "cohort": "task3_hepg2",
+  "seed": 20261121,
+  "n_conditions": 957,
+  "n_drug_labels": 160,
+  "n_drug_groups": 155,
+  "n_cells": 1,
+  "split_counts": {
+    "train": 580,
+    "validation": 186,
+    "test": 191
+  },
+  "split_drugs": {
+    "test": 31,
+    "train": 93,
+    "validation": 31
+  },
+  "n_targets": 2000,
+  "n_state_features": 128,
+  "n_chemical_features": 1024,
+  "n_design_features": 1816,
+  "alpha": 10000.0,
+  "state_only_alpha": 100.0,
+  "elapsed_seconds": 5.59,
+  "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+  "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+  "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+  "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+  "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+}

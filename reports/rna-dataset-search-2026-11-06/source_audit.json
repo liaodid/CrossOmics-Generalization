@@ -1,0 +1,884 @@
+{
+  "checked_date": "2026-11-06",
+  "scope": "Literature search and source metadata screen; no new expression matrix aligned or model trained",
+  "ptds_unique_drugs": 63,
+  "cigs_unique_ptds_normalized_name_candidates": 44,
+  "cigs_candidate_rows": 47,
+  "cigs_matching_status": "library membership only; full MCE raw access pending",
+  "sciplex_mcf7_24h_10uM_normalized_name_candidates": 5,
+  "sciplex_metadata_rows": 4992,
+  "sciplex_metadata_status": "design sheet, not observed post-QC cell inventory",
+  "existing_lincs": {
+    "ptds_cell": "MCF7",
+    "ptds_unique_drugs": 63,
+    "matched_ptds_drugs": 20,
+    "matched_rna_brd_ids": 21,
+    "matched_rna_signatures": 200,
+    "author_control_rows": 1,
+    "unresolved_ptds_drugs": 1,
+    "unmapped_rna_brd_rows": 0,
+    "ptds_sample_info_sha256": "01b2497c43c0de79621c383fe9686854a1c58e22b779837d76270190f58f2007",
+    "run_utc": "2026-10-16T07:16:51.176594+00:00",
+    "rdkit_version": "2026.09.1",
+    "python": "3.13.16",
+    "dose_filter": false,
+    "time_filter": false,
+    "matrix_transformation": "none"
+  },
+  "existing_tahoe": {
+    "scope": "946c2dde4ebaa65b",
+    "complete": true,
+    "scan_complete": true,
+    "status": "complete",
+    "total_source_shards": 3388,
+    "scanned_shards": 3388,
+    "candidate_shards": 3312,
+    "completed_candidate_shards": 3312,
+    "index_errors": 0,
+    "extraction_errors": 0,
+    "selected_cells": 161217,
+    "single_cell_saved": true,
+    "parts_directory": "/content/drive/MyDrive/virtualcell_ptds_tahoe_alignment_v1/results/parts_946c2dde4ebaa65b",
+    "revision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+    "validation_passed": true,
+    "matched_ptds_drugs": 27,
+    "matched_cell_lines": [
+      "CVCL_0332"
+    ],
+    "actual_cell_drug_pairs": 27,
+    "pseudobulk_rows": 119,
+    "genes": 62710,
+    "missing_control_groups": 0,
+    "unresolved_ptds_drugs": 1,
+    "generated_utc": "2026-10-16T10:03:17.566092+00:00"
+  },
+  "important_discrepancy": "PANACEA GEO source says 2 replicates; XPert local PDF says triplicates",
+  "local_pdf_inventory": [
+    {
+      "file": "4D.pdf",
+      "pages": 44,
+      "first_page": "Article\nBringing the genetically minimal cell to life on a\ncomputer in 4D\nGraphical abstract\nHighlights\n• Presents a whole-cell spatial and kinetic model for the entire\ncell cycle\n• Simulation s include genetic information processes,\nmetabolism, growth, and cell division\n• Whole-cell modeling predicts many cellular properties\nsimultaneo usly\n• Assimilati on of a wide array of experiments is necessary for\nconstruction and validation\nAuthors\nZane R. Thornbu rg, Andrew Maytin,\nJiwoong Kwon, ..., Angad P. Mehta,\nTaekjip Ha, Zaida Luthey-Schul ten\nCorrespondence\nzan@illinois. edu\nIn brief\nSimulatin",
+      "hits": [
+        {
+          "page": 15,
+          "text": "shaper for controlled liposome deformation. ACS Nano 17 , 966–978. "
+        },
+        {
+          "page": 18,
+          "text": "NCBI SRA GSE205017 / Aledb: https://aledb.ucsd.edu/ "
+        },
+        {
+          "page": 18,
+          "text": "NCBI SRA GSE205017"
+        }
+      ]
+    },
+    {
+      "file": "biolord.pdf",
+      "pages": 18,
+      "first_page": "Nature Biotechnology | Volume 42 | November 2024 | 1678–1683 1678\nnature biotechnology\nBrief Communication\nhttps://doi.org/10.1038/s41587-023-02079-x\nDisentanglement of single-cell data with \nbiolord\nZoe Piran    1, Niv Cohen1, Yedid Hoshen1 & Mor Nitzan    1,2,3 \nBiolord is a deep generative method for disentangling single-cell multi-omic \ndata to known and unknown attributes, including spatial, temporal and \ndisease states, used to reveal the decoupled biological signatures over \ndiverse single-cell modalities and biological systems. By virtually shifting \ncells across states, biolord genera",
+      "hits": [
+        {
+          "page": 2,
+          "text": "of biolord’s performance on predictions of unseen drugs over the sci-Plex 3 "
+        },
+        {
+          "page": 3,
+          "text": "prediction task, we use the sci-Plex 3 dataset that includes ~650,000 "
+        },
+        {
+          "page": 3,
+          "text": "in sci-Plex 3 data16, following the choice suggested in ref. 5). Specifically, "
+        },
+        {
+          "page": 8,
+          "text": "Sci-Plex 3. The sci-Plex 3 dataset16 contains measurements for 649,340 "
+        },
+        {
+          "page": 8,
+          "text": "com/file/chemCPA-datasets/sciplex_complete_middle_subset.h5ad.  "
+        },
+        {
+          "page": 9,
+          "text": "Data availability"
+        },
+        {
+          "page": 10,
+          "text": "•\t\tSci-Plex3:\thttps://f003.backblazeb2.com/file/chemCPA-datasets/"
+        },
+        {
+          "page": 10,
+          "text": "sciplex_complete_middle_subset.h5ad, a preprocessed file provided "
+        },
+        {
+          "page": 10,
+          "text": "publicly available at GSE181725 or as processed Seurat object at  "
+        }
+      ]
+    },
+    {
+      "file": "chemcpa.pdf",
+      "pages": 12,
+      "first_page": "Predicting Cellular Responses to Novel Drug\nPerturbations at a Single-Cell Resolution\nLeon Hetzel⇤1, 3, Simon Böhm⇤3, Niki Kilbertus2, 4,\nStephan Günnemann2, Mohammad Lotfollahi1, 5, and Fabian Theis 1, 3\n{leon.hetzel, simon.boehm, niki.kilbertus}@helmholtz-muenchen.de\ns.guennemann@tum.de, {mohammad.lotfollahi, fabian.theis}@helmholtz-muenchen.de\n1Department of Mathematics, Technical University of Munich\n2Department of Computer Science, Technical University of Munich\n3Helmholtz Center for Computational Health, Munich\n4Helmholtz AI, Munich\n5 Wellcome Sanger Institute, Cambridge\nAbstract\nSingle-",
+      "hits": [
+        {
+          "page": 5,
+          "text": "We use the sci-Plex3 (Srivatsan et al., 2020) and the L1000 ( Subramanian et al., 2017) datasets for"
+        },
+        {
+          "page": 5,
+          "text": "Datasets The L1000 data contains about 1.3 million bulk RNA observations for 978 different genes."
+        },
+        {
+          "page": 5,
+          "text": "The sci-Plex3 data is similar in size and contains measurements for 649,340 cells across 7561 drug-"
+        },
+        {
+          "page": 5,
+          "text": "sci-Plex3 data. That is, we consider 2000 genes in total."
+        },
+        {
+          "page": 6,
+          "text": "Throughout our experiments on the sci-Plex3 data, we set the thresholds for perturbation and cell line"
+        },
+        {
+          "page": 6,
+          "text": "to unobserved combinations of drugs and cell lines on the sci-Plex3 data and compare chemCPA"
+        },
+        {
+          "page": 7,
+          "text": "for the ﬁne-tuning on sciPlex-3. This way, we are able to evaluate chemCPA in its pretrained and"
+        },
+        {
+          "page": 7,
+          "text": "the same nine drugs from sci-Plex3 data as in Section 5.1. In addition to the shared gene set, we"
+        },
+        {
+          "page": 7,
+          "text": "the 977 genes present in both datasets are extended with 1023 HVGs of the sci-Plex3 data. Note that"
+        },
+        {
+          "page": 9,
+          "text": "sci-Plex3 data, less than 20% of the drug-dose combinations deviate from the controls’ phenotypes by"
+        },
+        {
+          "page": 9,
+          "text": "more than 35% in its r2 scores. In additon, we know from the original sci-Plex3 publication that only"
+        }
+      ]
+    },
+    {
+      "file": "cpa.pdf",
+      "pages": 19,
+      "first_page": "Article\nPredicting cellular responses to complex\nperturbations in high-throughput screens\nMohammad Lotfollahi1,2,†, Anna Klimovskaia Susmelj 3,4,† , Carlo De Donno 1,5,† , Leon Hetzel 1,6 ,\nYuge Ji1,5, Ignacio L Ibarra 1 , Sanjay R Srivatsan 7, Mohsen Naghipourfar 8, Riza M Daza 7 ,\nBeth Martin7, Jay Shendure 7,9,10,11, Jose L McFaline-Figueroa 12 , Pierre Boyeau 13, F Alexander Wolf 1,‡,\nNafissa Yakubova3, Stephan Günnemann 14, Cole Trapnell 7,10,11, David Lopez-Paz 2 &\nFabian J Theis 1,2,5,6,*\nAbstract\nRecent advances in multiplexed single-cell transcriptomics experi-\nments facilitate the hi",
+      "hits": [
+        {
+          "page": 3,
+          "text": "(Appendix Fig S3). Sciplex2 from Srivatsan et al (2020) contains"
+        },
+        {
+          "page": 5,
+          "text": "The recently proposed sci-Plex assay (Srivatsan et al , 2020) profiles"
+        },
+        {
+          "page": 5,
+          "text": "sci-Plex dataset together with 853 other compounds (for a total of"
+        },
+        {
+          "page": 5,
+          "text": "compounds present in sci-Plex were close to each other in the latent"
+        },
+        {
+          "page": 5,
+          "text": "We further validated the model trained on the sci-Plex data by"
+        },
+        {
+          "page": 5,
+          "text": "from the original sci-Plex in A549 cells. We leveraged the perturba-"
+        },
+        {
+          "page": 5,
+          "text": "tion responses predicted by CPA when trained on sciplex3 (Fig 2)"
+        },
+        {
+          "page": 7,
+          "text": "We applied chemCPA to both the sci-Plex3 dataset (Fig 2) and"
+        },
+        {
+          "page": 7,
+          "text": "original sci-Plex publication (Srivatsan et al , 2020) and general"
+        },
+        {
+          "page": 7,
+          "text": "A UMAP representation of sci-Plex samples ( n = 290,889)o fA 549,K 562, and MCF 7 cell-lines colored by pathway targeted by the compounds to which cells were"
+        },
+        {
+          "page": 7,
+          "text": "ping with the sci-Plex experiment in (A) are colored according to the same pathway labels as in (G)."
+        },
+        {
+          "page": 8,
+          "text": "A UMAP representation of the combosciplex dataset comprised of n = 63,378 cells and 32 perturbation and perturbation combinations in A 549 cells. The left UMAP"
+        },
+        {
+          "page": 10,
+          "text": "B Comparison between CPA and chemCPA, including a baseline that ignores all drug-induced perturbation effects. Scores are computed on the sci-Plex 3 (n = 290,889)"
+        },
+        {
+          "page": 10,
+          "text": "E Comparison between CPA and chemCPA on the new combosciplex ( n = 63,378) including the same type of baseline as in (B). The test set consists of all nine drug"
+        },
+        {
+          "page": 15,
+          "text": "GEO (accession ID GSE133344). According to authors guide, we"
+        },
+        {
+          "page": 16,
+          "text": "sci-Plex 2"
+        },
+        {
+          "page": 16,
+          "text": "from GEO (GSM4150377). The dataset consists of A549 cells treated"
+        },
+        {
+          "page": 16,
+          "text": "sci-Plex 3"
+        },
+        {
+          "page": 16,
+          "text": "from GEO (GSM4150378). The dataset consists of three cancer cell"
+        },
+        {
+          "page": 16,
+          "text": "Combosciplex"
+        },
+        {
+          "page": 16,
+          "text": "sci-Plex 2 (Srivatsan et al, 2020). Drug dose combinations were admi-"
+        },
+        {
+          "page": 16,
+          "text": "the GEO accession code — GSE206741."
+        },
+        {
+          "page": 17,
+          "text": "Data availability"
+        }
+      ]
+    },
+    {
+      "file": "cross-modal-tahoe-x1.pdf",
+      "pages": 11,
+      "first_page": "Single-cell foundation models bene\u001ct from cross-modal\ntraining: adding proteomics data beats parameter scaling\nMaximilien Burq Peter Cimermancic Charlie Kim Dejan Stepec\nTesorai, Inc.\nAbstract\nLeading cellular foundation models have been trained\non hundreds of millions of single-cell transcriptomes,\nwith progress increasingly driven by larger datasets and\nmodel scaling. Here, we asked whether adding a pro-\nteomics modality can improve gene-level and cell-level\nrepresentations beyond scaling RNA-only models. We\nintroduce cross-modal continued pretraining, \u001cne-tuning\na published single-cell mode",
+      "hits": [
+        {
+          "page": 2,
+          "text": "tions, and metadata availability. Sample annotations"
+        }
+      ]
+    },
+    {
+      "file": "degrader-proteomics.pdf",
+      "pages": 37,
+      "first_page": "Nature Chemical Biology\nnature chemical biology\nhttps://doi.org/10.1038/s41589-026-02347-2\nArticle\nProteome-guided drug discovery maps and \nmitigates therapeutic degrader toxicity\n \nShaon Basu    1,2, Jason Shu Lim Yu    3, Jessica Bosak2,4, Sharan K. Bagal5, \nClaire Crafter    5, Charlene Fallan    5, Oliver Lemke1, Anja Freiwald1, \nMatthew E. H. White    3, Spyros I. Vernardis3, Christoph B. Messner3, \nChrysiis Michaloglou5, Kenneth Pryde3, Antonio Ramos-Montoya    5, \nSophie Regan2, Monica Rodrigo-Brenni    2, Sascha Roth2, Camilla Ruffilli2, \nMichael Mülleder    1, Kevin Moreau    2  & Mar",
+      "hits": [
+        {
+          "page": 18,
+          "text": "Data availability"
+        }
+      ]
+    },
+    {
+      "file": "gears.pdf",
+      "pages": 23,
+      "first_page": "Nature Biotechnology | Volume 42 | June 2024 | 927–935\n 927\nnature biotechnology\nhttps://doi.org/10.1038/s41587-023-01905-6\nArticle\nPredicting transcriptional outcomes of novel \nmultigene perturbations with GEARS\nYusuf Roohani    1, Kexin Huang2 & Jure Leskovec    2 \nUnderstanding cellular responses to genetic perturbation is central to \nnumerous biomedical applications, from identifying genetic interactions \ninvolved in cancer to developing methods for regenerative medicine. \nHowever, the combinatorial explosion in the number of possible multigene \nperturbations severely limits experimental i",
+      "hits": [
+        {
+          "page": 10,
+          "text": "Data availability"
+        },
+        {
+          "page": 10,
+          "text": "used: Dixit et al. 16: GSE90063; Adamson et al. 18: GSE90546; Norman "
+        },
+        {
+          "page": 10,
+          "text": "et al.9: GSE133344; Jost et al. 35: GSE132080; Tian et al. 36: GSE124703; "
+        },
+        {
+          "page": 10,
+          "text": "Replogle et al. 37: GSE146194; Horlbeck et al. 15: GSE116198. The data "
+        }
+      ]
+    },
+    {
+      "file": "ICLR-vcworld-a-biological-world-model-for-virtual-cell-simulation-Paper-Conference.pdf",
+      "pages": 29,
+      "first_page": "Published as a conference paper at ICLR 2026\nVCWORLD: A BIOLOGICALWORLDMODEL FORVIR-\nTUALCELLSIMULATION\nZhijian Wei1,2,∗ Runze Ma1,2,∗ Zichen Wang1 Zhongmin Li1\nShuotong Song1 Shuangjia Zheng1,†\n1 Shanghai Jiao Tong University 2 NeoLife AI\n{realman_01, runze.ma, zichen_w, shuangjia.zheng}@sjtu.edu.cn\nABSTRACT\nVirtual cell modeling aims to predict cellular responses to perturbations. Existing\nvirtual cell models rely heavily on large-scale single-cell datasets, learning explicit\nmappings between gene expression and perturbations. Although recent models\nattempt to incorporate multi-source biolog",
+      "hits": []
+    },
+    {
+      "file": "linear-baselines.pdf",
+      "pages": 21,
+      "first_page": "Nature Methods | Volume 22 | August 2025 | 1657–1661\n 1657\nnature methods\nhttps://doi.org/10.1038/s41592-025-02772-6\nBrief Communication\nDeep-learning-based gene perturbation  \neffect prediction does not yet outperform \nsimple linear baselines\n \nConstantin Ahlmann-Eltze    1,2,3 , Wolfgang Huber    2 & Simon Anders    1\nRecent research in deep-learning-based foundation models promises to \nlearn representations of single-cell data that enable prediction of the effects \nof genetic perturbations. Here we compared five foundation models and \ntwo other deep learning models against deliberately simp",
+      "hits": [
+        {
+          "page": 6,
+          "text": "Replogle et al.13 as provided by GEARS (details in ‘Data availability’)."
+        },
+        {
+          "page": 7,
+          "text": "Data availability"
+        }
+      ]
+    },
+    {
+      "file": "multipert.pdf",
+      "pages": 20,
+      "first_page": "PLOS Computational Biology | https://doi.org/10.1371/journal.pcbi.1014054 March 11, 2026 1 / 20\n \n OPEN ACCESS\nCitation: Zhao M, Tang X, Li J, Liang C, Tang \nJ, Guo F (2026) MultiPert: An adversarial \nalignment and dual attention framework for \nsingle-cell multi-omics perturbation prediction. \nPLoS Comput Biol 22(3): e1014054. https://\ndoi.org/10.1371/journal.pcbi.1014054\nEditor: Zhaoyuan Fang, Zhejiang University, \nCHINA\nReceived: September 26, 2025\nAccepted: February 24, 2026\nPublished: March 11, 2026\nCopyright: © 2026 Zhao et al. This is an open \naccess article distributed under the terms o",
+      "hits": [
+        {
+          "page": 1,
+          "text": "Data availability statement: All data used "
+        },
+        {
+          "page": 1,
+          "text": "GSE213957. The transcriptome–epigenome "
+        },
+        {
+          "page": 2,
+          "text": "(GEO) with accession number GSE156478."
+        }
+      ]
+    },
+    {
+      "file": "multivi.pdf",
+      "pages": 15,
+      "first_page": "Nature Methods | Volume 20 | August 2023 | 1222–1231 1222\nnature methods\nArticle\nhttps://doi.org/10.1038/s41592-023-01909-9\nMultiVI: deep generative model for the \nintegration of multimodal data\nTal Ashuach    1,2,6, Mariano I. Gabitto    2,3,4,6 , Rohan V . Koodli2, \nGiuseppe-Antonio Saldi    4, Michael I. Jordan    2,3 & Nir Yosef    1,2,5 \nJointly profiling the transcriptome, chromatin accessibility and other \nmolecular properties of single cells offers a powerful way to study cellular \ndiversity. Here we present MultiVI, a probabilistic model to analyze such \nmultiomic data and leverage it",
+      "hits": [
+        {
+          "page": 12,
+          "text": "Omnibus (GEO) (accession no. GSE129785); specifically the processed "
+        },
+        {
+          "page": 12,
+          "text": "from GEO (accession no. GSE132044 ); specifically the pbmc data: "
+        },
+        {
+          "page": 12,
+          "text": "(accession no. GSE156478); specifically the four samples containing all "
+        },
+        {
+          "page": 13,
+          "text": "Data availability"
+        },
+        {
+          "page": 13,
+          "text": "sion number GSE158013. DOGMA-seq datasets were downloaded from "
+        },
+        {
+          "page": 13,
+          "text": "GEO accession no. GSE156478. The Satpathy scATAC-seq dataset was "
+        },
+        {
+          "page": 13,
+          "text": "downloaded from GEO, accession no. GSE129785. The Ding scRNA-seq "
+        },
+        {
+          "page": 13,
+          "text": "dataset was downloaded from GEO accession no. GSE132044. The 10X "
+        },
+        {
+          "page": 14,
+          "text": "Policy information about availability of data All manuscripts must include a data availability statement. This statement should provide the following information, where applicable: - Accession codes, unique identifiers, or web links for publicly available datasets - A list of figures that have associated raw data - A description of any restrictions on data a"
+        },
+        {
+          "page": 14,
+          "text": "All data used in this manuscript is publicly available via the original publications and releases. TEA-SEQ data sets were download from GEO, accession number GSE158013. DOGMA-seq data sets were downloaded from GEO accession GSE156478. "
+        },
+        {
+          "page": 14,
+          "text": "All data used in this manuscript is publicly available via the original publications and releases. TEA-SEQ data sets were download from GEO, accession number GSE158013. DOGMA-seq data sets were downloaded from GEO accession GSE156478. "
+        }
+      ]
+    },
+    {
+      "file": "perturbnet.pdf",
+      "pages": 23,
+      "first_page": "Article\nPerturbNet predicts single-cell responses to unseen\nchemical and genetic perturbations\nHengshi Yu 1,4,W e i z h o uQ i a n 2,4, Yuxuan Song 2 &J o s h u aDW e l c h 2,3 ✉\nAbstract\nChemical and genetic perturbations, such as those induced by small\nmolecules and CRISPR, effect complex changes in the molecular\nstates of cells. Despite advances in high-throughput single-cell\nperturbation screening technology, the space of possible pertur-\nbations is far too large to measure exhaustively. Here, we introduce\nPerturbNet, a ﬂexible deep generative model designed to predict\nthe distribution of ",
+      "hits": [
+        {
+          "page": 3,
+          "text": "et al, 2017) and the sci-Plex (Srivatsan et al, 2020). The LINCS"
+        },
+        {
+          "page": 4,
+          "text": "Sciplex"
+        },
+        {
+          "page": 4,
+          "text": "sci-Plex and LINCS-Drug"
+        },
+        {
+          "page": 4,
+          "text": "one test split of LINCS-Drug dataset ( n = 1889, plots for additional splits are shown in the supplement). ( F) Box plots of evaluation metrics in one test split of sci-Plex"
+        },
+        {
+          "page": 4,
+          "text": "sci-Plex and LINCS-Drug dataset. Note: for all box plots in this panel, the box plots show the median (center line), the 25th and 75th percentiles (box b ounds), and 1.5× the"
+        },
+        {
+          "page": 5,
+          "text": "different cell lines treated by 19,990 compounds. The sci-Plex"
+        },
+        {
+          "page": 5,
+          "text": "Finally, we trained cINNs for both the LINCS and sci-Plex"
+        },
+        {
+          "page": 5,
+          "text": "on sci-Plex raw count data."
+        },
+        {
+          "page": 5,
+          "text": "covariate-adjusted models using the sci-Plex dataset. During"
+        },
+        {
+          "page": 5,
+          "text": "median baseline models between the LINCS-Drug and sci-Plex"
+        },
+        {
+          "page": 5,
+          "text": "observed in the sci-Plex dataset."
+        },
+        {
+          "page": 6,
+          "text": "Table 3. Summary of mean and median evaluation metrics on the sci-Plex"
+        },
+        {
+          "page": 11,
+          "text": "sci-Plex"
+        },
+        {
+          "page": 11,
+          "text": "We processed the entire sci-Plex dataset(GSM4150378) (Srivatsan"
+        },
+        {
+          "page": 11,
+          "text": "GEO (accession ID: GSE92742). The processed dataset consists of"
+        },
+        {
+          "page": 11,
+          "text": "1,319,138 cells and 978 landmark genes. The LINCS-Drug subset"
+        },
+        {
+          "page": 11,
+          "text": "sci-Plex and LINCS-Drug data to their one-hot matrices according"
+        },
+        {
+          "page": 12,
+          "text": "(accession ID: GSE133344), where each cell was perturbed with 0, 1,"
+        },
+        {
+          "page": 12,
+          "text": "We obtained the Ursu dataset from GEO (accession ID: GSE161824)"
+        },
+        {
+          "page": 12,
+          "text": "GEO (accession ID: GSE215253), and the accompanying metadata"
+        },
+        {
+          "page": 12,
+          "text": "Dataset sci-Plex LINCS-Drug"
+        },
+        {
+          "page": 12,
+          "text": "Number of genes 5087 978"
+        },
+        {
+          "page": 14,
+          "text": "datasets, while for the LINCS-Drug and sci-Plex datasets, the cINN"
+        },
+        {
+          "page": 17,
+          "text": "Data availability"
+        },
+        {
+          "page": 19,
+          "text": "978 Molecular Systems Biology Volume 21 | Issue 8 | August 2025 | 960 – 982 © The Author(s)"
+        },
+        {
+          "page": 20,
+          "text": "Figure EV1. Box plots of evaluation metrics on the LINCS-Drug and sci-Plex datasets."
+        },
+        {
+          "page": 20,
+          "text": "the sci-Plex dataset. Note: for all box plots in this panel, the box plots show the median (center line), the 25th and 75th percentiles (box bounds), and 1.5× the interquartile"
+        }
+      ]
+    },
+    {
+      "file": "proteintalks.pdf",
+      "pages": 45,
+      "first_page": " 1 / 45 \n \nA perturbation proteomics-based foundation 1 \nmodel for virtual cell construction 2 \nRui Sun1,2,3#, Liujia Qian1,2,3#, Yongge Li4#, Honghan Cheng1,2,3, Zhangzhi Xue1,2,3, Xuedong 3 \nZhang1,2,3, Lingling Tan5, Y uecheng Zhan5, Wenbin Hu5, Qi Xiao1,2,3, Zhiwei Liu1,2,3, 4 \nGuangmei Zhang1,2,3, Weinan E6,7,8, Peijie Zhou6,7, Han Wen4,6,9*, Yi Zhu1,2,3*, Tiannan 5 \nGuo1,2,3* 6 \n 7 \n1. Affiliated Hangzhou First People’s Hospital, State Key Laboratory of Medical Proteomics, School 8 \nof Medicine, Westlake University, Hangzhou, Zhejiang Province, China. 9 \n2. Westlake Center for Intelligen",
+      "hits": [
+        {
+          "page": 35,
+          "text": "through two modules, while PTDS-2 as validation set was used to optimize the model 978 "
+        }
+      ]
+    },
+    {
+      "file": "robotic-proteomics.pdf",
+      "pages": 21,
+      "first_page": "Robotic perturbation proteomics and AI agents enable \nscalable drug mechanism discovery \nYuming Jiang1,2,3*†, Cameron S. Movassaghi1,2,3*, Jesús Muñoz-Estrada,2,3, Niveda Sundararaman2, \nAmanda Momenzadeh1,2,3, Jesse G. Meyer 1,2,3† \n1Department of Computational Biomedicine, Cedars Sinai Medical Center, Los Angeles, CA 90048, USA. \n2Advanced Clinical Biosystems Research Institute, Cedars Sinai Medical Center, Los Angeles, CA 90048, USA.  \n3Smidt Heart Institute, Cedars Sinai Medical Center, Los Angeles, CA 90048, USA.  \n* These authors contributed equally. \n† Correspondence should be addressed",
+      "hits": [
+        {
+          "page": 19,
+          "text": "Data Availability "
+        }
+      ]
+    },
+    {
+      "file": "state.pdf",
+      "pages": 66,
+      "first_page": "Predicting cellular responses to perturbation\nacross diverse contexts with State\nAbhinav K. Adduri∗,1, Dhruv Gautam∗,1,2, Beatrice Bevilacqua∗,1, Alishba Imran∗,1,2,\nRohan Shah∗,1,5, Mohsen Naghipourfar∗,1,2, Noam Teyssier∗,1, Rajesh Ilango∗,1,\nSanjay Nagaraj1,3, Mingze Dong1,6, Chiara Ricci-Tam1, Christopher Carpenter1,4,\nVishvak Subramanyam1,4, Aidan Winters1,4, Sravya Tirukkovular1, Jeremy Sullivan1,\nBrian S. Plosky1, Basak Eraslan1, Nicholas D. Youngblut1, Jure Leskovec3,\nLuke A. Gilbert1,4, Silvana Konermann†,1,3, Patrick D. Hsu†1,2,\nAlexander Dobin†,1, Dave P. Burke†,1, Hani Goodarzi†,1,",
+      "hits": []
+    },
+    {
+      "file": "tahoe-100m.pdf",
+      "pages": 27,
+      "first_page": "Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas for \nContext-Dependent Gene Function and Cellular Modeling \nJesse Zhang*,1, Airol A Ubas*,1, Richard de Borja*,1, Valentine Svensson*,1, Nicole Thomas*,1, Neha Thakar**,1, Ian \nLai**,1, Aidan Winters**,1, Umair Khan**,1, Matthew G. Jones**,1, Vuong Tran***,3, Joseph Pangallo***,3, Efthymia \nPapalexi***,3, Ajay Sapre***,3, Hoai Nguyen***,3, Oliver Sanderson***,3, Maria Nigos***,3, Olivia Kaplan***,3, Sarah \nSchroeder***,3, Bryan Hariadi***,3, Simone Marrujo***,3, Crina Curca Alec Salvino***,3, Guillermo Gallareta \nOlivares***,3, Ryan Koehl",
+      "hits": [
+        {
+          "page": 5,
+          "text": "7 130 9916566 5227768 1571 1978 "
+        },
+        {
+          "page": 9,
+          "text": "perturbation dataset Sciplex3 (Srivatsan et al. 2020) (Figure 4B, center). Moreover, when examining "
+        },
+        {
+          "page": 11,
+          "text": "all cellular models was plotted. Left: Tahoe-100M, stratified by drug dosage. Middle: SciPlex-3 dataset, stratified "
+        },
+        {
+          "page": 22,
+          "text": "For comparison of E-distance metric to other datasets, namely Sciplex3 (Srivatsan et al. 2020) and "
+        },
+        {
+          "page": 23,
+          "text": "Data Availability "
+        }
+      ]
+    },
+    {
+      "file": "totalvi.pdf",
+      "pages": 53,
+      "first_page": "Joint probabilistic modeling of single-cell multi-omic data with \ntotalVI\nAdam Gayoso1,*, Zoë Steier2,*, Romain Lopez3, Jeffrey Regier4, Kristopher L Nazor5, Aaron \nStreets1,2,6,†, Nir Yosef1,3,6,7,†\n1Center for Computational Biology, University of California, Berkeley, Berkeley, CA, USA\n2Department of Bioengineering, University of California, Berkeley, Berkeley, CA, USA\n3Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, \nBerkeley, CA, USA\n4Department of Statistics, University of Michigan, Ann Arbor, Ann Arbor, MI, USA\n5BioLegend, Inc., San Diego, ",
+      "hits": [
+        {
+          "page": 33,
+          "text": "Data availability"
+        },
+        {
+          "page": 33,
+          "text": "GSE150599 (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150599). Processed "
+        }
+      ]
+    },
+    {
+      "file": "unipert-g2cp.pdf",
+      "pages": 53,
+      "first_page": " 1 \nGenetic-to-Chemical Perturbation Transfer Learning 1 \nThrough Unified Multimodal Molecular Representations 2 \nYiming Li1,2, Min Zeng1, Jun Zhu2,3, Linjing Liu2,4, Fang Wang2, Longkai Huang2, Fan Yang2,*, 3 \nMin Li1,*, Jianhua Yao2,* 4 \n1 Hunan Provincial Key Lab on Bioinformatics, School of Computer Science and Engineering, 5 \nCentral South University, Changsha, 410083, China 6 \n2 AI for Life Sciences Lab, Tencent, Shenzhen, China 7 \n3 Tsinghua-Peking Joint Center for Life Sciences, School of Life Sciences, Tsinghua University, 8 \nBeijing, 100084, China 9 \n4 Department of Computer Science,",
+      "hits": [
+        {
+          "page": 11,
+          "text": "sci-Plex3 drug screening  dataset24 (Extended Data Fig ure 6b). The dataset was split 303 "
+        },
+        {
+          "page": 11,
+          "text": "sci-Plex3 dataset following treatments with 17 HDAC inhibitors at 1µM concentration for 24 313 "
+        },
+        {
+          "page": 12,
+          "text": "(Sci-Plex3 Dataset)"
+        },
+        {
+          "page": 14,
+          "text": "Table 3). The LINCS datasets comprises transcriptomic perturbation profiles (featuring 978 379 "
+        },
+        {
+          "page": 29,
+          "text": "dataset, also downloaded from the processed data available through the GEARS study142,66, 801 comprising 91,205 profiles from 283 single and combination genes perturbing the K562 cell 802 line.  803 Sci-Plex3 dataset. The sci-Plex3 dataset is a large-scale chemical perturbation dataset 804 involving 187 drugs and 3 cell lines, downloaded from the processed d"
+        },
+        {
+          "page": 34,
+          "text": "Data availability 974 All datasets used in this work were obtained from public repositories. The human genome-975 wide proteins, as well as their corresponding sequences and family annotations were 976 obtained from https://www.genenames.org/ and https://www.uniprot.org/. The compound-977 target interaction dataset was obtained from https://pubchem.ncbi.nlm."
+        },
+        {
+          "page": 51,
+          "text": " 1389 Extended Data Figure 6. UniPert improves unseen chemical perturbation effect prediction performance in the 1390 CPA-derived framework. (a) Schematic of the CPA-derived chemical perturbations effect prediction framework. 1391 Unperturbed profile (bottom left) values are projected into a low-dimensional latent space, while chemical 1392 perturbagens (top"
+        },
+        {
+          "page": 51,
+          "text": "Drug Pathway of SciPlex3 Dataset Drug Perturbation EffectPrediction Performance on Sci-Plex3 Dataset "
+        }
+      ]
+    },
+    {
+      "file": "xpert.pdf",
+      "pages": 20,
+      "first_page": "Nature Machine Intelligence | Volume 8 | January 2026 | 96–112 96\nnature machine intelligence\nArticle\nhttps://doi.org/10.1038/s42256-025-01165-w\nModelling drug-induced cellular \nperturbation responses with a biologically \ninformed dual-branch transformer\n \nYue Guo    1, Hao Zhang1,2, Haitao Hu1,2, Jialu Wu3, Ji Cao    1,4,5,6 , \nChang-Yu Hsieh    3,4  & Bo Yang    1,4,5,7 \nSystematic mapping of chemical perturbation responses is revolutionizing \npolypharmacological drug discovery, yet remains constrained by \nexperimental scalability. Here we introduce XPert, a biologically informed \ndual-branc",
+      "hits": [
+        {
+          "page": 9,
+          "text": "specifically GSE20181, which provides records of patient responses to "
+        },
+        {
+          "page": 11,
+          "text": "pleteness, we extended this strategy to PANACEA44, an independent "
+        },
+        {
+          "page": 11,
+          "text": "multiomics integration, contingent on future data availability2,50."
+        },
+        {
+          "page": 11,
+          "text": "as L1000) and PANACEA—as well as one clinical dataset, namely, the "
+        },
+        {
+          "page": 11,
+          "text": "978 ‘landmark’ genes, which are believed to capture approximately "
+        },
+        {
+          "page": 11,
+          "text": "tional changes in these 978 genes serve as the prediction target in  "
+        },
+        {
+          "page": 11,
+          "text": "PANACEA. PANACEA44 is a resource developed by the Columbia Cancer "
+        },
+        {
+          "page": 11,
+          "text": "978 landmark genes from the L1000 database. T o ensure consistency, "
+        },
+        {
+          "page": 11,
+          "text": "were restricted to the 978 landmark genes from the L1000 database."
+        },
+        {
+          "page": 12,
+          "text": "a biologically meaningful manner. Although we focus on 978 landmark "
+        },
+        {
+          "page": 14,
+          "text": "For the L1000_sdst, PANACEA and CDS_DB datasets, the "
+        },
+        {
+          "page": 14,
+          "text": "el’s adaptability to independent datasets (PANACEA and CDS-DB), we "
+        },
+        {
+          "page": 15,
+          "text": "Data availability"
+        },
+        {
+          "page": 15,
+          "text": "clue.io/data/CMap2020#LINCS2020. For PANACEA44, raw data are "
+        },
+        {
+          "page": 15,
+          "text": "nih.gov/geo/) under accession number GSE186341. For CDS_DB 38, "
+        }
+      ]
+    }
+  ],
+  "source_file_hashes": [
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\4D.txt",
+      "bytes": 224722,
+      "sha256": "f7f123afc6376048bac988d3aab5ef264c419a0f4b887bbe5d9a69b6ae5bcfb6"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\biolord.txt",
+      "bytes": 66224,
+      "sha256": "68d6719e54f461d56bd98bcfccd860a5c5cd027fb9150e645db55a91a875c696"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\bridge-tree.txt",
+      "bytes": 89241,
+      "sha256": "ff23ba21953843c998d2c180e0c7128130bc715cb61c1815aa3aac58bac2fb11"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\chemcpa.txt",
+      "bytes": 39695,
+      "sha256": "218d3cdae33a4c2b3a313300c626f02230b6457a16d4dce3b6ab3b22c773c10c"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\cigs-download-script.txt",
+      "bytes": 20996,
+      "sha256": "a3497dad48a4908eb5a3ced6fdc4385d90d6c6f51dd4af8a07e50e1f576a0481"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\cigs-home.txt",
+      "bytes": 12208,
+      "sha256": "cfe0c815b099743cfa41a2c4ac01bc446b5a3d8332e5ba2c2d5f422ac02ed244"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\cigs-standardization.txt",
+      "bytes": 31582,
+      "sha256": "6ea65d3d1e0490d420a083835342f2dfe333f88ff016776ba8cd2547d4aafa59"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\cigs-supplement.xlsx",
+      "bytes": 4293622,
+      "sha256": "bf00a07bd7059f4964a35d04504f8fd3f64cb520fbf36e7d481468eaa852b96a"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\cpa.txt",
+      "bytes": 101010,
+      "sha256": "dae89bbc027f408cfcdf378ba2977e9aaba840385e9bb1aaea597ae18b054ad9"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\cross-modal-tahoe-x1.txt",
+      "bytes": 44229,
+      "sha256": "edd33df8ab0cf06ed0b846bc6abbf8350a881a990ce83ad737c64a177082b1a3"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\degrader-proteomics.txt",
+      "bytes": 147064,
+      "sha256": "611b2ebbe7cc7f2fb5fb21240072c9d0e4c2fe98c8c3103444512b108dc84147"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\gears.txt",
+      "bytes": 64176,
+      "sha256": "c6f14a268220282467812ae5f170ff4a13cae794d93487a9b98c6c4d7a7e97b8"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\ICLR-vcworld-a-biological-world-model-for-virtual-cell-simulation-Paper-Conference.txt",
+      "bytes": 98889,
+      "sha256": "da8ff97927a45981b2c0d314c25b78e2ed2bebc96f74a75fef5b840eb013a16b"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\linear-baselines.txt",
+      "bytes": 47265,
+      "sha256": "9e6f209340e6965d522d15123caf072f57dc6bc64f12b9caada3c4516c9c2707"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\metadata-downloads-extra.json",
+      "bytes": 519,
+      "sha256": "dd0dde54dc23f165351b1c6d2f35e7d9f5516bb59cc4b2292cb51ef409e74a95"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\metadata-downloads.json",
+      "bytes": 955,
+      "sha256": "d988dc140ee041913a1626b5c33bdb17718a28cfa2b7ab3ef93d64b154da6dde"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\multipert.txt",
+      "bytes": 64070,
+      "sha256": "e9bb08e32bdf7f8d77fd24d2c4f52e5c0cfd961311d7c83de33ae539ffc7e714"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\multivi.txt",
+      "bytes": 80211,
+      "sha256": "f66933526a0a70d8ea340c293354620c9ff03273f05dcf14202ea1f6f9f264ba"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\novartis-meta.txt",
+      "bytes": 8398,
+      "sha256": "60bc1b68424dda55c7274e63f8d01202c94c693e8ad53b1df89c0529db232804"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\novartis-readme.txt",
+      "bytes": 11354,
+      "sha256": "8354ff859f31269a1a02c29bc8b74fbd86fd18addefb191f64673b0e94b77257"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\panacea-geo.txt",
+      "bytes": 58742,
+      "sha256": "bda958535b25ec50316ce3fe231fdeed650cca96e65380de99bf60a6c8e37295"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\panacea-sample.txt",
+      "bytes": 6123,
+      "sha256": "4e0cbab618f767881b8f165f83ff93672bf7bb01ad0650e243094ecb09248e52"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\pdf-index.json",
+      "bytes": 31416,
+      "sha256": "bdcd022c27633569422eaf4c93066628633bdf77a21d34e02cd4c7d5daf2fd5e"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\perturbnet.txt",
+      "bytes": 116873,
+      "sha256": "4462d33106390615d0d6dd4f8b839e19c2a76e9dd8fe01dbcfd4ac6a51b31b3c"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\proteintalks.txt",
+      "bytes": 101905,
+      "sha256": "e2945b4b1b75a2d2f153803d3c31b99e7df19320001f98569e97bd097db34089"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\robotic-proteomics.txt",
+      "bytes": 72655,
+      "sha256": "bfa3d6af6552e675c43f711999e5c58ab927b9815891ae4f446b691d9b590663"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\sciplex-curation.txt",
+      "bytes": 7337,
+      "sha256": "1d216f8f09a758682f7635a7509a3c359842a17925995424b1041a80cd2fe386"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\sciplex-geo.txt",
+      "bytes": 6788,
+      "sha256": "06deec3c11913e13e5d4eb90e9949cd11912a6b2a3c2928ddc70ddd9e39008ee"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\sciplex-hash.txt.gz",
+      "bytes": 6441,
+      "sha256": "ac66d0dfdcc3c170af9beafe2843d0250a10f753f7bf99968aafe7a2e7279084"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\sciplex-standardization.txt",
+      "bytes": 2694,
+      "sha256": "8bb79c7154300cc1e987af13be7c8fedeae3f0a32528f35bef7e566b72cdf091"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\sciplex-treatment-metadata.txt.gz",
+      "bytes": 64715,
+      "sha256": "98a65191d343d149c5742cf6e7b734d403e853d165da800fa2daea41b978a2ff"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\state.txt",
+      "bytes": 182914,
+      "sha256": "6066e86ac44cba7e4da42acb290eaebc55da955fd4f577b2c275aec0eecd9543"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\tahoe-100m.txt",
+      "bytes": 78561,
+      "sha256": "8602db53771db7256ccccc4a9ed58afc113eb01ec32a4c922669b065107a208d"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\TCM_Compounds_MDA_MB_231_20_MetaData.xlsx",
+      "bytes": 242898,
+      "sha256": "dba2d426d632f4cb222bbb3660bf8a3d924532f5c6c101d226e193ae1587f2a9"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\totalvi.txt",
+      "bytes": 139460,
+      "sha256": "e9408d11a0df1a57b9e6cd124495317bf2d0aff7ed8e8b26713fecaf84756d03"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\unipert-g2cp.txt",
+      "bytes": 154256,
+      "sha256": "d19deb9684751c54c8dd088dcd70d58dc67bbaddfabd133fdb3a23487a30c23d"
+    },
+    {
+      "path": "tmp\\dataset-search-2026-11-06\\xpert.txt",
+      "bytes": 107496,
+      "sha256": "d32acc0a0b83c9af6468bfcbfec6bac018cdf8fa5e22ed4e3204003cc6b30d9f"
+    }
+  ]
+}

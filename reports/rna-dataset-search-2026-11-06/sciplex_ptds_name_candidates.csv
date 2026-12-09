@@ -1,0 +1,6 @@
+﻿ptds_drug,sciplex_drug,cell_line,time_h,dose_uM,design_replicates,match_basis,status
+Capecitabine,Capecitabine,MCF7,24,10,rep1;rep2,case/punctuation/space-normalized name only,"design metadata only; observed cell counts, structure and QC NOT verified"
+Decitabine,Decitabine,MCF7,24,10,rep1;rep2,case/punctuation/space-normalized name only,"design metadata only; observed cell counts, structure and QC NOT verified"
+Fulvestrant,Fulvestrant,MCF7,24,10,rep1;rep2,case/punctuation/space-normalized name only,"design metadata only; observed cell counts, structure and QC NOT verified"
+Sorafenib Tosylate,Sorafenib Tosylate,MCF7,24,10,rep1;rep2,case/punctuation/space-normalized name only,"design metadata only; observed cell counts, structure and QC NOT verified"
+Toremifene citrate,Toremifene Citrate,MCF7,24,10,rep1;rep2,case/punctuation/space-normalized name only,"design metadata only; observed cell counts, structure and QC NOT verified"

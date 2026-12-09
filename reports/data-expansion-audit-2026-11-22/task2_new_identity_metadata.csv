@@ -1,0 +1,4 @@
+﻿model_id,model_name,synonyms,species,RRID,BROAD_ID,parent_id,patient_id,sample_id,model_treatment,model_relations_comment,rna_name,rna_source,group_id,eligible_relatives,new_independent_group
+SIDM00314,ZR-75-1,,Homo sapiens,CVCL_0588,ACH-000097,,SIDP00978,SIDS01089,,"YMB-1 and YMB-1-E have been shown to be derivatives of ZR-75-1 (JCRB, ICLAC, PMID: 23136038).",ZR-75-1,Broad,SIDM00314,,True
+SIDM00897,SK-BR-3,,Homo sapiens,CVCL_0033,ACH-000017,,SIDP00064,SIDS00081,,AU565 and SK-BR-3 were derived from the same patient (ATCC).,SK-BR-3,Broad,SIDM00897,SIDM00898,False
+SIDM00904,Hep-G2,,Homo sapiens,CVCL_0027,ACH-000739,,SIDP00073,SIDS00090,,"C3A is clonal derivative of Hep-G2 that was selected for strong contact inhibition of growth, high albumin production, high production of alpha fetoprotein (AFP) and ability to grow in glucose deficient medium (ATCC).",Hep-G2,Broad,SIDM00904,SIDM01237,False

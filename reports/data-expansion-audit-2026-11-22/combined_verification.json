@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "date": "2026-11-22",
+  "checks": [
+    "cross-source arithmetic",
+    "matched chemical-condition counts",
+    "task2 identity/lineage counts",
+    "task3 control-qualified counts",
+    "weekly record references"
+  ],
+  "weekly_section_local_links": 5,
+  "scope": "metadata feasibility audit; no expansion training performed"
+}

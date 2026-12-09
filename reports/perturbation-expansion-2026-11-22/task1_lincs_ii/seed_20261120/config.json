@@ -1,0 +1,30 @@
+{
+  "cohort": "task1_lincs_ii",
+  "seed": 20261120,
+  "n_conditions": 49104,
+  "n_drug_labels": 1723,
+  "n_drug_groups": 1723,
+  "n_cells": 7,
+  "split_counts": {
+    "train": 28420,
+    "validation": 10412,
+    "test": 10272
+  },
+  "split_drugs": {
+    "test": 345,
+    "train": 1033,
+    "validation": 345
+  },
+  "n_targets": 978,
+  "n_state_features": 128,
+  "n_chemical_features": 1024,
+  "n_design_features": 2177,
+  "alpha": 100000.0,
+  "state_only_alpha": 1.0,
+  "elapsed_seconds": 62.84,
+  "solver": "dual if n_train < n_features else chunked primal; ordinary Ridge with intercept; no refit",
+  "target_rule": "training complete control and treated; variable delta; top2000; count-RNA positive >=10%",
+  "evaluation": "observed-only; equal-weight drug groups after averaging conditions; source-specific endpoint/scale",
+  "state_ablation": "state-selected input only, independently validation-tuned; same split/targets/mask",
+  "preprocessing": "training-only median, feature selection and scaling; design stored float32, solver float64"
+}

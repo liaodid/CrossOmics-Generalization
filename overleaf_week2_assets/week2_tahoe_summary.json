@@ -1,0 +1,33 @@
+{
+  "source_shards": 3388,
+  "candidate_shards": 3312,
+  "nonempty_part_stems": 3308,
+  "part_files": 3308,
+  "sample_rows_across_parts": 15060,
+  "pseudobulk_rows": 119,
+  "selected_cells": 161217,
+  "cell_lines": {
+    "CVCL_0332": 15060
+  },
+  "plates": 14,
+  "plate_cells": {
+    "plate1": 11101,
+    "plate10": 13889,
+    "plate11": 18380,
+    "plate12": 18993,
+    "plate13": 15317,
+    "plate14": 4869,
+    "plate2": 20609,
+    "plate3": 12750,
+    "plate4": 5746,
+    "plate5": 6517,
+    "plate6": 7397,
+    "plate7": 6763,
+    "plate8": 10702,
+    "plate9": 8184
+  },
+  "sample_cells_min": 1,
+  "sample_cells_median": 1251,
+  "sample_cells_max": 4394,
+  "shard_rows_max": 13
+}

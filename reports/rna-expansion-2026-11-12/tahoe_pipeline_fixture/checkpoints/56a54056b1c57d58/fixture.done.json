@@ -1,0 +1,33 @@
+{
+  "scope": "56a54056b1c57d58",
+  "path": "data/fixture.parquet",
+  "n_cells": 9,
+  "files": [
+    {
+      "name": "fixture.pb.npz",
+      "sha256": "ef44fd46521ca429677b5cabeb62f6aa77b986856b898bb3859983e4b4f99ed8"
+    },
+    {
+      "name": "fixture.pb.csv",
+      "sha256": "882d6c6138b3cd06faafe3ab0c26cd0813c57f419021fbedfcba167b5e111eb8"
+    },
+    {
+      "name": "fixture.cells.parquet",
+      "sha256": "95e4309dc5dbc31ec140ccb1a4778003cd2791e07eb24acdc23c008d29d91e27"
+    }
+  ],
+  "groups": [
+    {
+      "sample": "smp_1783",
+      "cell_line_id": "CVCL_1098",
+      "plate": "plate4",
+      "n_cells": 3
+    },
+    {
+      "sample": "smp_1784",
+      "cell_line_id": "CVCL_1098",
+      "plate": "plate4",
+      "n_cells": 6
+    }
+  ]
+}

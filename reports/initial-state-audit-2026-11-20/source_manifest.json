@@ -1,0 +1,106 @@
+{
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\drive-run-audit-20261113\\lincs1__samples.csv": {
+    "bytes": 18894917,
+    "sha256": "1e9bdfca5703128bdd6fb18625e35a2e3d25660447ce214e138ce6fe05d31fd4"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\drive-run-audit-20261113\\lincs2__samples.csv": {
+    "bytes": 16139886,
+    "sha256": "b6de5ec964b1ee09348f09e1ad8e46e077e00bff79c4d8a3da5589440eeb4606"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\drive-run-audit-20261113\\sciplex_results__samples.csv": {
+    "bytes": 227197,
+    "sha256": "aff8bb074c9a7a54d3939135a2cfc6375b0a494f942446c28662a177d139d492"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\drive-run-audit-20261113\\tahoe__samples.csv": {
+    "bytes": 460791,
+    "sha256": "6d30d064efeb895c4534d09c30d720ba577f37655132c93458cc714e3306da00"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\rna24h-proteome-alignment-2026-11-12\\GSE99116\\all_rna_columns_audit.csv": {
+    "bytes": 46350,
+    "sha256": "9df9cbfe801d7ef72a03f31589f31008bd5348f6ad381ce54d8124c3451620fa"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\GSE99\\GSE99116_RPKM_acute.csv.gz": {
+    "bytes": 26431362,
+    "sha256": "bedb4ada92b32740e6403c13ed8d21841f5f5f6a3afe4eba26d7eb1ee9add70f"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\reports\\rna24h-proteome-alignment-2026-11-12\\GSE186341\\all_rna_columns_audit.csv": {
+    "bytes": 163154,
+    "sha256": "ceda3e26ad6d9cfaa4ad6d25f2a1b20f7ac3854b395843ae95f6a73914ec4912"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\GSE18\\GSE186341_HCC1143_dream_counts.csv.gz": {
+    "bytes": 2939486,
+    "sha256": "604b4c970ea15710b7bf8205df8803e3c165f83d4599fe84c8a15929e9f47e57"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\tahoe-100m\\processed\\ptds-alignment\\pseudobulk_raw_counts.h5ad": {
+    "bytes": 13990679,
+    "sha256": "e6d46590c4686e1d9f53179bedbd119d850d416c416bda36cf2e30fc0fdb4d98"
+  },
+  "D:\\research\\杭医所\\杭医所项目\\google colab\\virtualcell_hepg2_alignment_v1-20261015T133656Z-1-001.zip": {
+    "bytes": 24463197,
+    "sha256": "093b7fa21f6a9d974ced7f43d9990bfae9b146c708502b50d674dff10ad02e1d"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\results\\unipert-g2cp_ptds\\results\\matched_rna_with_controls.h5ad": {
+    "bytes": 47848031,
+    "sha256": null
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\sciplex3\\processed\\mcf7_24h_human\\expression_human.h5ad": {
+    "bytes": 79977516,
+    "sha256": null
+  },
+  "D:\\research\\杭医所\\杭医所项目\\dataset\\c39.h5ad": {
+    "bytes": 653318588,
+    "sha256": null
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\baseline\\proteintalks\\01_sample_info.xlsx": {
+    "bytes": 691278,
+    "sha256": "01b2497c43c0de79621c383fe9686854a1c58e22b779837d76270190f58f2007"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\baseline\\proteintalks\\02_protein_intensity_matrix.xlsx": {
+    "bytes": 331411929,
+    "sha256": null
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\outputs\\weekly_report\\worklog_assets\\sun_mmc3_column_inventory_20261109.csv": {
+    "bytes": 12947,
+    "sha256": "074c52fc3b4a7d07618f9577517607cd15217026888d6b6c014e87487c266265"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\mmc3\\mmc3.xlsx": {
+    "bytes": 17494158,
+    "sha256": "fbbc32dfd1dbab07e394471662e021fd116b11068f3509dafa20aa83022fa446"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\hepg2\\raw.h5ad": {
+    "bytes": 85495592,
+    "sha256": null
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\hepg2-degrader-proteome-basu2026\\verification\\FDA_metadata_control_verified.csv": {
+    "bytes": 16597,
+    "sha256": "6fa4e126085052c183696edcac8165bf6324c28be273c98d77bd5adcfdb9de72"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\hepg2-degrader-proteome-basu2026\\raw\\fda\\SB_FDA_prmatrix_filtered_50_imputed_50_ltrfm_batched_summarized_250304.tsv": {
+    "bytes": 5425425,
+    "sha256": "52336d23909cf3114380ad80238786d6d5eae003bbe7856268beb6cfa21225a2"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\breast-hsp90beta-reynolds2025\\processed\\20261109\\sample_metadata.csv": {
+    "bytes": 18489,
+    "sha256": "4b28b52dd6b8fd58db8892e72ed945c9b6c63c6eb7da5bf7f2e7214494b77710"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\breast-hsp90beta-reynolds2025\\processed\\20261109\\training_base\\MCF-10A_samples_by_protein.tsv": {
+    "bytes": 1532395,
+    "sha256": "4ca4ef3a3364056ec310111650876e3cd20d7b93496d02b84324ad2a5d7605ef"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\breast-hsp90beta-reynolds2025\\processed\\20261109\\training_base\\MDA-MB-231_samples_by_protein.tsv": {
+    "bytes": 1308132,
+    "sha256": "690837745e2391da5a8bf9fa8dff598bb268ffa2f2a4ef556e52ed05e148b408"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\breast-hsp90beta-reynolds2025\\processed\\20261109\\training_base\\MDA-MB-468_samples_by_protein.tsv": {
+    "bytes": 1164044,
+    "sha256": "05d45fbfb662724fb7b4b294dfdd64b8ff2be6d8f482c16ad8329317d406f3cf"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\proteintalks\\PTV1_dataset_20261015\\allcelltype_drugpair_crossdrug_loo_label.csv": {
+    "bytes": 75066,
+    "sha256": "a790fd20a0b0b4d6327d8db94ec954e616482b6d44a977dfcbd75f52502bcadb"
+  },
+  "D:\\research\\杭医所\\CrossOmics-Generalization\\data\\proteintalks\\PTV1_dataset_20261015\\allcelltype_drugpair_crossdrug_expr.csv": {
+    "bytes": 212299922,
+    "sha256": null
+  }
+}

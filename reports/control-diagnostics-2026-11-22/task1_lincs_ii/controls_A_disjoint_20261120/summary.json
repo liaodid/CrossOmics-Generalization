@@ -1,0 +1,47 @@
+{
+  "cohort": "task1_lincs_ii",
+  "seed": 20261120,
+  "protocol": "controls_A_disjoint",
+  "n_targets": 978,
+  "n_state": 128,
+  "n_design": 128,
+  "counts": {
+    "train": 28420,
+    "validation": 10412,
+    "test": 10272
+  },
+  "test_train_pool_overlap": 1.0,
+  "models": {
+    "no_change": {
+      "mse": 0.538597287694474,
+      "mae": 0.4046115032676006,
+      "delta_pearson_median": null
+    },
+    "cell_mean": {
+      "mse": 0.5344507163653499,
+      "mae": 0.40626291752483146,
+      "delta_pearson_median": 0.04110378265115037
+    },
+    "pool_mean": {
+      "mse": 0.49648971143296233,
+      "mae": 0.3943063872206033,
+      "delta_pearson_median": 0.2813244205988973
+    },
+    "state": {
+      "mse": 0.49807342603293847,
+      "mae": 0.39237907304821773,
+      "delta_pearson_median": 0.2740602284341833,
+      "validation_mse": 0.5417354388984835,
+      "state_alpha": 0.1,
+      "drug_alpha": null
+    }
+  },
+  "verification": {
+    "state": {
+      "passed": true,
+      "normal_equation_relative_residual": 7.103983877494068e-14,
+      "validation_reconstructed": 0.5417354388984825
+    }
+  },
+  "elapsed_seconds": 11.0
+}

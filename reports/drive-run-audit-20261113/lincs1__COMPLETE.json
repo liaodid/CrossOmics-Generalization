@@ -1,0 +1,28 @@
+{
+  "dataset": "GSE92742",
+  "level": "Level 3 normalized expression, not UMI/counts or fold change",
+  "feature_scope": "978 measured landmarks",
+  "missing_metadata_ids": 0,
+  "drug_matching": "cell + verified drug identity; dose not filtered",
+  "input_sha256": "8aec42ec37836a8f919ceaf60bca09f5efdae71c075b30a32deac1ada89e6200",
+  "complete": true,
+  "n_samples": 75234,
+  "n_genes": 978,
+  "n_controls": 3498,
+  "matrix_axes": "samples x genes",
+  "files": {
+    "drug_match_evidence.csv": "91f5ab189a6024b9b3b55b065c969fbc28d09aa5959aa257926cdc1c7f90221b",
+    "drug_review.csv": "d89c5c9f1ce0e8c1201db4817594e991e69d6da6f0dfa462ad3bd0f36fe46b49",
+    "condition_links.csv.gz": "2f6d62ed91b33e0fb442e652afe01e069708014ed81c74c405f73a1b318ebecc",
+    "candidate_samples.csv.gz": "8dc5c7a6cd13fb26dc012a1a8554bc50fc28efc0c62fe40b56da58bf6cae1f76",
+    "cell_coverage.csv": "831c108ce9acbd003e10309ccb51aab7ebefb8277b545c65435504eeaf70e32c",
+    "hms_panel_audit.csv": "f86f3169016b778fe7f5203e47558c0db184db1bc7bb6bfbc037ba376d436671",
+    "metadata_ids_absent_from_matrix.csv": "6a61d9c6c7591f595a9a47fc29637ea850d9309e1f2ee69563dd05830f03cac7",
+    "control_candidates.csv": "2e45b15e54daf1ec6a4064ce3ba8dd2c67bf5c539d2703680dda8c937a02eebd",
+    "missing_controls.csv": "67e8052f80739e4f790a491aa40d32b65c5ae803a5e9e0bd499592aa3d26a3ec",
+    "expression.h5ad": "329aef505205ce0aa2e31c24a4884c431fcd876e2e990a34bb3883db444c9a68",
+    "expression.npz": "74f5ef96523b3988777f3007c01251d6dd7c9e7eadd5fcef41d0cb0cd43e4db5",
+    "samples.csv": "1e9bdfca5703128bdd6fb18625e35a2e3d25660447ce214e138ce6fe05d31fd4",
+    "genes.csv": "600c58d03971d30252fa806ef09b533987ea7544b5cffc35071a52f92ce6118f"
+  }
+}

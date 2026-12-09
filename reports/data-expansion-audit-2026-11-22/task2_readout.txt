@@ -1,0 +1,25 @@
+任务2现有数据扩充审计（2026-11-22）
+
+任务定义：未受药物扰动的初始RNA -> 初始MS蛋白。药物种类不是本任务的扩充维度；对照重复不能计为新细胞身份。
+
+现有通过QC的数据仍是920个细胞身份 / 920个亲缘组。本审计未新增已验证训练配对。
+完整源矩阵标识复核：蛋白948、RNA1898、原始交集923；其中920通过既有QC。975个RNA身份缺ProCan蛋白，25个蛋白身份缺合并RNA；25个缺失RNA身份在已审计其他RNA对照中均未找到。
+
+新的本地跨研究候选只有3个；与原有920合并的条件上限是923身份 / 921亲缘组。这个923与原始矩阵交集923含义不同。
+- Hep-G2 (SIDM00904 / CVCL_0027)：Broad RNA；HepG2_Mississippi有23个DMSO、24h蛋白对照测量。与现有C3A同patient_id，C3A的parent_id指向Hep-G2，必须同组划分。
+- SK-BR-3 (SIDM00897 / CVCL_0033)：Broad RNA；Sun有3个CTRL t0测量。与现有AU565同patient_id，必须同组划分。
+- ZR-75-1 (SIDM00314 / CVCL_0588)：Broad RNA；Sun有3个CTRL t0测量。YMB-1/YMB-1-E属于该亲缘组但均不在eligible920，因此增加1个亲缘组。
+三者RNA均逐基因流式检查41145行，36439个有限值、无infinity；正值基因分别20714、22647、20813。读取源宽表现存值，未再次取log。RNA计数阈值通过不等于跨研究蛋白/培养条件QC完成。
+
+来源盘点（数字不能直接相加）：PTDS 1116个矩阵有列的对照测量覆盖17身份，全部已在920；HSP90beta 15对照覆盖3身份，MDA-MB-231/468已在920，MCF10A为后备候选；Basu 18对照只覆盖C3A且已在920；Sun 32测量覆盖9身份，其中8有ProCan RNA、6已在920、2是上述新候选；HepG2 23测量只覆盖上述1个新身份。
+与ProCan RNA可匹配29个“蛋白来源×身份”组合，去重后21身份，其中18已在920、3为新候选。不能将29来源组合视为29个新增独立初始状态。
+
+后备第4候选MCF10A：HSP90beta有5个DMSO 24h蛋白对照；LINCS已完成提取记录含228个RNA对照，其中209为DMSO，另19个H2O不能混合。既有远端RNA矩阵经主审计确认时，可讨论条件上限924身份；本任务2未重新读取该远端RNA矩阵。LINCS只有978个测量landmark、Level 3归一化表达，不能直接按ProCan全基因TPM面板拼接，需要独立的共同基因/尺度方案、身份、批次和培养条件QC。主候选923未包含MCF10A。
+
+Hep-G2与C3A是两个不同模型：SIDM00904/CVCL_0027 和 SIDM01237/CVCL_1098；均Homo sapiens但有亲缘关系。不得把Basu的C3A计成额外HepG2。
+MX1未找到已审计RNA匹配；PRDBTISSUE文件实际为22162蛋白条目×8字段的聚合表，没有细胞样本轴或配对RNA，文件名4236不能算任务2样本。
+旧initial-state审计的12个候选背景、11个同24h背景、8个本地同24h背景是跨研究候选，不能加到920。
+
+所有新增项均待跨平台/蛋白缺失率、培养条件、vehicle浓度及批次审查；DMSO/vehicle不等于untreated，也没有同一biospecimen证据。当前920本身的配对层级也是cell-line identity，而非同一生物样本。
+没有根据RNA单模态或药物样本虚构约1900个配对；没有下载、训练或修改原矩阵、既有划分、周报。
+机器可复核证据：task2_summary.json、task2_new_identity_candidates.json、task2_protein_source_cells.csv、task2_identity_coverage.csv、task2_procan25_missing_rna_rescue.csv、task2_sources.json、task2_verification.json。

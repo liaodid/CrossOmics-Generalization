@@ -1,0 +1,1711 @@
+drug_a,drug_b,model,seed,correct,contrast_mse
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,original,20261126,1.0,0.015110851
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,original,20261127,1.0,0.016030466
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,original,20261128,1.0,0.015220121
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,calibrated,20261126,1.0,0.015110851
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,calibrated,20261127,1.0,0.016030466
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,calibrated,20261128,1.0,0.015220121
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,rna,20261126,1.0,0.035321288
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,rna,20261127,1.0,0.0285585
+Aminolevulinic Acid Hydrochloride,5-Fluorouracil,rna,20261128,1.0,0.033097282
+Anastrozole,5-Fluorouracil,original,20261126,0.0,0.07566232
+Anastrozole,5-Fluorouracil,original,20261127,0.0,0.087738164
+Anastrozole,5-Fluorouracil,original,20261128,0.0,0.06088689
+Anastrozole,5-Fluorouracil,calibrated,20261126,0.0,0.07566232
+Anastrozole,5-Fluorouracil,calibrated,20261127,0.0,0.087738164
+Anastrozole,5-Fluorouracil,calibrated,20261128,0.0,0.06088689
+Anastrozole,5-Fluorouracil,rna,20261126,1.0,0.08339758
+Anastrozole,5-Fluorouracil,rna,20261127,1.0,0.082936145
+Anastrozole,5-Fluorouracil,rna,20261128,1.0,0.04945487
+Anastrozole,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.07765098
+Anastrozole,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.08763026
+Anastrozole,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.06063724
+Anastrozole,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.07765098
+Anastrozole,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.08763026
+Anastrozole,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.06063724
+Anastrozole,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.07450032
+Anastrozole,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.08239099
+Anastrozole,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.05787896
+Bexarotene,5-Fluorouracil,original,20261126,0.0,0.06841728
+Bexarotene,5-Fluorouracil,original,20261127,0.0,0.055725977
+Bexarotene,5-Fluorouracil,original,20261128,0.0,0.054311894
+Bexarotene,5-Fluorouracil,calibrated,20261126,0.0,0.06841728
+Bexarotene,5-Fluorouracil,calibrated,20261127,0.0,0.055725977
+Bexarotene,5-Fluorouracil,calibrated,20261128,0.0,0.054311894
+Bexarotene,5-Fluorouracil,rna,20261126,0.0,0.07543087
+Bexarotene,5-Fluorouracil,rna,20261127,0.0,0.061311446
+Bexarotene,5-Fluorouracil,rna,20261128,0.0,0.068802625
+Bexarotene,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.07206798
+Bexarotene,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.049505413
+Bexarotene,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.04988509
+Bexarotene,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.07206798
+Bexarotene,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.049505413
+Bexarotene,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.04988509
+Bexarotene,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.07468351
+Bexarotene,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.05396273
+Bexarotene,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.054626055
+Bexarotene,Anastrozole,original,20261126,1.0,0.035196654
+Bexarotene,Anastrozole,original,20261127,1.0,0.03707149
+Bexarotene,Anastrozole,original,20261128,0.0,0.033622656
+Bexarotene,Anastrozole,calibrated,20261126,1.0,0.035196654
+Bexarotene,Anastrozole,calibrated,20261127,1.0,0.03707149
+Bexarotene,Anastrozole,calibrated,20261128,0.0,0.033622656
+Bexarotene,Anastrozole,rna,20261126,1.0,0.037743643
+Bexarotene,Anastrozole,rna,20261127,1.0,0.03783114
+Bexarotene,Anastrozole,rna,20261128,0.0,0.035425443
+Bosutinib Monohydrate,5-Fluorouracil,original,20261126,1.0,0.060955435
+Bosutinib Monohydrate,5-Fluorouracil,original,20261127,1.0,0.07047418
+Bosutinib Monohydrate,5-Fluorouracil,original,20261128,1.0,0.04826733
+Bosutinib Monohydrate,5-Fluorouracil,calibrated,20261126,1.0,0.060955435
+Bosutinib Monohydrate,5-Fluorouracil,calibrated,20261127,1.0,0.07047418
+Bosutinib Monohydrate,5-Fluorouracil,calibrated,20261128,1.0,0.04826733
+Bosutinib Monohydrate,5-Fluorouracil,rna,20261126,1.0,0.06444415
+Bosutinib Monohydrate,5-Fluorouracil,rna,20261127,1.0,0.054008078
+Bosutinib Monohydrate,5-Fluorouracil,rna,20261128,1.0,0.04231191
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.061732322
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.070389055
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.050580777
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.061732322
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.070389055
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.050580777
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.0666612
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.07983854
+Bosutinib Monohydrate,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.0601916
+Bosutinib Monohydrate,Anastrozole,original,20261126,1.0,0.030930854
+Bosutinib Monohydrate,Anastrozole,original,20261127,1.0,0.0311431
+Bosutinib Monohydrate,Anastrozole,original,20261128,1.0,0.026588302
+Bosutinib Monohydrate,Anastrozole,calibrated,20261126,1.0,0.030930854
+Bosutinib Monohydrate,Anastrozole,calibrated,20261127,1.0,0.0311431
+Bosutinib Monohydrate,Anastrozole,calibrated,20261128,1.0,0.026588302
+Bosutinib Monohydrate,Anastrozole,rna,20261126,1.0,0.026462527
+Bosutinib Monohydrate,Anastrozole,rna,20261127,1.0,0.029976645
+Bosutinib Monohydrate,Anastrozole,rna,20261128,1.0,0.024261435
+Bosutinib Monohydrate,Bexarotene,original,20261126,1.0,0.047829006
+Bosutinib Monohydrate,Bexarotene,original,20261127,1.0,0.039573677
+Bosutinib Monohydrate,Bexarotene,original,20261128,1.0,0.027096648
+Bosutinib Monohydrate,Bexarotene,calibrated,20261126,1.0,0.047829006
+Bosutinib Monohydrate,Bexarotene,calibrated,20261127,1.0,0.039573677
+Bosutinib Monohydrate,Bexarotene,calibrated,20261128,1.0,0.027096648
+Bosutinib Monohydrate,Bexarotene,rna,20261126,1.0,0.050865848
+Bosutinib Monohydrate,Bexarotene,rna,20261127,1.0,0.042602893
+Bosutinib Monohydrate,Bexarotene,rna,20261128,1.0,0.03297906
+Chlorambucil,5-Fluorouracil,original,20261126,0.0,0.08379562
+Chlorambucil,5-Fluorouracil,original,20261127,1.0,0.060703617
+Chlorambucil,5-Fluorouracil,original,20261128,1.0,0.061473537
+Chlorambucil,5-Fluorouracil,calibrated,20261126,0.0,0.08379562
+Chlorambucil,5-Fluorouracil,calibrated,20261127,1.0,0.060703617
+Chlorambucil,5-Fluorouracil,calibrated,20261128,1.0,0.061473537
+Chlorambucil,5-Fluorouracil,rna,20261126,0.0,0.10057858
+Chlorambucil,5-Fluorouracil,rna,20261127,1.0,0.07049283
+Chlorambucil,5-Fluorouracil,rna,20261128,0.0,0.07530728
+Chlorambucil,Aminolevulinic Acid Hydrochloride,original,20261126,1.0,0.078648634
+Chlorambucil,Aminolevulinic Acid Hydrochloride,original,20261127,1.0,0.061566863
+Chlorambucil,Aminolevulinic Acid Hydrochloride,original,20261128,1.0,0.06581562
+Chlorambucil,Aminolevulinic Acid Hydrochloride,calibrated,20261126,1.0,0.078648634
+Chlorambucil,Aminolevulinic Acid Hydrochloride,calibrated,20261127,1.0,0.061566863
+Chlorambucil,Aminolevulinic Acid Hydrochloride,calibrated,20261128,1.0,0.06581562
+Chlorambucil,Aminolevulinic Acid Hydrochloride,rna,20261126,1.0,0.07775279
+Chlorambucil,Aminolevulinic Acid Hydrochloride,rna,20261127,1.0,0.061359473
+Chlorambucil,Aminolevulinic Acid Hydrochloride,rna,20261128,1.0,0.06425505
+Chlorambucil,Anastrozole,original,20261126,1.0,0.0502064
+Chlorambucil,Anastrozole,original,20261127,1.0,0.059789944
+Chlorambucil,Anastrozole,original,20261128,1.0,0.05735146
+Chlorambucil,Anastrozole,calibrated,20261126,1.0,0.0502064
+Chlorambucil,Anastrozole,calibrated,20261127,1.0,0.059789944
+Chlorambucil,Anastrozole,calibrated,20261128,1.0,0.05735146
+Chlorambucil,Anastrozole,rna,20261126,1.0,0.04587721
+Chlorambucil,Anastrozole,rna,20261127,1.0,0.056487136
+Chlorambucil,Anastrozole,rna,20261128,1.0,0.051428985
+Chlorambucil,Bexarotene,original,20261126,0.0,0.07730708
+Chlorambucil,Bexarotene,original,20261127,1.0,0.052222356
+Chlorambucil,Bexarotene,original,20261128,1.0,0.043381684
+Chlorambucil,Bexarotene,calibrated,20261126,0.0,0.07730708
+Chlorambucil,Bexarotene,calibrated,20261127,1.0,0.052222356
+Chlorambucil,Bexarotene,calibrated,20261128,1.0,0.043381684
+Chlorambucil,Bexarotene,rna,20261126,0.0,0.080772296
+Chlorambucil,Bexarotene,rna,20261127,1.0,0.05839565
+Chlorambucil,Bexarotene,rna,20261128,1.0,0.0457977
+Chlorambucil,Bosutinib Monohydrate,original,20261126,1.0,0.03238359
+Chlorambucil,Bosutinib Monohydrate,original,20261127,1.0,0.058240086
+Chlorambucil,Bosutinib Monohydrate,original,20261128,1.0,0.038288984
+Chlorambucil,Bosutinib Monohydrate,calibrated,20261126,1.0,0.03238359
+Chlorambucil,Bosutinib Monohydrate,calibrated,20261127,1.0,0.058240086
+Chlorambucil,Bosutinib Monohydrate,calibrated,20261128,1.0,0.038288984
+Chlorambucil,Bosutinib Monohydrate,rna,20261126,1.0,0.034018487
+Chlorambucil,Bosutinib Monohydrate,rna,20261127,1.0,0.06063864
+Chlorambucil,Bosutinib Monohydrate,rna,20261128,1.0,0.04102881
+Cyclophosphamide,5-Fluorouracil,original,20261126,0.0,0.04000323
+Cyclophosphamide,5-Fluorouracil,original,20261127,0.0,0.037234988
+Cyclophosphamide,5-Fluorouracil,original,20261128,1.0,0.03211285
+Cyclophosphamide,5-Fluorouracil,calibrated,20261126,0.0,0.04000323
+Cyclophosphamide,5-Fluorouracil,calibrated,20261127,0.0,0.037234988
+Cyclophosphamide,5-Fluorouracil,calibrated,20261128,1.0,0.03211285
+Cyclophosphamide,5-Fluorouracil,rna,20261126,1.0,0.051148687
+Cyclophosphamide,5-Fluorouracil,rna,20261127,1.0,0.04936826
+Cyclophosphamide,5-Fluorouracil,rna,20261128,1.0,0.03566423
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.023515813
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.021198856
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.01983694
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.023515813
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.021198856
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.01983694
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.023300605
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.021357277
+Cyclophosphamide,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.01977844
+Cyclophosphamide,Anastrozole,original,20261126,0.0,0.06480817
+Cyclophosphamide,Anastrozole,original,20261127,0.0,0.08920184
+Cyclophosphamide,Anastrozole,original,20261128,0.0,0.047064833
+Cyclophosphamide,Anastrozole,calibrated,20261126,0.0,0.06480817
+Cyclophosphamide,Anastrozole,calibrated,20261127,0.0,0.08920184
+Cyclophosphamide,Anastrozole,calibrated,20261128,0.0,0.047064833
+Cyclophosphamide,Anastrozole,rna,20261126,0.0,0.06320906
+Cyclophosphamide,Anastrozole,rna,20261127,0.0,0.08789066
+Cyclophosphamide,Anastrozole,rna,20261128,0.0,0.04591108
+Cyclophosphamide,Bexarotene,original,20261126,0.0,0.08414998
+Cyclophosphamide,Bexarotene,original,20261127,0.0,0.06940446
+Cyclophosphamide,Bexarotene,original,20261128,0.0,0.059871346
+Cyclophosphamide,Bexarotene,calibrated,20261126,0.0,0.08414998
+Cyclophosphamide,Bexarotene,calibrated,20261127,0.0,0.06940446
+Cyclophosphamide,Bexarotene,calibrated,20261128,0.0,0.059871346
+Cyclophosphamide,Bexarotene,rna,20261126,0.0,0.088219546
+Cyclophosphamide,Bexarotene,rna,20261127,0.0,0.078262605
+Cyclophosphamide,Bexarotene,rna,20261128,0.0,0.06701773
+Cyclophosphamide,Bosutinib Monohydrate,original,20261126,1.0,0.063776925
+Cyclophosphamide,Bosutinib Monohydrate,original,20261127,0.0,0.078791395
+Cyclophosphamide,Bosutinib Monohydrate,original,20261128,1.0,0.049398597
+Cyclophosphamide,Bosutinib Monohydrate,calibrated,20261126,1.0,0.063776925
+Cyclophosphamide,Bosutinib Monohydrate,calibrated,20261127,0.0,0.078791395
+Cyclophosphamide,Bosutinib Monohydrate,calibrated,20261128,1.0,0.049398597
+Cyclophosphamide,Bosutinib Monohydrate,rna,20261126,1.0,0.06268808
+Cyclophosphamide,Bosutinib Monohydrate,rna,20261127,0.0,0.08798555
+Cyclophosphamide,Bosutinib Monohydrate,rna,20261128,1.0,0.053802025
+Cyclophosphamide,Chlorambucil,original,20261126,1.0,0.078795955
+Cyclophosphamide,Chlorambucil,original,20261127,1.0,0.06663507
+Cyclophosphamide,Chlorambucil,original,20261128,1.0,0.077434435
+Cyclophosphamide,Chlorambucil,calibrated,20261126,1.0,0.078795955
+Cyclophosphamide,Chlorambucil,calibrated,20261127,1.0,0.06663507
+Cyclophosphamide,Chlorambucil,calibrated,20261128,1.0,0.077434435
+Cyclophosphamide,Chlorambucil,rna,20261126,1.0,0.07428241
+Cyclophosphamide,Chlorambucil,rna,20261127,1.0,0.06449894
+Cyclophosphamide,Chlorambucil,rna,20261128,1.0,0.07300618
+Dasatinib Hydrate,5-Fluorouracil,original,20261126,1.0,0.07802432
+Dasatinib Hydrate,5-Fluorouracil,original,20261127,1.0,0.07240186
+Dasatinib Hydrate,5-Fluorouracil,original,20261128,1.0,0.05839407
+Dasatinib Hydrate,5-Fluorouracil,calibrated,20261126,1.0,0.07802432
+Dasatinib Hydrate,5-Fluorouracil,calibrated,20261127,1.0,0.07240186
+Dasatinib Hydrate,5-Fluorouracil,calibrated,20261128,1.0,0.05839407
+Dasatinib Hydrate,5-Fluorouracil,rna,20261126,1.0,0.099342816
+Dasatinib Hydrate,5-Fluorouracil,rna,20261127,1.0,0.09359684
+Dasatinib Hydrate,5-Fluorouracil,rna,20261128,1.0,0.06932868
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.077458955
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.07063954
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.056933507
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.077458955
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.07063954
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.056933507
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.078958236
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.07215224
+Dasatinib Hydrate,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.05969513
+Dasatinib Hydrate,Anastrozole,original,20261126,1.0,0.016553113
+Dasatinib Hydrate,Anastrozole,original,20261127,1.0,0.022984758
+Dasatinib Hydrate,Anastrozole,original,20261128,1.0,0.017587315
+Dasatinib Hydrate,Anastrozole,calibrated,20261126,1.0,0.016553113
+Dasatinib Hydrate,Anastrozole,calibrated,20261127,1.0,0.022984758
+Dasatinib Hydrate,Anastrozole,calibrated,20261128,1.0,0.017587315
+Dasatinib Hydrate,Anastrozole,rna,20261126,1.0,0.016688937
+Dasatinib Hydrate,Anastrozole,rna,20261127,1.0,0.021463973
+Dasatinib Hydrate,Anastrozole,rna,20261128,1.0,0.01702847
+Dasatinib Hydrate,Bexarotene,original,20261126,1.0,0.032993384
+Dasatinib Hydrate,Bexarotene,original,20261127,1.0,0.033433538
+Dasatinib Hydrate,Bexarotene,original,20261128,1.0,0.02650138
+Dasatinib Hydrate,Bexarotene,calibrated,20261126,1.0,0.032993384
+Dasatinib Hydrate,Bexarotene,calibrated,20261127,1.0,0.033433538
+Dasatinib Hydrate,Bexarotene,calibrated,20261128,1.0,0.02650138
+Dasatinib Hydrate,Bexarotene,rna,20261126,1.0,0.03331779
+Dasatinib Hydrate,Bexarotene,rna,20261127,1.0,0.035232775
+Dasatinib Hydrate,Bexarotene,rna,20261128,1.0,0.029120347
+Dasatinib Hydrate,Bosutinib Monohydrate,original,20261126,1.0,0.026384093
+Dasatinib Hydrate,Bosutinib Monohydrate,original,20261127,1.0,0.024460947
+Dasatinib Hydrate,Bosutinib Monohydrate,original,20261128,1.0,0.02102779
+Dasatinib Hydrate,Bosutinib Monohydrate,calibrated,20261126,1.0,0.026384093
+Dasatinib Hydrate,Bosutinib Monohydrate,calibrated,20261127,1.0,0.024460947
+Dasatinib Hydrate,Bosutinib Monohydrate,calibrated,20261128,1.0,0.02102779
+Dasatinib Hydrate,Bosutinib Monohydrate,rna,20261126,1.0,0.025082545
+Dasatinib Hydrate,Bosutinib Monohydrate,rna,20261127,1.0,0.0265791
+Dasatinib Hydrate,Bosutinib Monohydrate,rna,20261128,1.0,0.021592913
+Dasatinib Hydrate,Chlorambucil,original,20261126,1.0,0.05053307
+Dasatinib Hydrate,Chlorambucil,original,20261127,1.0,0.03953039
+Dasatinib Hydrate,Chlorambucil,original,20261128,1.0,0.046440855
+Dasatinib Hydrate,Chlorambucil,calibrated,20261126,1.0,0.05053307
+Dasatinib Hydrate,Chlorambucil,calibrated,20261127,1.0,0.03953039
+Dasatinib Hydrate,Chlorambucil,calibrated,20261128,1.0,0.046440855
+Dasatinib Hydrate,Chlorambucil,rna,20261126,1.0,0.05441467
+Dasatinib Hydrate,Chlorambucil,rna,20261127,1.0,0.03913314
+Dasatinib Hydrate,Chlorambucil,rna,20261128,1.0,0.045595914
+Dasatinib Hydrate,Cyclophosphamide,original,20261126,0.0,0.067716956
+Dasatinib Hydrate,Cyclophosphamide,original,20261127,0.0,0.07119116
+Dasatinib Hydrate,Cyclophosphamide,original,20261128,1.0,0.048698466
+Dasatinib Hydrate,Cyclophosphamide,calibrated,20261126,0.0,0.067716956
+Dasatinib Hydrate,Cyclophosphamide,calibrated,20261127,0.0,0.07119116
+Dasatinib Hydrate,Cyclophosphamide,calibrated,20261128,1.0,0.048698466
+Dasatinib Hydrate,Cyclophosphamide,rna,20261126,0.0,0.06830663
+Dasatinib Hydrate,Cyclophosphamide,rna,20261127,0.0,0.074872985
+Dasatinib Hydrate,Cyclophosphamide,rna,20261128,1.0,0.05177693
+Enzalutamide,5-Fluorouracil,original,20261126,1.0,0.055032928
+Enzalutamide,5-Fluorouracil,original,20261127,0.0,0.060415987
+Enzalutamide,5-Fluorouracil,original,20261128,0.0,0.059696697
+Enzalutamide,5-Fluorouracil,calibrated,20261126,1.0,0.055032928
+Enzalutamide,5-Fluorouracil,calibrated,20261127,0.0,0.060415987
+Enzalutamide,5-Fluorouracil,calibrated,20261128,0.0,0.059696697
+Enzalutamide,5-Fluorouracil,rna,20261126,1.0,0.06708802
+Enzalutamide,5-Fluorouracil,rna,20261127,1.0,0.06855831
+Enzalutamide,5-Fluorouracil,rna,20261128,1.0,0.056159697
+Enzalutamide,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.05257022
+Enzalutamide,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.057819914
+Enzalutamide,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.059324615
+Enzalutamide,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.05257022
+Enzalutamide,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.057819914
+Enzalutamide,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.059324615
+Enzalutamide,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.047534503
+Enzalutamide,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.052523386
+Enzalutamide,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.057419263
+Enzalutamide,Anastrozole,original,20261126,0.0,0.014941055
+Enzalutamide,Anastrozole,original,20261127,0.0,0.020210331
+Enzalutamide,Anastrozole,original,20261128,1.0,0.009312101
+Enzalutamide,Anastrozole,calibrated,20261126,0.0,0.014941055
+Enzalutamide,Anastrozole,calibrated,20261127,0.0,0.020210331
+Enzalutamide,Anastrozole,calibrated,20261128,1.0,0.009312101
+Enzalutamide,Anastrozole,rna,20261126,0.0,0.015086205
+Enzalutamide,Anastrozole,rna,20261127,0.0,0.01942296
+Enzalutamide,Anastrozole,rna,20261128,1.0,0.008839347
+Enzalutamide,Bexarotene,original,20261126,1.0,0.03271524
+Enzalutamide,Bexarotene,original,20261127,1.0,0.030267445
+Enzalutamide,Bexarotene,original,20261128,1.0,0.03268333
+Enzalutamide,Bexarotene,calibrated,20261126,1.0,0.03271524
+Enzalutamide,Bexarotene,calibrated,20261127,1.0,0.030267445
+Enzalutamide,Bexarotene,calibrated,20261128,1.0,0.03268333
+Enzalutamide,Bexarotene,rna,20261126,1.0,0.034845553
+Enzalutamide,Bexarotene,rna,20261127,1.0,0.032428857
+Enzalutamide,Bexarotene,rna,20261128,1.0,0.03492159
+Enzalutamide,Bosutinib Monohydrate,original,20261126,1.0,0.026325935
+Enzalutamide,Bosutinib Monohydrate,original,20261127,0.0,0.031107666
+Enzalutamide,Bosutinib Monohydrate,original,20261128,1.0,0.0247385
+Enzalutamide,Bosutinib Monohydrate,calibrated,20261126,1.0,0.026325935
+Enzalutamide,Bosutinib Monohydrate,calibrated,20261127,0.0,0.031107666
+Enzalutamide,Bosutinib Monohydrate,calibrated,20261128,1.0,0.0247385
+Enzalutamide,Bosutinib Monohydrate,rna,20261126,1.0,0.023913031
+Enzalutamide,Bosutinib Monohydrate,rna,20261127,0.0,0.031480975
+Enzalutamide,Bosutinib Monohydrate,rna,20261128,1.0,0.024414934
+Enzalutamide,Chlorambucil,original,20261126,1.0,0.04269262
+Enzalutamide,Chlorambucil,original,20261127,1.0,0.030715054
+Enzalutamide,Chlorambucil,original,20261128,1.0,0.049913265
+Enzalutamide,Chlorambucil,calibrated,20261126,1.0,0.04269262
+Enzalutamide,Chlorambucil,calibrated,20261127,1.0,0.030715054
+Enzalutamide,Chlorambucil,calibrated,20261128,1.0,0.049913265
+Enzalutamide,Chlorambucil,rna,20261126,1.0,0.041788757
+Enzalutamide,Chlorambucil,rna,20261127,1.0,0.029612757
+Enzalutamide,Chlorambucil,rna,20261128,1.0,0.048582107
+Enzalutamide,Cyclophosphamide,original,20261126,0.0,0.04604679
+Enzalutamide,Cyclophosphamide,original,20261127,0.0,0.056601837
+Enzalutamide,Cyclophosphamide,original,20261128,1.0,0.045110133
+Enzalutamide,Cyclophosphamide,calibrated,20261126,0.0,0.04604679
+Enzalutamide,Cyclophosphamide,calibrated,20261127,0.0,0.056601837
+Enzalutamide,Cyclophosphamide,calibrated,20261128,1.0,0.045110133
+Enzalutamide,Cyclophosphamide,rna,20261126,0.0,0.043723326
+Enzalutamide,Cyclophosphamide,rna,20261127,0.0,0.05677058
+Enzalutamide,Cyclophosphamide,rna,20261128,1.0,0.046102483
+Enzalutamide,Dasatinib Hydrate,original,20261126,0.0,0.016228314
+Enzalutamide,Dasatinib Hydrate,original,20261127,1.0,0.012847426
+Enzalutamide,Dasatinib Hydrate,original,20261128,1.0,0.011712223
+Enzalutamide,Dasatinib Hydrate,calibrated,20261126,0.0,0.016228314
+Enzalutamide,Dasatinib Hydrate,calibrated,20261127,1.0,0.012847426
+Enzalutamide,Dasatinib Hydrate,calibrated,20261128,1.0,0.011712223
+Enzalutamide,Dasatinib Hydrate,rna,20261126,1.0,0.017815068
+Enzalutamide,Dasatinib Hydrate,rna,20261127,1.0,0.012936682
+Enzalutamide,Dasatinib Hydrate,rna,20261128,1.0,0.012117042
+Erlotinib Hydrochloride,5-Fluorouracil,original,20261126,1.0,0.039521884
+Erlotinib Hydrochloride,5-Fluorouracil,original,20261127,1.0,0.03275802
+Erlotinib Hydrochloride,5-Fluorouracil,original,20261128,0.0,0.03880332
+Erlotinib Hydrochloride,5-Fluorouracil,calibrated,20261126,1.0,0.039521884
+Erlotinib Hydrochloride,5-Fluorouracil,calibrated,20261127,1.0,0.03275802
+Erlotinib Hydrochloride,5-Fluorouracil,calibrated,20261128,0.0,0.03880332
+Erlotinib Hydrochloride,5-Fluorouracil,rna,20261126,1.0,0.052518263
+Erlotinib Hydrochloride,5-Fluorouracil,rna,20261127,1.0,0.029463014
+Erlotinib Hydrochloride,5-Fluorouracil,rna,20261128,1.0,0.032474376
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.038537037
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.028122261
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.03769384
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.038537037
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.028122261
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.03769384
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.032939967
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.02456366
+Erlotinib Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.033875503
+Erlotinib Hydrochloride,Anastrozole,original,20261126,0.0,0.03343761
+Erlotinib Hydrochloride,Anastrozole,original,20261127,0.0,0.04456707
+Erlotinib Hydrochloride,Anastrozole,original,20261128,1.0,0.022360943
+Erlotinib Hydrochloride,Anastrozole,calibrated,20261126,0.0,0.03343761
+Erlotinib Hydrochloride,Anastrozole,calibrated,20261127,0.0,0.04456707
+Erlotinib Hydrochloride,Anastrozole,calibrated,20261128,1.0,0.022360943
+Erlotinib Hydrochloride,Anastrozole,rna,20261126,0.0,0.041520033
+Erlotinib Hydrochloride,Anastrozole,rna,20261127,0.0,0.056187358
+Erlotinib Hydrochloride,Anastrozole,rna,20261128,0.0,0.026880048
+Erlotinib Hydrochloride,Bexarotene,original,20261126,0.0,0.059490036
+Erlotinib Hydrochloride,Bexarotene,original,20261127,1.0,0.040179912
+Erlotinib Hydrochloride,Bexarotene,original,20261128,1.0,0.039101884
+Erlotinib Hydrochloride,Bexarotene,calibrated,20261126,0.0,0.059490036
+Erlotinib Hydrochloride,Bexarotene,calibrated,20261127,1.0,0.040179912
+Erlotinib Hydrochloride,Bexarotene,calibrated,20261128,1.0,0.039101884
+Erlotinib Hydrochloride,Bexarotene,rna,20261126,0.0,0.07143975
+Erlotinib Hydrochloride,Bexarotene,rna,20261127,0.0,0.05303411
+Erlotinib Hydrochloride,Bexarotene,rna,20261128,0.0,0.048629504
+Erlotinib Hydrochloride,Bosutinib Monohydrate,original,20261126,1.0,0.027813228
+Erlotinib Hydrochloride,Bosutinib Monohydrate,original,20261127,1.0,0.04047952
+Erlotinib Hydrochloride,Bosutinib Monohydrate,original,20261128,1.0,0.02692941
+Erlotinib Hydrochloride,Bosutinib Monohydrate,calibrated,20261126,1.0,0.027813228
+Erlotinib Hydrochloride,Bosutinib Monohydrate,calibrated,20261127,1.0,0.04047952
+Erlotinib Hydrochloride,Bosutinib Monohydrate,calibrated,20261128,1.0,0.02692941
+Erlotinib Hydrochloride,Bosutinib Monohydrate,rna,20261126,1.0,0.031884618
+Erlotinib Hydrochloride,Bosutinib Monohydrate,rna,20261127,0.0,0.04989867
+Erlotinib Hydrochloride,Bosutinib Monohydrate,rna,20261128,1.0,0.030680854
+Erlotinib Hydrochloride,Chlorambucil,original,20261126,1.0,0.041970566
+Erlotinib Hydrochloride,Chlorambucil,original,20261127,1.0,0.05320355
+Erlotinib Hydrochloride,Chlorambucil,original,20261128,1.0,0.056235652
+Erlotinib Hydrochloride,Chlorambucil,calibrated,20261126,1.0,0.041970566
+Erlotinib Hydrochloride,Chlorambucil,calibrated,20261127,1.0,0.05320355
+Erlotinib Hydrochloride,Chlorambucil,calibrated,20261128,1.0,0.056235652
+Erlotinib Hydrochloride,Chlorambucil,rna,20261126,1.0,0.04602832
+Erlotinib Hydrochloride,Chlorambucil,rna,20261127,1.0,0.056445174
+Erlotinib Hydrochloride,Chlorambucil,rna,20261128,1.0,0.056754008
+Erlotinib Hydrochloride,Cyclophosphamide,original,20261126,0.0,0.030669324
+Erlotinib Hydrochloride,Cyclophosphamide,original,20261127,0.0,0.025943922
+Erlotinib Hydrochloride,Cyclophosphamide,original,20261128,0.0,0.024421956
+Erlotinib Hydrochloride,Cyclophosphamide,calibrated,20261126,0.0,0.030669324
+Erlotinib Hydrochloride,Cyclophosphamide,calibrated,20261127,0.0,0.025943922
+Erlotinib Hydrochloride,Cyclophosphamide,calibrated,20261128,0.0,0.024421956
+Erlotinib Hydrochloride,Cyclophosphamide,rna,20261126,0.0,0.02521544
+Erlotinib Hydrochloride,Cyclophosphamide,rna,20261127,0.0,0.022241708
+Erlotinib Hydrochloride,Cyclophosphamide,rna,20261128,0.0,0.020330602
+Erlotinib Hydrochloride,Dasatinib Hydrate,original,20261126,0.0,0.04336603
+Erlotinib Hydrochloride,Dasatinib Hydrate,original,20261127,1.0,0.044494577
+Erlotinib Hydrochloride,Dasatinib Hydrate,original,20261128,1.0,0.029366544
+Erlotinib Hydrochloride,Dasatinib Hydrate,calibrated,20261126,0.0,0.04336603
+Erlotinib Hydrochloride,Dasatinib Hydrate,calibrated,20261127,1.0,0.044494577
+Erlotinib Hydrochloride,Dasatinib Hydrate,calibrated,20261128,1.0,0.029366544
+Erlotinib Hydrochloride,Dasatinib Hydrate,rna,20261126,0.0,0.05948293
+Erlotinib Hydrochloride,Dasatinib Hydrate,rna,20261127,0.0,0.061912667
+Erlotinib Hydrochloride,Dasatinib Hydrate,rna,20261128,1.0,0.039680116
+Erlotinib Hydrochloride,Enzalutamide,original,20261126,0.0,0.026068589
+Erlotinib Hydrochloride,Enzalutamide,original,20261127,1.0,0.03296293
+Erlotinib Hydrochloride,Enzalutamide,original,20261128,1.0,0.021941716
+Erlotinib Hydrochloride,Enzalutamide,calibrated,20261126,0.0,0.026068589
+Erlotinib Hydrochloride,Enzalutamide,calibrated,20261127,1.0,0.03296293
+Erlotinib Hydrochloride,Enzalutamide,calibrated,20261128,1.0,0.021941716
+Erlotinib Hydrochloride,Enzalutamide,rna,20261126,0.0,0.029863771
+Erlotinib Hydrochloride,Enzalutamide,rna,20261127,0.0,0.03828934
+Erlotinib Hydrochloride,Enzalutamide,rna,20261128,1.0,0.026501017
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,original,20261126,1.0,0.038230903
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,original,20261127,1.0,0.039247446
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,original,20261128,1.0,0.031829428
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,calibrated,20261126,1.0,0.038230903
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,calibrated,20261127,1.0,0.039247446
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,calibrated,20261128,1.0,0.031829428
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,rna,20261126,1.0,0.056048766
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,rna,20261127,1.0,0.046266813
+Lapatinib Ditosylate Hydrate,5-Fluorouracil,rna,20261128,1.0,0.032395784
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.04292737
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.042180825
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.035605423
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.04292737
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.042180825
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.035605423
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.04000532
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.04180826
+Lapatinib Ditosylate Hydrate,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.03629213
+Lapatinib Ditosylate Hydrate,Anastrozole,original,20261126,0.0,0.037864376
+Lapatinib Ditosylate Hydrate,Anastrozole,original,20261127,0.0,0.039161816
+Lapatinib Ditosylate Hydrate,Anastrozole,original,20261128,1.0,0.028221156
+Lapatinib Ditosylate Hydrate,Anastrozole,calibrated,20261126,0.0,0.037864376
+Lapatinib Ditosylate Hydrate,Anastrozole,calibrated,20261127,0.0,0.039161816
+Lapatinib Ditosylate Hydrate,Anastrozole,calibrated,20261128,1.0,0.028221156
+Lapatinib Ditosylate Hydrate,Anastrozole,rna,20261126,0.0,0.034506984
+Lapatinib Ditosylate Hydrate,Anastrozole,rna,20261127,0.0,0.03484717
+Lapatinib Ditosylate Hydrate,Anastrozole,rna,20261128,1.0,0.025149692
+Lapatinib Ditosylate Hydrate,Bexarotene,original,20261126,0.0,0.053507246
+Lapatinib Ditosylate Hydrate,Bexarotene,original,20261127,1.0,0.037637535
+Lapatinib Ditosylate Hydrate,Bexarotene,original,20261128,1.0,0.03912909
+Lapatinib Ditosylate Hydrate,Bexarotene,calibrated,20261126,0.0,0.053507246
+Lapatinib Ditosylate Hydrate,Bexarotene,calibrated,20261127,1.0,0.037637535
+Lapatinib Ditosylate Hydrate,Bexarotene,calibrated,20261128,1.0,0.03912909
+Lapatinib Ditosylate Hydrate,Bexarotene,rna,20261126,0.0,0.051352955
+Lapatinib Ditosylate Hydrate,Bexarotene,rna,20261127,1.0,0.036759064
+Lapatinib Ditosylate Hydrate,Bexarotene,rna,20261128,0.0,0.0407627
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,original,20261126,1.0,0.023165328
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,original,20261127,1.0,0.024679067
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,original,20261128,1.0,0.026585048
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,calibrated,20261126,1.0,0.023165328
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,calibrated,20261127,1.0,0.024679067
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,calibrated,20261128,1.0,0.026585048
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,rna,20261126,1.0,0.021672826
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,rna,20261127,1.0,0.023522638
+Lapatinib Ditosylate Hydrate,Bosutinib Monohydrate,rna,20261128,1.0,0.025522608
+Lapatinib Ditosylate Hydrate,Chlorambucil,original,20261126,1.0,0.04925797
+Lapatinib Ditosylate Hydrate,Chlorambucil,original,20261127,1.0,0.0494741
+Lapatinib Ditosylate Hydrate,Chlorambucil,original,20261128,1.0,0.058128808
+Lapatinib Ditosylate Hydrate,Chlorambucil,calibrated,20261126,1.0,0.04925797
+Lapatinib Ditosylate Hydrate,Chlorambucil,calibrated,20261127,1.0,0.0494741
+Lapatinib Ditosylate Hydrate,Chlorambucil,calibrated,20261128,1.0,0.058128808
+Lapatinib Ditosylate Hydrate,Chlorambucil,rna,20261126,1.0,0.0489798
+Lapatinib Ditosylate Hydrate,Chlorambucil,rna,20261127,1.0,0.049731903
+Lapatinib Ditosylate Hydrate,Chlorambucil,rna,20261128,1.0,0.057600353
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,original,20261126,1.0,0.04851676
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,original,20261127,1.0,0.05323358
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,original,20261128,1.0,0.03448978
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,calibrated,20261126,1.0,0.04851676
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,calibrated,20261127,1.0,0.05323358
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,calibrated,20261128,1.0,0.03448978
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,rna,20261126,1.0,0.04338529
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,rna,20261127,1.0,0.053735245
+Lapatinib Ditosylate Hydrate,Cyclophosphamide,rna,20261128,1.0,0.034113534
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,original,20261126,0.0,0.039830126
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,original,20261127,1.0,0.031085191
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,original,20261128,0.0,0.031795334
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,calibrated,20261126,0.0,0.039830126
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,calibrated,20261127,1.0,0.031085191
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,calibrated,20261128,0.0,0.031795334
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,rna,20261126,0.0,0.040787373
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,rna,20261127,1.0,0.03356248
+Lapatinib Ditosylate Hydrate,Dasatinib Hydrate,rna,20261128,0.0,0.033290554
+Lapatinib Ditosylate Hydrate,Enzalutamide,original,20261126,0.0,0.028852098
+Lapatinib Ditosylate Hydrate,Enzalutamide,original,20261127,1.0,0.027886467
+Lapatinib Ditosylate Hydrate,Enzalutamide,original,20261128,0.0,0.02759293
+Lapatinib Ditosylate Hydrate,Enzalutamide,calibrated,20261126,0.0,0.028852098
+Lapatinib Ditosylate Hydrate,Enzalutamide,calibrated,20261127,1.0,0.027886467
+Lapatinib Ditosylate Hydrate,Enzalutamide,calibrated,20261128,0.0,0.02759293
+Lapatinib Ditosylate Hydrate,Enzalutamide,rna,20261126,0.0,0.025203215
+Lapatinib Ditosylate Hydrate,Enzalutamide,rna,20261127,1.0,0.024620311
+Lapatinib Ditosylate Hydrate,Enzalutamide,rna,20261128,0.0,0.025224272
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,original,20261126,1.0,0.016510122
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,original,20261127,1.0,0.018872809
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,original,20261128,1.0,0.016869025
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.016510122
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,calibrated,20261127,1.0,0.018872809
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,calibrated,20261128,1.0,0.016869025
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,rna,20261126,1.0,0.018560966
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,rna,20261127,1.0,0.024494948
+Lapatinib Ditosylate Hydrate,Erlotinib Hydrochloride,rna,20261128,1.0,0.01798031
+Letrozole (=#52),5-Fluorouracil,original,20261126,0.0,0.17492937
+Letrozole (=#52),5-Fluorouracil,original,20261127,0.0,0.210342
+Letrozole (=#52),5-Fluorouracil,original,20261128,0.0,0.166068
+Letrozole (=#52),5-Fluorouracil,calibrated,20261126,0.0,0.17492937
+Letrozole (=#52),5-Fluorouracil,calibrated,20261127,0.0,0.210342
+Letrozole (=#52),5-Fluorouracil,calibrated,20261128,0.0,0.166068
+Letrozole (=#52),5-Fluorouracil,rna,20261126,0.0,0.17460868
+Letrozole (=#52),5-Fluorouracil,rna,20261127,0.0,0.19450997
+Letrozole (=#52),5-Fluorouracil,rna,20261128,0.0,0.14567228
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.1771826
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.20966528
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.16377755
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.1771826
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.20966528
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.16377755
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.17456336
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.20122558
+Letrozole (=#52),Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.15977347
+Letrozole (=#52),Anastrozole,original,20261126,1.0,0.046540387
+Letrozole (=#52),Anastrozole,original,20261127,0.0,0.055453386
+Letrozole (=#52),Anastrozole,original,20261128,0.0,0.051070407
+Letrozole (=#52),Anastrozole,calibrated,20261126,1.0,0.046540387
+Letrozole (=#52),Anastrozole,calibrated,20261127,0.0,0.055453386
+Letrozole (=#52),Anastrozole,calibrated,20261128,0.0,0.051070407
+Letrozole (=#52),Anastrozole,rna,20261126,1.0,0.044554498
+Letrozole (=#52),Anastrozole,rna,20261127,0.0,0.0515295
+Letrozole (=#52),Anastrozole,rna,20261128,1.0,0.04726379
+Letrozole (=#52),Bexarotene,original,20261126,1.0,0.06206171
+Letrozole (=#52),Bexarotene,original,20261127,0.0,0.09673009
+Letrozole (=#52),Bexarotene,original,20261128,0.0,0.07444461
+Letrozole (=#52),Bexarotene,calibrated,20261126,1.0,0.06206171
+Letrozole (=#52),Bexarotene,calibrated,20261127,0.0,0.09673009
+Letrozole (=#52),Bexarotene,calibrated,20261128,0.0,0.07444461
+Letrozole (=#52),Bexarotene,rna,20261126,1.0,0.05562353
+Letrozole (=#52),Bexarotene,rna,20261127,0.0,0.08380712
+Letrozole (=#52),Bexarotene,rna,20261128,1.0,0.06590107
+Letrozole (=#52),Bosutinib Monohydrate,original,20261126,0.0,0.09216613
+Letrozole (=#52),Bosutinib Monohydrate,original,20261127,0.0,0.085985996
+Letrozole (=#52),Bosutinib Monohydrate,original,20261128,0.0,0.07515672
+Letrozole (=#52),Bosutinib Monohydrate,calibrated,20261126,0.0,0.09216613
+Letrozole (=#52),Bosutinib Monohydrate,calibrated,20261127,0.0,0.085985996
+Letrozole (=#52),Bosutinib Monohydrate,calibrated,20261128,0.0,0.07515672
+Letrozole (=#52),Bosutinib Monohydrate,rna,20261126,0.0,0.08207099
+Letrozole (=#52),Bosutinib Monohydrate,rna,20261127,0.0,0.073790506
+Letrozole (=#52),Bosutinib Monohydrate,rna,20261128,0.0,0.06584077
+Letrozole (=#52),Chlorambucil,original,20261126,1.0,0.116205715
+Letrozole (=#52),Chlorambucil,original,20261127,1.0,0.15714207
+Letrozole (=#52),Chlorambucil,original,20261128,1.0,0.119624935
+Letrozole (=#52),Chlorambucil,calibrated,20261126,1.0,0.116205715
+Letrozole (=#52),Chlorambucil,calibrated,20261127,1.0,0.15714207
+Letrozole (=#52),Chlorambucil,calibrated,20261128,1.0,0.119624935
+Letrozole (=#52),Chlorambucil,rna,20261126,1.0,0.1077244
+Letrozole (=#52),Chlorambucil,rna,20261127,1.0,0.14232641
+Letrozole (=#52),Chlorambucil,rna,20261128,1.0,0.10692211
+Letrozole (=#52),Cyclophosphamide,original,20261126,0.0,0.16771491
+Letrozole (=#52),Cyclophosphamide,original,20261127,0.0,0.22532807
+Letrozole (=#52),Cyclophosphamide,original,20261128,0.0,0.15325965
+Letrozole (=#52),Cyclophosphamide,calibrated,20261126,0.0,0.16771491
+Letrozole (=#52),Cyclophosphamide,calibrated,20261127,0.0,0.22532807
+Letrozole (=#52),Cyclophosphamide,calibrated,20261128,0.0,0.15325965
+Letrozole (=#52),Cyclophosphamide,rna,20261126,0.0,0.16519806
+Letrozole (=#52),Cyclophosphamide,rna,20261127,0.0,0.2227027
+Letrozole (=#52),Cyclophosphamide,rna,20261128,0.0,0.15054742
+Letrozole (=#52),Dasatinib Hydrate,original,20261126,1.0,0.05594671
+Letrozole (=#52),Dasatinib Hydrate,original,20261127,0.0,0.09345425
+Letrozole (=#52),Dasatinib Hydrate,original,20261128,0.0,0.06546155
+Letrozole (=#52),Dasatinib Hydrate,calibrated,20261126,1.0,0.05594671
+Letrozole (=#52),Dasatinib Hydrate,calibrated,20261127,0.0,0.09345425
+Letrozole (=#52),Dasatinib Hydrate,calibrated,20261128,0.0,0.06546155
+Letrozole (=#52),Dasatinib Hydrate,rna,20261126,1.0,0.052706007
+Letrozole (=#52),Dasatinib Hydrate,rna,20261127,0.0,0.08949651
+Letrozole (=#52),Dasatinib Hydrate,rna,20261128,1.0,0.061990328
+Letrozole (=#52),Enzalutamide,original,20261126,0.0,0.0656399
+Letrozole (=#52),Enzalutamide,original,20261127,0.0,0.094146274
+Letrozole (=#52),Enzalutamide,original,20261128,1.0,0.05421374
+Letrozole (=#52),Enzalutamide,calibrated,20261126,0.0,0.0656399
+Letrozole (=#52),Enzalutamide,calibrated,20261127,0.0,0.094146274
+Letrozole (=#52),Enzalutamide,calibrated,20261128,1.0,0.05421374
+Letrozole (=#52),Enzalutamide,rna,20261126,0.0,0.061077066
+Letrozole (=#52),Enzalutamide,rna,20261127,0.0,0.08454238
+Letrozole (=#52),Enzalutamide,rna,20261128,1.0,0.047445416
+Letrozole (=#52),Erlotinib Hydrochloride,original,20261126,0.0,0.12209473
+Letrozole (=#52),Erlotinib Hydrochloride,original,20261127,0.0,0.15173331
+Letrozole (=#52),Erlotinib Hydrochloride,original,20261128,1.0,0.100959376
+Letrozole (=#52),Erlotinib Hydrochloride,calibrated,20261126,0.0,0.12209473
+Letrozole (=#52),Erlotinib Hydrochloride,calibrated,20261127,0.0,0.15173331
+Letrozole (=#52),Erlotinib Hydrochloride,calibrated,20261128,1.0,0.100959376
+Letrozole (=#52),Erlotinib Hydrochloride,rna,20261126,0.0,0.12869553
+Letrozole (=#52),Erlotinib Hydrochloride,rna,20261127,0.0,0.15551591
+Letrozole (=#52),Erlotinib Hydrochloride,rna,20261128,1.0,0.103530996
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,original,20261126,0.0,0.12442848
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,original,20261127,0.0,0.13671596
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,original,20261128,0.0,0.111716084
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,calibrated,20261126,0.0,0.12442848
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,calibrated,20261127,0.0,0.13671596
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,calibrated,20261128,0.0,0.111716084
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,rna,20261126,0.0,0.12153614
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,rna,20261127,0.0,0.12745728
+Letrozole (=#52),Lapatinib Ditosylate Hydrate,rna,20261128,0.0,0.10592189
+Olaparib,5-Fluorouracil,original,20261126,1.0,0.04439033
+Olaparib,5-Fluorouracil,original,20261127,1.0,0.042004347
+Olaparib,5-Fluorouracil,original,20261128,1.0,0.03234992
+Olaparib,5-Fluorouracil,calibrated,20261126,1.0,0.04439033
+Olaparib,5-Fluorouracil,calibrated,20261127,1.0,0.042004347
+Olaparib,5-Fluorouracil,calibrated,20261128,1.0,0.03234992
+Olaparib,5-Fluorouracil,rna,20261126,1.0,0.0699063
+Olaparib,5-Fluorouracil,rna,20261127,1.0,0.05312461
+Olaparib,5-Fluorouracil,rna,20261128,1.0,0.04915263
+Olaparib,Aminolevulinic Acid Hydrochloride,original,20261126,1.0,0.03207291
+Olaparib,Aminolevulinic Acid Hydrochloride,original,20261127,1.0,0.03217955
+Olaparib,Aminolevulinic Acid Hydrochloride,original,20261128,1.0,0.026080016
+Olaparib,Aminolevulinic Acid Hydrochloride,calibrated,20261126,1.0,0.03207291
+Olaparib,Aminolevulinic Acid Hydrochloride,calibrated,20261127,1.0,0.03217955
+Olaparib,Aminolevulinic Acid Hydrochloride,calibrated,20261128,1.0,0.026080016
+Olaparib,Aminolevulinic Acid Hydrochloride,rna,20261126,1.0,0.02908919
+Olaparib,Aminolevulinic Acid Hydrochloride,rna,20261127,1.0,0.031056345
+Olaparib,Aminolevulinic Acid Hydrochloride,rna,20261128,1.0,0.023763696
+Olaparib,Anastrozole,original,20261126,1.0,0.07305971
+Olaparib,Anastrozole,original,20261127,1.0,0.078600556
+Olaparib,Anastrozole,original,20261128,1.0,0.060330473
+Olaparib,Anastrozole,calibrated,20261126,1.0,0.07305971
+Olaparib,Anastrozole,calibrated,20261127,1.0,0.078600556
+Olaparib,Anastrozole,calibrated,20261128,1.0,0.060330473
+Olaparib,Anastrozole,rna,20261126,1.0,0.070612036
+Olaparib,Anastrozole,rna,20261127,1.0,0.07693703
+Olaparib,Anastrozole,rna,20261128,1.0,0.056653984
+Olaparib,Bexarotene,original,20261126,1.0,0.0835505
+Olaparib,Bexarotene,original,20261127,1.0,0.047192037
+Olaparib,Bexarotene,original,20261128,1.0,0.04689261
+Olaparib,Bexarotene,calibrated,20261126,1.0,0.0835505
+Olaparib,Bexarotene,calibrated,20261127,1.0,0.047192037
+Olaparib,Bexarotene,calibrated,20261128,1.0,0.04689261
+Olaparib,Bexarotene,rna,20261126,1.0,0.08697231
+Olaparib,Bexarotene,rna,20261127,1.0,0.05225916
+Olaparib,Bexarotene,rna,20261128,1.0,0.051954884
+Olaparib,Bosutinib Monohydrate,original,20261126,1.0,0.043826595
+Olaparib,Bosutinib Monohydrate,original,20261127,1.0,0.058856156
+Olaparib,Bosutinib Monohydrate,original,20261128,1.0,0.041119307
+Olaparib,Bosutinib Monohydrate,calibrated,20261126,1.0,0.043826595
+Olaparib,Bosutinib Monohydrate,calibrated,20261127,1.0,0.058856156
+Olaparib,Bosutinib Monohydrate,calibrated,20261128,1.0,0.041119307
+Olaparib,Bosutinib Monohydrate,rna,20261126,1.0,0.04602474
+Olaparib,Bosutinib Monohydrate,rna,20261127,1.0,0.059038483
+Olaparib,Bosutinib Monohydrate,rna,20261128,1.0,0.043213222
+Olaparib,Chlorambucil,original,20261126,1.0,0.046387926
+Olaparib,Chlorambucil,original,20261127,1.0,0.03609904
+Olaparib,Chlorambucil,original,20261128,1.0,0.04334195
+Olaparib,Chlorambucil,calibrated,20261126,1.0,0.046387926
+Olaparib,Chlorambucil,calibrated,20261127,1.0,0.03609904
+Olaparib,Chlorambucil,calibrated,20261128,1.0,0.04334195
+Olaparib,Chlorambucil,rna,20261126,1.0,0.046373874
+Olaparib,Chlorambucil,rna,20261127,1.0,0.03522149
+Olaparib,Chlorambucil,rna,20261128,1.0,0.042918164
+Olaparib,Cyclophosphamide,original,20261126,1.0,0.043013956
+Olaparib,Cyclophosphamide,original,20261127,1.0,0.040936265
+Olaparib,Cyclophosphamide,original,20261128,1.0,0.040962357
+Olaparib,Cyclophosphamide,calibrated,20261126,1.0,0.043013956
+Olaparib,Cyclophosphamide,calibrated,20261127,1.0,0.040936265
+Olaparib,Cyclophosphamide,calibrated,20261128,1.0,0.040962357
+Olaparib,Cyclophosphamide,rna,20261126,1.0,0.038876195
+Olaparib,Cyclophosphamide,rna,20261127,1.0,0.039817173
+Olaparib,Cyclophosphamide,rna,20261128,1.0,0.03738319
+Olaparib,Dasatinib Hydrate,original,20261126,1.0,0.065528356
+Olaparib,Dasatinib Hydrate,original,20261127,1.0,0.05107317
+Olaparib,Dasatinib Hydrate,original,20261128,1.0,0.05391499
+Olaparib,Dasatinib Hydrate,calibrated,20261126,1.0,0.065528356
+Olaparib,Dasatinib Hydrate,calibrated,20261127,1.0,0.05107317
+Olaparib,Dasatinib Hydrate,calibrated,20261128,1.0,0.05391499
+Olaparib,Dasatinib Hydrate,rna,20261126,1.0,0.07011903
+Olaparib,Dasatinib Hydrate,rna,20261127,1.0,0.054305986
+Olaparib,Dasatinib Hydrate,rna,20261128,1.0,0.056706984
+Olaparib,Enzalutamide,original,20261126,1.0,0.047540147
+Olaparib,Enzalutamide,original,20261127,1.0,0.039235927
+Olaparib,Enzalutamide,original,20261128,1.0,0.055739097
+Olaparib,Enzalutamide,calibrated,20261126,1.0,0.047540147
+Olaparib,Enzalutamide,calibrated,20261127,1.0,0.039235927
+Olaparib,Enzalutamide,calibrated,20261128,1.0,0.055739097
+Olaparib,Enzalutamide,rna,20261126,1.0,0.043047152
+Olaparib,Enzalutamide,rna,20261127,1.0,0.03618635
+Olaparib,Enzalutamide,rna,20261128,1.0,0.05238277
+Olaparib,Erlotinib Hydrochloride,original,20261126,1.0,0.036945727
+Olaparib,Erlotinib Hydrochloride,original,20261127,1.0,0.043027733
+Olaparib,Erlotinib Hydrochloride,original,20261128,1.0,0.043706488
+Olaparib,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.036945727
+Olaparib,Erlotinib Hydrochloride,calibrated,20261127,1.0,0.043027733
+Olaparib,Erlotinib Hydrochloride,calibrated,20261128,1.0,0.043706488
+Olaparib,Erlotinib Hydrochloride,rna,20261126,1.0,0.03387423
+Olaparib,Erlotinib Hydrochloride,rna,20261127,1.0,0.0418019
+Olaparib,Erlotinib Hydrochloride,rna,20261128,1.0,0.03921466
+Olaparib,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.044944756
+Olaparib,Lapatinib Ditosylate Hydrate,original,20261127,1.0,0.045438863
+Olaparib,Lapatinib Ditosylate Hydrate,original,20261128,1.0,0.044957142
+Olaparib,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.044944756
+Olaparib,Lapatinib Ditosylate Hydrate,calibrated,20261127,1.0,0.045438863
+Olaparib,Lapatinib Ditosylate Hydrate,calibrated,20261128,1.0,0.044957142
+Olaparib,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.044726763
+Olaparib,Lapatinib Ditosylate Hydrate,rna,20261127,1.0,0.04572738
+Olaparib,Lapatinib Ditosylate Hydrate,rna,20261128,1.0,0.043994922
+Olaparib,Letrozole (=#52),original,20261126,0.0,0.16576213
+Olaparib,Letrozole (=#52),original,20261127,0.0,0.1873069
+Olaparib,Letrozole (=#52),original,20261128,0.0,0.15090638
+Olaparib,Letrozole (=#52),calibrated,20261126,0.0,0.16576213
+Olaparib,Letrozole (=#52),calibrated,20261127,0.0,0.1873069
+Olaparib,Letrozole (=#52),calibrated,20261128,0.0,0.15090638
+Olaparib,Letrozole (=#52),rna,20261126,0.0,0.15681541
+Olaparib,Letrozole (=#52),rna,20261127,0.0,0.17416021
+Olaparib,Letrozole (=#52),rna,20261128,0.0,0.1392545
+Pazopanib Hydrochloride,5-Fluorouracil,original,20261126,0.0,0.047039498
+Pazopanib Hydrochloride,5-Fluorouracil,original,20261127,0.0,0.042155214
+Pazopanib Hydrochloride,5-Fluorouracil,original,20261128,1.0,0.029842932
+Pazopanib Hydrochloride,5-Fluorouracil,calibrated,20261126,0.0,0.047039498
+Pazopanib Hydrochloride,5-Fluorouracil,calibrated,20261127,0.0,0.042155214
+Pazopanib Hydrochloride,5-Fluorouracil,calibrated,20261128,1.0,0.029842932
+Pazopanib Hydrochloride,5-Fluorouracil,rna,20261126,1.0,0.04940409
+Pazopanib Hydrochloride,5-Fluorouracil,rna,20261127,1.0,0.049679123
+Pazopanib Hydrochloride,5-Fluorouracil,rna,20261128,1.0,0.03466951
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.05328584
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.042605527
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.034799136
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.05328584
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.042605527
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.034799136
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.056589875
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.04409966
+Pazopanib Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.03626583
+Pazopanib Hydrochloride,Anastrozole,original,20261126,0.0,0.025328081
+Pazopanib Hydrochloride,Anastrozole,original,20261127,0.0,0.047060136
+Pazopanib Hydrochloride,Anastrozole,original,20261128,0.0,0.035041474
+Pazopanib Hydrochloride,Anastrozole,calibrated,20261126,0.0,0.025328081
+Pazopanib Hydrochloride,Anastrozole,calibrated,20261127,0.0,0.047060136
+Pazopanib Hydrochloride,Anastrozole,calibrated,20261128,0.0,0.035041474
+Pazopanib Hydrochloride,Anastrozole,rna,20261126,1.0,0.024600437
+Pazopanib Hydrochloride,Anastrozole,rna,20261127,0.0,0.04167751
+Pazopanib Hydrochloride,Anastrozole,rna,20261128,0.0,0.030479966
+Pazopanib Hydrochloride,Bexarotene,original,20261126,0.0,0.04206478
+Pazopanib Hydrochloride,Bexarotene,original,20261127,0.0,0.050098762
+Pazopanib Hydrochloride,Bexarotene,original,20261128,0.0,0.04926656
+Pazopanib Hydrochloride,Bexarotene,calibrated,20261126,0.0,0.04206478
+Pazopanib Hydrochloride,Bexarotene,calibrated,20261127,0.0,0.050098762
+Pazopanib Hydrochloride,Bexarotene,calibrated,20261128,0.0,0.04926656
+Pazopanib Hydrochloride,Bexarotene,rna,20261126,0.0,0.042184755
+Pazopanib Hydrochloride,Bexarotene,rna,20261127,0.0,0.05007759
+Pazopanib Hydrochloride,Bexarotene,rna,20261128,0.0,0.050726976
+Pazopanib Hydrochloride,Bosutinib Monohydrate,original,20261126,1.0,0.034095563
+Pazopanib Hydrochloride,Bosutinib Monohydrate,original,20261127,0.0,0.0458745
+Pazopanib Hydrochloride,Bosutinib Monohydrate,original,20261128,0.0,0.035985205
+Pazopanib Hydrochloride,Bosutinib Monohydrate,calibrated,20261126,1.0,0.034095563
+Pazopanib Hydrochloride,Bosutinib Monohydrate,calibrated,20261127,0.0,0.0458745
+Pazopanib Hydrochloride,Bosutinib Monohydrate,calibrated,20261128,0.0,0.035985205
+Pazopanib Hydrochloride,Bosutinib Monohydrate,rna,20261126,1.0,0.033470586
+Pazopanib Hydrochloride,Bosutinib Monohydrate,rna,20261127,0.0,0.04379524
+Pazopanib Hydrochloride,Bosutinib Monohydrate,rna,20261128,0.0,0.035145346
+Pazopanib Hydrochloride,Chlorambucil,original,20261126,1.0,0.05971754
+Pazopanib Hydrochloride,Chlorambucil,original,20261127,1.0,0.040364455
+Pazopanib Hydrochloride,Chlorambucil,original,20261128,1.0,0.05131181
+Pazopanib Hydrochloride,Chlorambucil,calibrated,20261126,1.0,0.05971754
+Pazopanib Hydrochloride,Chlorambucil,calibrated,20261127,1.0,0.040364455
+Pazopanib Hydrochloride,Chlorambucil,calibrated,20261128,1.0,0.05131181
+Pazopanib Hydrochloride,Chlorambucil,rna,20261126,1.0,0.06263266
+Pazopanib Hydrochloride,Chlorambucil,rna,20261127,1.0,0.039373685
+Pazopanib Hydrochloride,Chlorambucil,rna,20261128,1.0,0.051335443
+Pazopanib Hydrochloride,Cyclophosphamide,original,20261126,0.0,0.04842929
+Pazopanib Hydrochloride,Cyclophosphamide,original,20261127,1.0,0.040116087
+Pazopanib Hydrochloride,Cyclophosphamide,original,20261128,1.0,0.030713119
+Pazopanib Hydrochloride,Cyclophosphamide,calibrated,20261126,0.0,0.04842929
+Pazopanib Hydrochloride,Cyclophosphamide,calibrated,20261127,1.0,0.040116087
+Pazopanib Hydrochloride,Cyclophosphamide,calibrated,20261128,1.0,0.030713119
+Pazopanib Hydrochloride,Cyclophosphamide,rna,20261126,0.0,0.048814423
+Pazopanib Hydrochloride,Cyclophosphamide,rna,20261127,0.0,0.04130288
+Pazopanib Hydrochloride,Cyclophosphamide,rna,20261128,1.0,0.030028073
+Pazopanib Hydrochloride,Dasatinib Hydrate,original,20261126,1.0,0.02960801
+Pazopanib Hydrochloride,Dasatinib Hydrate,original,20261127,1.0,0.03359369
+Pazopanib Hydrochloride,Dasatinib Hydrate,original,20261128,0.0,0.037850145
+Pazopanib Hydrochloride,Dasatinib Hydrate,calibrated,20261126,1.0,0.02960801
+Pazopanib Hydrochloride,Dasatinib Hydrate,calibrated,20261127,1.0,0.03359369
+Pazopanib Hydrochloride,Dasatinib Hydrate,calibrated,20261128,0.0,0.037850145
+Pazopanib Hydrochloride,Dasatinib Hydrate,rna,20261126,1.0,0.02994877
+Pazopanib Hydrochloride,Dasatinib Hydrate,rna,20261127,1.0,0.034273755
+Pazopanib Hydrochloride,Dasatinib Hydrate,rna,20261128,1.0,0.038517106
+Pazopanib Hydrochloride,Enzalutamide,original,20261126,1.0,0.020076968
+Pazopanib Hydrochloride,Enzalutamide,original,20261127,1.0,0.025524614
+Pazopanib Hydrochloride,Enzalutamide,original,20261128,0.0,0.0327732
+Pazopanib Hydrochloride,Enzalutamide,calibrated,20261126,1.0,0.020076968
+Pazopanib Hydrochloride,Enzalutamide,calibrated,20261127,1.0,0.025524614
+Pazopanib Hydrochloride,Enzalutamide,calibrated,20261128,0.0,0.0327732
+Pazopanib Hydrochloride,Enzalutamide,rna,20261126,1.0,0.01873527
+Pazopanib Hydrochloride,Enzalutamide,rna,20261127,1.0,0.021502094
+Pazopanib Hydrochloride,Enzalutamide,rna,20261128,1.0,0.028663827
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,original,20261126,1.0,0.026678732
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,original,20261127,1.0,0.023375379
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,original,20261128,1.0,0.02226295
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.026678732
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,calibrated,20261127,1.0,0.023375379
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,calibrated,20261128,1.0,0.02226295
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,rna,20261126,0.0,0.03339657
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,rna,20261127,1.0,0.02577905
+Pazopanib Hydrochloride,Erlotinib Hydrochloride,rna,20261128,1.0,0.02104935
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.02584243
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,original,20261127,1.0,0.023814218
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,original,20261128,1.0,0.023199877
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.02584243
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,calibrated,20261127,1.0,0.023814218
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,calibrated,20261128,1.0,0.023199877
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.026641576
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,rna,20261127,1.0,0.023838585
+Pazopanib Hydrochloride,Lapatinib Ditosylate Hydrate,rna,20261128,1.0,0.023041079
+Pazopanib Hydrochloride,Letrozole (=#52),original,20261126,0.0,0.09573274
+Pazopanib Hydrochloride,Letrozole (=#52),original,20261127,0.0,0.16396128
+Pazopanib Hydrochloride,Letrozole (=#52),original,20261128,0.0,0.13490775
+Pazopanib Hydrochloride,Letrozole (=#52),calibrated,20261126,0.0,0.09573274
+Pazopanib Hydrochloride,Letrozole (=#52),calibrated,20261127,0.0,0.16396128
+Pazopanib Hydrochloride,Letrozole (=#52),calibrated,20261128,0.0,0.13490775
+Pazopanib Hydrochloride,Letrozole (=#52),rna,20261126,1.0,0.087876566
+Pazopanib Hydrochloride,Letrozole (=#52),rna,20261127,0.0,0.1493899
+Pazopanib Hydrochloride,Letrozole (=#52),rna,20261128,0.0,0.123771824
+Pazopanib Hydrochloride,Olaparib,original,20261126,1.0,0.061828338
+Pazopanib Hydrochloride,Olaparib,original,20261127,1.0,0.039395213
+Pazopanib Hydrochloride,Olaparib,original,20261128,1.0,0.037435617
+Pazopanib Hydrochloride,Olaparib,calibrated,20261126,1.0,0.061828338
+Pazopanib Hydrochloride,Olaparib,calibrated,20261127,1.0,0.039395213
+Pazopanib Hydrochloride,Olaparib,calibrated,20261128,1.0,0.037435617
+Pazopanib Hydrochloride,Olaparib,rna,20261126,1.0,0.06368481
+Pazopanib Hydrochloride,Olaparib,rna,20261127,1.0,0.038010743
+Pazopanib Hydrochloride,Olaparib,rna,20261128,1.0,0.036218457
+Raloxifene Hydrochloride,5-Fluorouracil,original,20261126,0.0,0.10016659
+Raloxifene Hydrochloride,5-Fluorouracil,original,20261127,0.0,0.10142195
+Raloxifene Hydrochloride,5-Fluorouracil,original,20261128,0.0,0.09016617
+Raloxifene Hydrochloride,5-Fluorouracil,calibrated,20261126,0.0,0.10016659
+Raloxifene Hydrochloride,5-Fluorouracil,calibrated,20261127,0.0,0.10142195
+Raloxifene Hydrochloride,5-Fluorouracil,calibrated,20261128,0.0,0.09016617
+Raloxifene Hydrochloride,5-Fluorouracil,rna,20261126,0.0,0.1075619
+Raloxifene Hydrochloride,5-Fluorouracil,rna,20261127,0.0,0.10421186
+Raloxifene Hydrochloride,5-Fluorouracil,rna,20261128,0.0,0.094519734
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.103784226
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.105905876
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.09586742
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.103784226
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.105905876
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.09586742
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.1246171
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.12989849
+Raloxifene Hydrochloride,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.11147707
+Raloxifene Hydrochloride,Anastrozole,original,20261126,1.0,0.07236414
+Raloxifene Hydrochloride,Anastrozole,original,20261127,1.0,0.08382378
+Raloxifene Hydrochloride,Anastrozole,original,20261128,1.0,0.0882078
+Raloxifene Hydrochloride,Anastrozole,calibrated,20261126,1.0,0.07236414
+Raloxifene Hydrochloride,Anastrozole,calibrated,20261127,1.0,0.08382378
+Raloxifene Hydrochloride,Anastrozole,calibrated,20261128,1.0,0.0882078
+Raloxifene Hydrochloride,Anastrozole,rna,20261126,1.0,0.06665467
+Raloxifene Hydrochloride,Anastrozole,rna,20261127,1.0,0.07792364
+Raloxifene Hydrochloride,Anastrozole,rna,20261128,1.0,0.08112359
+Raloxifene Hydrochloride,Bexarotene,original,20261126,0.0,0.090837024
+Raloxifene Hydrochloride,Bexarotene,original,20261127,0.0,0.08708429
+Raloxifene Hydrochloride,Bexarotene,original,20261128,1.0,0.076777115
+Raloxifene Hydrochloride,Bexarotene,calibrated,20261126,0.0,0.090837024
+Raloxifene Hydrochloride,Bexarotene,calibrated,20261127,0.0,0.08708429
+Raloxifene Hydrochloride,Bexarotene,calibrated,20261128,1.0,0.076777115
+Raloxifene Hydrochloride,Bexarotene,rna,20261126,0.0,0.09248199
+Raloxifene Hydrochloride,Bexarotene,rna,20261127,0.0,0.093345515
+Raloxifene Hydrochloride,Bexarotene,rna,20261128,1.0,0.078710295
+Raloxifene Hydrochloride,Bosutinib Monohydrate,original,20261126,1.0,0.064446375
+Raloxifene Hydrochloride,Bosutinib Monohydrate,original,20261127,1.0,0.08995083
+Raloxifene Hydrochloride,Bosutinib Monohydrate,original,20261128,1.0,0.075610705
+Raloxifene Hydrochloride,Bosutinib Monohydrate,calibrated,20261126,1.0,0.064446375
+Raloxifene Hydrochloride,Bosutinib Monohydrate,calibrated,20261127,1.0,0.08995083
+Raloxifene Hydrochloride,Bosutinib Monohydrate,calibrated,20261128,1.0,0.075610705
+Raloxifene Hydrochloride,Bosutinib Monohydrate,rna,20261126,1.0,0.06827494
+Raloxifene Hydrochloride,Bosutinib Monohydrate,rna,20261127,1.0,0.090542264
+Raloxifene Hydrochloride,Bosutinib Monohydrate,rna,20261128,1.0,0.07592119
+Raloxifene Hydrochloride,Chlorambucil,original,20261126,1.0,0.069822505
+Raloxifene Hydrochloride,Chlorambucil,original,20261127,1.0,0.0652437
+Raloxifene Hydrochloride,Chlorambucil,original,20261128,1.0,0.06559219
+Raloxifene Hydrochloride,Chlorambucil,calibrated,20261126,1.0,0.069822505
+Raloxifene Hydrochloride,Chlorambucil,calibrated,20261127,1.0,0.0652437
+Raloxifene Hydrochloride,Chlorambucil,calibrated,20261128,1.0,0.06559219
+Raloxifene Hydrochloride,Chlorambucil,rna,20261126,1.0,0.07395183
+Raloxifene Hydrochloride,Chlorambucil,rna,20261127,1.0,0.07023911
+Raloxifene Hydrochloride,Chlorambucil,rna,20261128,1.0,0.06759501
+Raloxifene Hydrochloride,Cyclophosphamide,original,20261126,0.0,0.11352288
+Raloxifene Hydrochloride,Cyclophosphamide,original,20261127,0.0,0.11920025
+Raloxifene Hydrochloride,Cyclophosphamide,original,20261128,0.0,0.10855691
+Raloxifene Hydrochloride,Cyclophosphamide,calibrated,20261126,0.0,0.11352288
+Raloxifene Hydrochloride,Cyclophosphamide,calibrated,20261127,0.0,0.11920025
+Raloxifene Hydrochloride,Cyclophosphamide,calibrated,20261128,0.0,0.10855691
+Raloxifene Hydrochloride,Cyclophosphamide,rna,20261126,1.0,0.1273282
+Raloxifene Hydrochloride,Cyclophosphamide,rna,20261127,0.0,0.14374338
+Raloxifene Hydrochloride,Cyclophosphamide,rna,20261128,1.0,0.12043699
+Raloxifene Hydrochloride,Dasatinib Hydrate,original,20261126,1.0,0.06353292
+Raloxifene Hydrochloride,Dasatinib Hydrate,original,20261127,1.0,0.06282525
+Raloxifene Hydrochloride,Dasatinib Hydrate,original,20261128,1.0,0.06906275
+Raloxifene Hydrochloride,Dasatinib Hydrate,calibrated,20261126,1.0,0.06353292
+Raloxifene Hydrochloride,Dasatinib Hydrate,calibrated,20261127,1.0,0.06282525
+Raloxifene Hydrochloride,Dasatinib Hydrate,calibrated,20261128,1.0,0.06906275
+Raloxifene Hydrochloride,Dasatinib Hydrate,rna,20261126,1.0,0.060097445
+Raloxifene Hydrochloride,Dasatinib Hydrate,rna,20261127,1.0,0.05869065
+Raloxifene Hydrochloride,Dasatinib Hydrate,rna,20261128,1.0,0.06380582
+Raloxifene Hydrochloride,Enzalutamide,original,20261126,1.0,0.06306552
+Raloxifene Hydrochloride,Enzalutamide,original,20261127,1.0,0.06420706
+Raloxifene Hydrochloride,Enzalutamide,original,20261128,1.0,0.07700126
+Raloxifene Hydrochloride,Enzalutamide,calibrated,20261126,1.0,0.06306552
+Raloxifene Hydrochloride,Enzalutamide,calibrated,20261127,1.0,0.06420706
+Raloxifene Hydrochloride,Enzalutamide,calibrated,20261128,1.0,0.07700126
+Raloxifene Hydrochloride,Enzalutamide,rna,20261126,1.0,0.06346163
+Raloxifene Hydrochloride,Enzalutamide,rna,20261127,1.0,0.0639983
+Raloxifene Hydrochloride,Enzalutamide,rna,20261128,1.0,0.07147732
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,original,20261126,1.0,0.08090107
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,original,20261127,0.0,0.09825673
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,original,20261128,0.0,0.088068046
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.08090107
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,calibrated,20261127,0.0,0.09825673
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,calibrated,20261128,0.0,0.088068046
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,rna,20261126,1.0,0.09597062
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,rna,20261127,0.0,0.11751287
+Raloxifene Hydrochloride,Erlotinib Hydrochloride,rna,20261128,1.0,0.09313202
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.07019821
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,original,20261127,0.0,0.077139035
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,original,20261128,0.0,0.08334906
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.07019821
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,calibrated,20261127,0.0,0.077139035
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,calibrated,20261128,0.0,0.08334906
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.076064594
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,rna,20261127,0.0,0.08391723
+Raloxifene Hydrochloride,Lapatinib Ditosylate Hydrate,rna,20261128,0.0,0.08530573
+Raloxifene Hydrochloride,Letrozole (=#52),original,20261126,1.0,0.12436008
+Raloxifene Hydrochloride,Letrozole (=#52),original,20261127,0.0,0.17052414
+Raloxifene Hydrochloride,Letrozole (=#52),original,20261128,1.0,0.14855881
+Raloxifene Hydrochloride,Letrozole (=#52),calibrated,20261126,1.0,0.12436008
+Raloxifene Hydrochloride,Letrozole (=#52),calibrated,20261127,0.0,0.17052414
+Raloxifene Hydrochloride,Letrozole (=#52),calibrated,20261128,1.0,0.14855881
+Raloxifene Hydrochloride,Letrozole (=#52),rna,20261126,1.0,0.10847527
+Raloxifene Hydrochloride,Letrozole (=#52),rna,20261127,1.0,0.15058963
+Raloxifene Hydrochloride,Letrozole (=#52),rna,20261128,1.0,0.12865618
+Raloxifene Hydrochloride,Olaparib,original,20261126,1.0,0.08188852
+Raloxifene Hydrochloride,Olaparib,original,20261127,1.0,0.09394819
+Raloxifene Hydrochloride,Olaparib,original,20261128,1.0,0.08782368
+Raloxifene Hydrochloride,Olaparib,calibrated,20261126,1.0,0.08188852
+Raloxifene Hydrochloride,Olaparib,calibrated,20261127,1.0,0.09394819
+Raloxifene Hydrochloride,Olaparib,calibrated,20261128,1.0,0.08782368
+Raloxifene Hydrochloride,Olaparib,rna,20261126,1.0,0.0991464
+Raloxifene Hydrochloride,Olaparib,rna,20261127,1.0,0.11066132
+Raloxifene Hydrochloride,Olaparib,rna,20261128,1.0,0.10158211
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,original,20261126,1.0,0.07592557
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,original,20261127,1.0,0.07658704
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,original,20261128,1.0,0.08362202
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,calibrated,20261126,1.0,0.07592557
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,calibrated,20261127,1.0,0.07658704
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,calibrated,20261128,1.0,0.08362202
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,rna,20261126,1.0,0.08073135
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,rna,20261127,1.0,0.084950216
+Raloxifene Hydrochloride,Pazopanib Hydrochloride,rna,20261128,1.0,0.089955054
+Selumetinib sulfate,5-Fluorouracil,original,20261126,1.0,0.09889995
+Selumetinib sulfate,5-Fluorouracil,original,20261127,1.0,0.10240685
+Selumetinib sulfate,5-Fluorouracil,original,20261128,0.0,0.09226286
+Selumetinib sulfate,5-Fluorouracil,calibrated,20261126,1.0,0.09889995
+Selumetinib sulfate,5-Fluorouracil,calibrated,20261127,1.0,0.10240685
+Selumetinib sulfate,5-Fluorouracil,calibrated,20261128,0.0,0.09226286
+Selumetinib sulfate,5-Fluorouracil,rna,20261126,1.0,0.097095735
+Selumetinib sulfate,5-Fluorouracil,rna,20261127,1.0,0.10002998
+Selumetinib sulfate,5-Fluorouracil,rna,20261128,1.0,0.07586138
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.10337106
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.102882326
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.090679765
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.10337106
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.102882326
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.090679765
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.10680052
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.10058558
+Selumetinib sulfate,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.09142215
+Selumetinib sulfate,Anastrozole,original,20261126,1.0,0.029728945
+Selumetinib sulfate,Anastrozole,original,20261127,1.0,0.028994659
+Selumetinib sulfate,Anastrozole,original,20261128,1.0,0.024781033
+Selumetinib sulfate,Anastrozole,calibrated,20261126,1.0,0.029728945
+Selumetinib sulfate,Anastrozole,calibrated,20261127,1.0,0.028994659
+Selumetinib sulfate,Anastrozole,calibrated,20261128,1.0,0.024781033
+Selumetinib sulfate,Anastrozole,rna,20261126,1.0,0.033330962
+Selumetinib sulfate,Anastrozole,rna,20261127,1.0,0.029893825
+Selumetinib sulfate,Anastrozole,rna,20261128,1.0,0.026430253
+Selumetinib sulfate,Bexarotene,original,20261126,1.0,0.040876906
+Selumetinib sulfate,Bexarotene,original,20261127,1.0,0.049833693
+Selumetinib sulfate,Bexarotene,original,20261128,1.0,0.048307046
+Selumetinib sulfate,Bexarotene,calibrated,20261126,1.0,0.040876906
+Selumetinib sulfate,Bexarotene,calibrated,20261127,1.0,0.049833693
+Selumetinib sulfate,Bexarotene,calibrated,20261128,1.0,0.048307046
+Selumetinib sulfate,Bexarotene,rna,20261126,1.0,0.043494266
+Selumetinib sulfate,Bexarotene,rna,20261127,1.0,0.051128466
+Selumetinib sulfate,Bexarotene,rna,20261128,1.0,0.051622674
+Selumetinib sulfate,Bosutinib Monohydrate,original,20261126,0.0,0.054700013
+Selumetinib sulfate,Bosutinib Monohydrate,original,20261127,1.0,0.02658577
+Selumetinib sulfate,Bosutinib Monohydrate,original,20261128,0.0,0.035963874
+Selumetinib sulfate,Bosutinib Monohydrate,calibrated,20261126,0.0,0.054700013
+Selumetinib sulfate,Bosutinib Monohydrate,calibrated,20261127,1.0,0.02658577
+Selumetinib sulfate,Bosutinib Monohydrate,calibrated,20261128,0.0,0.035963874
+Selumetinib sulfate,Bosutinib Monohydrate,rna,20261126,0.0,0.052825134
+Selumetinib sulfate,Bosutinib Monohydrate,rna,20261127,1.0,0.026463512
+Selumetinib sulfate,Bosutinib Monohydrate,rna,20261128,1.0,0.03347046
+Selumetinib sulfate,Chlorambucil,original,20261126,1.0,0.083406664
+Selumetinib sulfate,Chlorambucil,original,20261127,1.0,0.06908182
+Selumetinib sulfate,Chlorambucil,original,20261128,1.0,0.07534611
+Selumetinib sulfate,Chlorambucil,calibrated,20261126,1.0,0.083406664
+Selumetinib sulfate,Chlorambucil,calibrated,20261127,1.0,0.06908182
+Selumetinib sulfate,Chlorambucil,calibrated,20261128,1.0,0.07534611
+Selumetinib sulfate,Chlorambucil,rna,20261126,1.0,0.087388314
+Selumetinib sulfate,Chlorambucil,rna,20261127,1.0,0.06932028
+Selumetinib sulfate,Chlorambucil,rna,20261128,1.0,0.07412821
+Selumetinib sulfate,Cyclophosphamide,original,20261126,1.0,0.09393853
+Selumetinib sulfate,Cyclophosphamide,original,20261127,1.0,0.10676433
+Selumetinib sulfate,Cyclophosphamide,original,20261128,1.0,0.07838394
+Selumetinib sulfate,Cyclophosphamide,calibrated,20261126,1.0,0.09393853
+Selumetinib sulfate,Cyclophosphamide,calibrated,20261127,1.0,0.10676433
+Selumetinib sulfate,Cyclophosphamide,calibrated,20261128,1.0,0.07838394
+Selumetinib sulfate,Cyclophosphamide,rna,20261126,1.0,0.096310854
+Selumetinib sulfate,Cyclophosphamide,rna,20261127,1.0,0.10651103
+Selumetinib sulfate,Cyclophosphamide,rna,20261128,1.0,0.078936435
+Selumetinib sulfate,Dasatinib Hydrate,original,20261126,1.0,0.03472185
+Selumetinib sulfate,Dasatinib Hydrate,original,20261127,1.0,0.038241655
+Selumetinib sulfate,Dasatinib Hydrate,original,20261128,1.0,0.03749584
+Selumetinib sulfate,Dasatinib Hydrate,calibrated,20261126,1.0,0.03472185
+Selumetinib sulfate,Dasatinib Hydrate,calibrated,20261127,1.0,0.038241655
+Selumetinib sulfate,Dasatinib Hydrate,calibrated,20261128,1.0,0.03749584
+Selumetinib sulfate,Dasatinib Hydrate,rna,20261126,1.0,0.036193173
+Selumetinib sulfate,Dasatinib Hydrate,rna,20261127,1.0,0.040996235
+Selumetinib sulfate,Dasatinib Hydrate,rna,20261128,1.0,0.039451536
+Selumetinib sulfate,Enzalutamide,original,20261126,1.0,0.03305001
+Selumetinib sulfate,Enzalutamide,original,20261127,1.0,0.03476414
+Selumetinib sulfate,Enzalutamide,original,20261128,1.0,0.02685049
+Selumetinib sulfate,Enzalutamide,calibrated,20261126,1.0,0.03305001
+Selumetinib sulfate,Enzalutamide,calibrated,20261127,1.0,0.03476414
+Selumetinib sulfate,Enzalutamide,calibrated,20261128,1.0,0.02685049
+Selumetinib sulfate,Enzalutamide,rna,20261126,1.0,0.038095817
+Selumetinib sulfate,Enzalutamide,rna,20261127,1.0,0.036918525
+Selumetinib sulfate,Enzalutamide,rna,20261128,1.0,0.028770283
+Selumetinib sulfate,Erlotinib Hydrochloride,original,20261126,1.0,0.06359734
+Selumetinib sulfate,Erlotinib Hydrochloride,original,20261127,1.0,0.057789136
+Selumetinib sulfate,Erlotinib Hydrochloride,original,20261128,1.0,0.04462609
+Selumetinib sulfate,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.06359734
+Selumetinib sulfate,Erlotinib Hydrochloride,calibrated,20261127,1.0,0.057789136
+Selumetinib sulfate,Erlotinib Hydrochloride,calibrated,20261128,1.0,0.04462609
+Selumetinib sulfate,Erlotinib Hydrochloride,rna,20261126,0.0,0.075340606
+Selumetinib sulfate,Erlotinib Hydrochloride,rna,20261127,1.0,0.068214886
+Selumetinib sulfate,Erlotinib Hydrochloride,rna,20261128,1.0,0.051170934
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.062237337
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,original,20261127,1.0,0.047607996
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,original,20261128,1.0,0.050234456
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.062237337
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,calibrated,20261127,1.0,0.047607996
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,calibrated,20261128,1.0,0.050234456
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.06269463
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,rna,20261127,1.0,0.04460027
+Selumetinib sulfate,Lapatinib Ditosylate Hydrate,rna,20261128,1.0,0.047190636
+Selumetinib sulfate,Letrozole (=#52),original,20261126,0.0,0.037807684
+Selumetinib sulfate,Letrozole (=#52),original,20261127,0.0,0.055319365
+Selumetinib sulfate,Letrozole (=#52),original,20261128,0.0,0.036493137
+Selumetinib sulfate,Letrozole (=#52),calibrated,20261126,0.0,0.037807684
+Selumetinib sulfate,Letrozole (=#52),calibrated,20261127,0.0,0.055319365
+Selumetinib sulfate,Letrozole (=#52),calibrated,20261128,0.0,0.036493137
+Selumetinib sulfate,Letrozole (=#52),rna,20261126,0.0,0.035536755
+Selumetinib sulfate,Letrozole (=#52),rna,20261127,0.0,0.05244619
+Selumetinib sulfate,Letrozole (=#52),rna,20261128,0.0,0.035453033
+Selumetinib sulfate,Olaparib,original,20261126,0.0,0.10261091
+Selumetinib sulfate,Olaparib,original,20261127,0.0,0.078662604
+Selumetinib sulfate,Olaparib,original,20261128,0.0,0.08214883
+Selumetinib sulfate,Olaparib,calibrated,20261126,0.0,0.10261091
+Selumetinib sulfate,Olaparib,calibrated,20261127,0.0,0.078662604
+Selumetinib sulfate,Olaparib,calibrated,20261128,0.0,0.08214883
+Selumetinib sulfate,Olaparib,rna,20261126,0.0,0.11045621
+Selumetinib sulfate,Olaparib,rna,20261127,0.0,0.08102395
+Selumetinib sulfate,Olaparib,rna,20261128,0.0,0.08382227
+Selumetinib sulfate,Pazopanib Hydrochloride,original,20261126,1.0,0.044218086
+Selumetinib sulfate,Pazopanib Hydrochloride,original,20261127,0.0,0.06042691
+Selumetinib sulfate,Pazopanib Hydrochloride,original,20261128,0.0,0.06320449
+Selumetinib sulfate,Pazopanib Hydrochloride,calibrated,20261126,1.0,0.044218086
+Selumetinib sulfate,Pazopanib Hydrochloride,calibrated,20261127,0.0,0.06042691
+Selumetinib sulfate,Pazopanib Hydrochloride,calibrated,20261128,0.0,0.06320449
+Selumetinib sulfate,Pazopanib Hydrochloride,rna,20261126,1.0,0.047253847
+Selumetinib sulfate,Pazopanib Hydrochloride,rna,20261127,0.0,0.06351158
+Selumetinib sulfate,Pazopanib Hydrochloride,rna,20261128,0.0,0.06670073
+Selumetinib sulfate,Raloxifene Hydrochloride,original,20261126,1.0,0.10081541
+Selumetinib sulfate,Raloxifene Hydrochloride,original,20261127,1.0,0.10903177
+Selumetinib sulfate,Raloxifene Hydrochloride,original,20261128,1.0,0.118990816
+Selumetinib sulfate,Raloxifene Hydrochloride,calibrated,20261126,1.0,0.10081541
+Selumetinib sulfate,Raloxifene Hydrochloride,calibrated,20261127,1.0,0.10903177
+Selumetinib sulfate,Raloxifene Hydrochloride,calibrated,20261128,1.0,0.118990816
+Selumetinib sulfate,Raloxifene Hydrochloride,rna,20261126,1.0,0.09580606
+Selumetinib sulfate,Raloxifene Hydrochloride,rna,20261127,1.0,0.10289573
+Selumetinib sulfate,Raloxifene Hydrochloride,rna,20261128,1.0,0.10802923
+Sorafenib Tosylate,5-Fluorouracil,original,20261126,0.0,0.06811943
+Sorafenib Tosylate,5-Fluorouracil,original,20261127,0.0,0.0767395
+Sorafenib Tosylate,5-Fluorouracil,original,20261128,0.0,0.07214257
+Sorafenib Tosylate,5-Fluorouracil,calibrated,20261126,0.0,0.06811943
+Sorafenib Tosylate,5-Fluorouracil,calibrated,20261127,0.0,0.0767395
+Sorafenib Tosylate,5-Fluorouracil,calibrated,20261128,0.0,0.07214257
+Sorafenib Tosylate,5-Fluorouracil,rna,20261126,0.0,0.078770295
+Sorafenib Tosylate,5-Fluorouracil,rna,20261127,0.0,0.079760306
+Sorafenib Tosylate,5-Fluorouracil,rna,20261128,0.0,0.07091084
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.071506664
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.078942336
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.076239474
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.071506664
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.078942336
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.076239474
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.095998265
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.117151156
+Sorafenib Tosylate,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.11708636
+Sorafenib Tosylate,Anastrozole,original,20261126,1.0,0.013212386
+Sorafenib Tosylate,Anastrozole,original,20261127,1.0,0.014462564
+Sorafenib Tosylate,Anastrozole,original,20261128,0.0,0.013002567
+Sorafenib Tosylate,Anastrozole,calibrated,20261126,1.0,0.013212386
+Sorafenib Tosylate,Anastrozole,calibrated,20261127,1.0,0.014462564
+Sorafenib Tosylate,Anastrozole,calibrated,20261128,0.0,0.013002567
+Sorafenib Tosylate,Anastrozole,rna,20261126,1.0,0.014552463
+Sorafenib Tosylate,Anastrozole,rna,20261127,1.0,0.019788718
+Sorafenib Tosylate,Anastrozole,rna,20261128,0.0,0.02157
+Sorafenib Tosylate,Bexarotene,original,20261126,1.0,0.038258746
+Sorafenib Tosylate,Bexarotene,original,20261127,0.0,0.034508877
+Sorafenib Tosylate,Bexarotene,original,20261128,0.0,0.034895558
+Sorafenib Tosylate,Bexarotene,calibrated,20261126,1.0,0.038258746
+Sorafenib Tosylate,Bexarotene,calibrated,20261127,0.0,0.034508877
+Sorafenib Tosylate,Bexarotene,calibrated,20261128,0.0,0.034895558
+Sorafenib Tosylate,Bexarotene,rna,20261126,0.0,0.037626777
+Sorafenib Tosylate,Bexarotene,rna,20261127,0.0,0.038268186
+Sorafenib Tosylate,Bexarotene,rna,20261128,0.0,0.03997476
+Sorafenib Tosylate,Bosutinib Monohydrate,original,20261126,1.0,0.019176923
+Sorafenib Tosylate,Bosutinib Monohydrate,original,20261127,1.0,0.021158941
+Sorafenib Tosylate,Bosutinib Monohydrate,original,20261128,1.0,0.020919483
+Sorafenib Tosylate,Bosutinib Monohydrate,calibrated,20261126,1.0,0.019176923
+Sorafenib Tosylate,Bosutinib Monohydrate,calibrated,20261127,1.0,0.021158941
+Sorafenib Tosylate,Bosutinib Monohydrate,calibrated,20261128,1.0,0.020919483
+Sorafenib Tosylate,Bosutinib Monohydrate,rna,20261126,1.0,0.024209358
+Sorafenib Tosylate,Bosutinib Monohydrate,rna,20261127,1.0,0.027543979
+Sorafenib Tosylate,Bosutinib Monohydrate,rna,20261128,1.0,0.02867004
+Sorafenib Tosylate,Chlorambucil,original,20261126,1.0,0.039772518
+Sorafenib Tosylate,Chlorambucil,original,20261127,1.0,0.049084723
+Sorafenib Tosylate,Chlorambucil,original,20261128,1.0,0.057023693
+Sorafenib Tosylate,Chlorambucil,calibrated,20261126,1.0,0.039772518
+Sorafenib Tosylate,Chlorambucil,calibrated,20261127,1.0,0.049084723
+Sorafenib Tosylate,Chlorambucil,calibrated,20261128,1.0,0.057023693
+Sorafenib Tosylate,Chlorambucil,rna,20261126,1.0,0.047080476
+Sorafenib Tosylate,Chlorambucil,rna,20261127,1.0,0.06683391
+Sorafenib Tosylate,Chlorambucil,rna,20261128,1.0,0.07441181
+Sorafenib Tosylate,Cyclophosphamide,original,20261126,0.0,0.061564554
+Sorafenib Tosylate,Cyclophosphamide,original,20261127,0.0,0.07760097
+Sorafenib Tosylate,Cyclophosphamide,original,20261128,0.0,0.05804889
+Sorafenib Tosylate,Cyclophosphamide,calibrated,20261126,0.0,0.061564554
+Sorafenib Tosylate,Cyclophosphamide,calibrated,20261127,0.0,0.07760097
+Sorafenib Tosylate,Cyclophosphamide,calibrated,20261128,0.0,0.05804889
+Sorafenib Tosylate,Cyclophosphamide,rna,20261126,0.0,0.07528003
+Sorafenib Tosylate,Cyclophosphamide,rna,20261127,0.0,0.11453128
+Sorafenib Tosylate,Cyclophosphamide,rna,20261128,0.0,0.09020096
+Sorafenib Tosylate,Dasatinib Hydrate,original,20261126,1.0,0.01745676
+Sorafenib Tosylate,Dasatinib Hydrate,original,20261127,1.0,0.0147716785
+Sorafenib Tosylate,Dasatinib Hydrate,original,20261128,1.0,0.016893648
+Sorafenib Tosylate,Dasatinib Hydrate,calibrated,20261126,1.0,0.01745676
+Sorafenib Tosylate,Dasatinib Hydrate,calibrated,20261127,1.0,0.0147716785
+Sorafenib Tosylate,Dasatinib Hydrate,calibrated,20261128,1.0,0.016893648
+Sorafenib Tosylate,Dasatinib Hydrate,rna,20261126,1.0,0.019153599
+Sorafenib Tosylate,Dasatinib Hydrate,rna,20261127,1.0,0.023473507
+Sorafenib Tosylate,Dasatinib Hydrate,rna,20261128,1.0,0.025889952
+Sorafenib Tosylate,Enzalutamide,original,20261126,1.0,0.011994252
+Sorafenib Tosylate,Enzalutamide,original,20261127,1.0,0.015014001
+Sorafenib Tosylate,Enzalutamide,original,20261128,1.0,0.013131238
+Sorafenib Tosylate,Enzalutamide,calibrated,20261126,1.0,0.011994252
+Sorafenib Tosylate,Enzalutamide,calibrated,20261127,1.0,0.015014001
+Sorafenib Tosylate,Enzalutamide,calibrated,20261128,1.0,0.013131238
+Sorafenib Tosylate,Enzalutamide,rna,20261126,1.0,0.015683655
+Sorafenib Tosylate,Enzalutamide,rna,20261127,0.0,0.024694538
+Sorafenib Tosylate,Enzalutamide,rna,20261128,0.0,0.020711174
+Sorafenib Tosylate,Erlotinib Hydrochloride,original,20261126,1.0,0.025419148
+Sorafenib Tosylate,Erlotinib Hydrochloride,original,20261127,0.0,0.038976084
+Sorafenib Tosylate,Erlotinib Hydrochloride,original,20261128,1.0,0.027147746
+Sorafenib Tosylate,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.025419148
+Sorafenib Tosylate,Erlotinib Hydrochloride,calibrated,20261127,0.0,0.038976084
+Sorafenib Tosylate,Erlotinib Hydrochloride,calibrated,20261128,1.0,0.027147746
+Sorafenib Tosylate,Erlotinib Hydrochloride,rna,20261126,0.0,0.042276416
+Sorafenib Tosylate,Erlotinib Hydrochloride,rna,20261127,0.0,0.06553497
+Sorafenib Tosylate,Erlotinib Hydrochloride,rna,20261128,0.0,0.049834557
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.027364416
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,original,20261127,1.0,0.031352706
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,original,20261128,0.0,0.03284748
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.027364416
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,calibrated,20261127,1.0,0.031352706
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,calibrated,20261128,0.0,0.03284748
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.032710366
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,rna,20261127,0.0,0.039566226
+Sorafenib Tosylate,Lapatinib Ditosylate Hydrate,rna,20261128,0.0,0.042214796
+Sorafenib Tosylate,Letrozole (=#52),original,20261126,0.0,0.06429992
+Sorafenib Tosylate,Letrozole (=#52),original,20261127,0.0,0.06875469
+Sorafenib Tosylate,Letrozole (=#52),original,20261128,0.0,0.048923522
+Sorafenib Tosylate,Letrozole (=#52),calibrated,20261126,0.0,0.06429992
+Sorafenib Tosylate,Letrozole (=#52),calibrated,20261127,0.0,0.06875469
+Sorafenib Tosylate,Letrozole (=#52),calibrated,20261128,0.0,0.048923522
+Sorafenib Tosylate,Letrozole (=#52),rna,20261126,1.0,0.048662968
+Sorafenib Tosylate,Letrozole (=#52),rna,20261127,1.0,0.04765141
+Sorafenib Tosylate,Letrozole (=#52),rna,20261128,1.0,0.030554038
+Sorafenib Tosylate,Olaparib,original,20261126,1.0,0.059320867
+Sorafenib Tosylate,Olaparib,original,20261127,1.0,0.06566127
+Sorafenib Tosylate,Olaparib,original,20261128,1.0,0.074196674
+Sorafenib Tosylate,Olaparib,calibrated,20261126,1.0,0.059320867
+Sorafenib Tosylate,Olaparib,calibrated,20261127,1.0,0.06566127
+Sorafenib Tosylate,Olaparib,calibrated,20261128,1.0,0.074196674
+Sorafenib Tosylate,Olaparib,rna,20261126,1.0,0.07126443
+Sorafenib Tosylate,Olaparib,rna,20261127,1.0,0.08569774
+Sorafenib Tosylate,Olaparib,rna,20261128,1.0,0.097879946
+Sorafenib Tosylate,Pazopanib Hydrochloride,original,20261126,1.0,0.021968568
+Sorafenib Tosylate,Pazopanib Hydrochloride,original,20261127,0.0,0.035029065
+Sorafenib Tosylate,Pazopanib Hydrochloride,original,20261128,0.0,0.04025334
+Sorafenib Tosylate,Pazopanib Hydrochloride,calibrated,20261126,1.0,0.021968568
+Sorafenib Tosylate,Pazopanib Hydrochloride,calibrated,20261127,0.0,0.035029065
+Sorafenib Tosylate,Pazopanib Hydrochloride,calibrated,20261128,0.0,0.04025334
+Sorafenib Tosylate,Pazopanib Hydrochloride,rna,20261126,0.0,0.026084322
+Sorafenib Tosylate,Pazopanib Hydrochloride,rna,20261127,0.0,0.041250367
+Sorafenib Tosylate,Pazopanib Hydrochloride,rna,20261128,0.0,0.047093898
+Sorafenib Tosylate,Raloxifene Hydrochloride,original,20261126,1.0,0.06733395
+Sorafenib Tosylate,Raloxifene Hydrochloride,original,20261127,1.0,0.07898856
+Sorafenib Tosylate,Raloxifene Hydrochloride,original,20261128,0.0,0.087755956
+Sorafenib Tosylate,Raloxifene Hydrochloride,calibrated,20261126,1.0,0.06733395
+Sorafenib Tosylate,Raloxifene Hydrochloride,calibrated,20261127,1.0,0.07898856
+Sorafenib Tosylate,Raloxifene Hydrochloride,calibrated,20261128,0.0,0.087755956
+Sorafenib Tosylate,Raloxifene Hydrochloride,rna,20261126,1.0,0.06757597
+Sorafenib Tosylate,Raloxifene Hydrochloride,rna,20261127,1.0,0.08291034
+Sorafenib Tosylate,Raloxifene Hydrochloride,rna,20261128,0.0,0.08982505
+Sorafenib Tosylate,Selumetinib sulfate,original,20261126,1.0,0.03497642
+Sorafenib Tosylate,Selumetinib sulfate,original,20261127,1.0,0.024052674
+Sorafenib Tosylate,Selumetinib sulfate,original,20261128,1.0,0.025132434
+Sorafenib Tosylate,Selumetinib sulfate,calibrated,20261126,1.0,0.03497642
+Sorafenib Tosylate,Selumetinib sulfate,calibrated,20261127,1.0,0.024052674
+Sorafenib Tosylate,Selumetinib sulfate,calibrated,20261128,1.0,0.025132434
+Sorafenib Tosylate,Selumetinib sulfate,rna,20261126,1.0,0.039133877
+Sorafenib Tosylate,Selumetinib sulfate,rna,20261127,1.0,0.028937416
+Sorafenib Tosylate,Selumetinib sulfate,rna,20261128,1.0,0.027787926
+Temozolomide,5-Fluorouracil,original,20261126,0.0,0.054193996
+Temozolomide,5-Fluorouracil,original,20261127,0.0,0.079579934
+Temozolomide,5-Fluorouracil,original,20261128,0.0,0.08587806
+Temozolomide,5-Fluorouracil,calibrated,20261126,0.0,0.054193996
+Temozolomide,5-Fluorouracil,calibrated,20261127,0.0,0.079579934
+Temozolomide,5-Fluorouracil,calibrated,20261128,0.0,0.08587806
+Temozolomide,5-Fluorouracil,rna,20261126,1.0,0.05011072
+Temozolomide,5-Fluorouracil,rna,20261127,0.0,0.07040765
+Temozolomide,5-Fluorouracil,rna,20261128,0.0,0.0703687
+Temozolomide,Aminolevulinic Acid Hydrochloride,original,20261126,0.0,0.051885977
+Temozolomide,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.07720619
+Temozolomide,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.0830589
+Temozolomide,Aminolevulinic Acid Hydrochloride,calibrated,20261126,0.0,0.051885977
+Temozolomide,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.07720619
+Temozolomide,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.0830589
+Temozolomide,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.04735004
+Temozolomide,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.068316035
+Temozolomide,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.07618844
+Temozolomide,Anastrozole,original,20261126,1.0,0.023152418
+Temozolomide,Anastrozole,original,20261127,1.0,0.025592359
+Temozolomide,Anastrozole,original,20261128,1.0,0.02295271
+Temozolomide,Anastrozole,calibrated,20261126,1.0,0.023152418
+Temozolomide,Anastrozole,calibrated,20261127,1.0,0.025592359
+Temozolomide,Anastrozole,calibrated,20261128,1.0,0.02295271
+Temozolomide,Anastrozole,rna,20261126,1.0,0.023753162
+Temozolomide,Anastrozole,rna,20261127,1.0,0.025833316
+Temozolomide,Anastrozole,rna,20261128,1.0,0.022447953
+Temozolomide,Bexarotene,original,20261126,1.0,0.036642905
+Temozolomide,Bexarotene,original,20261127,1.0,0.04056614
+Temozolomide,Bexarotene,original,20261128,0.0,0.04536935
+Temozolomide,Bexarotene,calibrated,20261126,1.0,0.036642905
+Temozolomide,Bexarotene,calibrated,20261127,1.0,0.04056614
+Temozolomide,Bexarotene,calibrated,20261128,0.0,0.04536935
+Temozolomide,Bexarotene,rna,20261126,1.0,0.038183432
+Temozolomide,Bexarotene,rna,20261127,1.0,0.038441755
+Temozolomide,Bexarotene,rna,20261128,0.0,0.044182345
+Temozolomide,Bosutinib Monohydrate,original,20261126,1.0,0.040001623
+Temozolomide,Bosutinib Monohydrate,original,20261127,1.0,0.03350422
+Temozolomide,Bosutinib Monohydrate,original,20261128,1.0,0.036758162
+Temozolomide,Bosutinib Monohydrate,calibrated,20261126,1.0,0.040001623
+Temozolomide,Bosutinib Monohydrate,calibrated,20261127,1.0,0.03350422
+Temozolomide,Bosutinib Monohydrate,calibrated,20261128,1.0,0.036758162
+Temozolomide,Bosutinib Monohydrate,rna,20261126,1.0,0.03252129
+Temozolomide,Bosutinib Monohydrate,rna,20261127,1.0,0.029988311
+Temozolomide,Bosutinib Monohydrate,rna,20261128,1.0,0.031299874
+Temozolomide,Chlorambucil,original,20261126,1.0,0.0674946
+Temozolomide,Chlorambucil,original,20261127,1.0,0.06869906
+Temozolomide,Chlorambucil,original,20261128,1.0,0.08411232
+Temozolomide,Chlorambucil,calibrated,20261126,1.0,0.0674946
+Temozolomide,Chlorambucil,calibrated,20261127,1.0,0.06869906
+Temozolomide,Chlorambucil,calibrated,20261128,1.0,0.08411232
+Temozolomide,Chlorambucil,rna,20261126,1.0,0.06324026
+Temozolomide,Chlorambucil,rna,20261127,1.0,0.063863136
+Temozolomide,Chlorambucil,rna,20261128,1.0,0.075672105
+Temozolomide,Cyclophosphamide,original,20261126,0.0,0.040199865
+Temozolomide,Cyclophosphamide,original,20261127,0.0,0.07619326
+Temozolomide,Cyclophosphamide,original,20261128,0.0,0.06317172
+Temozolomide,Cyclophosphamide,calibrated,20261126,0.0,0.040199865
+Temozolomide,Cyclophosphamide,calibrated,20261127,0.0,0.07619326
+Temozolomide,Cyclophosphamide,calibrated,20261128,0.0,0.06317172
+Temozolomide,Cyclophosphamide,rna,20261126,0.0,0.037023824
+Temozolomide,Cyclophosphamide,rna,20261127,0.0,0.06896583
+Temozolomide,Cyclophosphamide,rna,20261128,0.0,0.057725865
+Temozolomide,Dasatinib Hydrate,original,20261126,1.0,0.03004109
+Temozolomide,Dasatinib Hydrate,original,20261127,1.0,0.034338143
+Temozolomide,Dasatinib Hydrate,original,20261128,1.0,0.032657783
+Temozolomide,Dasatinib Hydrate,calibrated,20261126,1.0,0.03004109
+Temozolomide,Dasatinib Hydrate,calibrated,20261127,1.0,0.034338143
+Temozolomide,Dasatinib Hydrate,calibrated,20261128,1.0,0.032657783
+Temozolomide,Dasatinib Hydrate,rna,20261126,1.0,0.029242283
+Temozolomide,Dasatinib Hydrate,rna,20261127,1.0,0.031828996
+Temozolomide,Dasatinib Hydrate,rna,20261128,1.0,0.03134235
+Temozolomide,Enzalutamide,original,20261126,1.0,0.027065516
+Temozolomide,Enzalutamide,original,20261127,0.0,0.0348089
+Temozolomide,Enzalutamide,original,20261128,1.0,0.02971746
+Temozolomide,Enzalutamide,calibrated,20261126,1.0,0.027065516
+Temozolomide,Enzalutamide,calibrated,20261127,0.0,0.0348089
+Temozolomide,Enzalutamide,calibrated,20261128,1.0,0.02971746
+Temozolomide,Enzalutamide,rna,20261126,1.0,0.025513567
+Temozolomide,Enzalutamide,rna,20261127,1.0,0.032608747
+Temozolomide,Enzalutamide,rna,20261128,1.0,0.02801642
+Temozolomide,Erlotinib Hydrochloride,original,20261126,1.0,0.03180755
+Temozolomide,Erlotinib Hydrochloride,original,20261127,0.0,0.045793213
+Temozolomide,Erlotinib Hydrochloride,original,20261128,0.0,0.039128195
+Temozolomide,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.03180755
+Temozolomide,Erlotinib Hydrochloride,calibrated,20261127,0.0,0.045793213
+Temozolomide,Erlotinib Hydrochloride,calibrated,20261128,0.0,0.039128195
+Temozolomide,Erlotinib Hydrochloride,rna,20261126,1.0,0.033760834
+Temozolomide,Erlotinib Hydrochloride,rna,20261127,0.0,0.05315016
+Temozolomide,Erlotinib Hydrochloride,rna,20261128,0.0,0.04397533
+Temozolomide,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.04162388
+Temozolomide,Lapatinib Ditosylate Hydrate,original,20261127,0.0,0.051703323
+Temozolomide,Lapatinib Ditosylate Hydrate,original,20261128,0.0,0.04938614
+Temozolomide,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.04162388
+Temozolomide,Lapatinib Ditosylate Hydrate,calibrated,20261127,0.0,0.051703323
+Temozolomide,Lapatinib Ditosylate Hydrate,calibrated,20261128,0.0,0.04938614
+Temozolomide,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.03453378
+Temozolomide,Lapatinib Ditosylate Hydrate,rna,20261127,1.0,0.044176526
+Temozolomide,Lapatinib Ditosylate Hydrate,rna,20261128,0.0,0.044260874
+Temozolomide,Letrozole (=#52),original,20261126,1.0,0.07765858
+Temozolomide,Letrozole (=#52),original,20261127,1.0,0.07080483
+Temozolomide,Letrozole (=#52),original,20261128,1.0,0.05335586
+Temozolomide,Letrozole (=#52),calibrated,20261126,1.0,0.07765858
+Temozolomide,Letrozole (=#52),calibrated,20261127,1.0,0.07080483
+Temozolomide,Letrozole (=#52),calibrated,20261128,1.0,0.05335586
+Temozolomide,Letrozole (=#52),rna,20261126,1.0,0.07261832
+Temozolomide,Letrozole (=#52),rna,20261127,1.0,0.06607588
+Temozolomide,Letrozole (=#52),rna,20261128,1.0,0.04980309
+Temozolomide,Olaparib,original,20261126,1.0,0.06795154
+Temozolomide,Olaparib,original,20261127,1.0,0.07758158
+Temozolomide,Olaparib,original,20261128,1.0,0.09486664
+Temozolomide,Olaparib,calibrated,20261126,1.0,0.06795154
+Temozolomide,Olaparib,calibrated,20261127,1.0,0.07758158
+Temozolomide,Olaparib,calibrated,20261128,1.0,0.09486664
+Temozolomide,Olaparib,rna,20261126,1.0,0.06301891
+Temozolomide,Olaparib,rna,20261127,1.0,0.07347056
+Temozolomide,Olaparib,rna,20261128,1.0,0.08908253
+Temozolomide,Pazopanib Hydrochloride,original,20261126,1.0,0.030935049
+Temozolomide,Pazopanib Hydrochloride,original,20261127,0.0,0.06064233
+Temozolomide,Pazopanib Hydrochloride,original,20261128,0.0,0.061119653
+Temozolomide,Pazopanib Hydrochloride,calibrated,20261126,1.0,0.030935049
+Temozolomide,Pazopanib Hydrochloride,calibrated,20261127,0.0,0.06064233
+Temozolomide,Pazopanib Hydrochloride,calibrated,20261128,0.0,0.061119653
+Temozolomide,Pazopanib Hydrochloride,rna,20261126,1.0,0.0273137
+Temozolomide,Pazopanib Hydrochloride,rna,20261127,0.0,0.05496082
+Temozolomide,Pazopanib Hydrochloride,rna,20261128,0.0,0.056319814
+Temozolomide,Raloxifene Hydrochloride,original,20261126,1.0,0.09063609
+Temozolomide,Raloxifene Hydrochloride,original,20261127,1.0,0.103553236
+Temozolomide,Raloxifene Hydrochloride,original,20261128,0.0,0.1147845
+Temozolomide,Raloxifene Hydrochloride,calibrated,20261126,1.0,0.09063609
+Temozolomide,Raloxifene Hydrochloride,calibrated,20261127,1.0,0.103553236
+Temozolomide,Raloxifene Hydrochloride,calibrated,20261128,0.0,0.1147845
+Temozolomide,Raloxifene Hydrochloride,rna,20261126,1.0,0.09169456
+Temozolomide,Raloxifene Hydrochloride,rna,20261127,1.0,0.10073323
+Temozolomide,Raloxifene Hydrochloride,rna,20261128,1.0,0.10655471
+Temozolomide,Selumetinib sulfate,original,20261126,1.0,0.04150668
+Temozolomide,Selumetinib sulfate,original,20261127,1.0,0.043116517
+Temozolomide,Selumetinib sulfate,original,20261128,1.0,0.034881458
+Temozolomide,Selumetinib sulfate,calibrated,20261126,1.0,0.04150668
+Temozolomide,Selumetinib sulfate,calibrated,20261127,1.0,0.043116517
+Temozolomide,Selumetinib sulfate,calibrated,20261128,1.0,0.034881458
+Temozolomide,Selumetinib sulfate,rna,20261126,1.0,0.044361547
+Temozolomide,Selumetinib sulfate,rna,20261127,1.0,0.044170536
+Temozolomide,Selumetinib sulfate,rna,20261128,1.0,0.035920706
+Temozolomide,Sorafenib Tosylate,original,20261126,0.0,0.030371556
+Temozolomide,Sorafenib Tosylate,original,20261127,1.0,0.023742544
+Temozolomide,Sorafenib Tosylate,original,20261128,1.0,0.02136014
+Temozolomide,Sorafenib Tosylate,calibrated,20261126,0.0,0.030371556
+Temozolomide,Sorafenib Tosylate,calibrated,20261127,1.0,0.023742544
+Temozolomide,Sorafenib Tosylate,calibrated,20261128,1.0,0.02136014
+Temozolomide,Sorafenib Tosylate,rna,20261126,0.0,0.03355779
+Temozolomide,Sorafenib Tosylate,rna,20261127,0.0,0.025025075
+Temozolomide,Sorafenib Tosylate,rna,20261128,1.0,0.023930583
+Vandetanib,5-Fluorouracil,original,20261126,1.0,0.031596556
+Vandetanib,5-Fluorouracil,original,20261127,1.0,0.024895297
+Vandetanib,5-Fluorouracil,original,20261128,1.0,0.026126118
+Vandetanib,5-Fluorouracil,calibrated,20261126,1.0,0.031596556
+Vandetanib,5-Fluorouracil,calibrated,20261127,1.0,0.024895297
+Vandetanib,5-Fluorouracil,calibrated,20261128,1.0,0.026126118
+Vandetanib,5-Fluorouracil,rna,20261126,1.0,0.046790104
+Vandetanib,5-Fluorouracil,rna,20261127,1.0,0.026415532
+Vandetanib,5-Fluorouracil,rna,20261128,1.0,0.027166305
+Vandetanib,Aminolevulinic Acid Hydrochloride,original,20261126,1.0,0.029379152
+Vandetanib,Aminolevulinic Acid Hydrochloride,original,20261127,0.0,0.02019031
+Vandetanib,Aminolevulinic Acid Hydrochloride,original,20261128,0.0,0.023465684
+Vandetanib,Aminolevulinic Acid Hydrochloride,calibrated,20261126,1.0,0.029379152
+Vandetanib,Aminolevulinic Acid Hydrochloride,calibrated,20261127,0.0,0.02019031
+Vandetanib,Aminolevulinic Acid Hydrochloride,calibrated,20261128,0.0,0.023465684
+Vandetanib,Aminolevulinic Acid Hydrochloride,rna,20261126,1.0,0.030031046
+Vandetanib,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.021745412
+Vandetanib,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.030156659
+Vandetanib,Anastrozole,original,20261126,0.0,0.04170646
+Vandetanib,Anastrozole,original,20261127,0.0,0.06123629
+Vandetanib,Anastrozole,original,20261128,0.0,0.032023747
+Vandetanib,Anastrozole,calibrated,20261126,0.0,0.04170646
+Vandetanib,Anastrozole,calibrated,20261127,0.0,0.06123629
+Vandetanib,Anastrozole,calibrated,20261128,0.0,0.032023747
+Vandetanib,Anastrozole,rna,20261126,0.0,0.04017801
+Vandetanib,Anastrozole,rna,20261127,0.0,0.058763362
+Vandetanib,Anastrozole,rna,20261128,1.0,0.028139554
+Vandetanib,Bexarotene,original,20261126,1.0,0.058975384
+Vandetanib,Bexarotene,original,20261127,1.0,0.044094067
+Vandetanib,Bexarotene,original,20261128,1.0,0.037022907
+Vandetanib,Bexarotene,calibrated,20261126,1.0,0.058975384
+Vandetanib,Bexarotene,calibrated,20261127,1.0,0.044094067
+Vandetanib,Bexarotene,calibrated,20261128,1.0,0.037022907
+Vandetanib,Bexarotene,rna,20261126,0.0,0.06136911
+Vandetanib,Bexarotene,rna,20261127,0.0,0.04625856
+Vandetanib,Bexarotene,rna,20261128,1.0,0.041871686
+Vandetanib,Bosutinib Monohydrate,original,20261126,1.0,0.025815263
+Vandetanib,Bosutinib Monohydrate,original,20261127,0.0,0.042949487
+Vandetanib,Bosutinib Monohydrate,original,20261128,1.0,0.028163727
+Vandetanib,Bosutinib Monohydrate,calibrated,20261126,1.0,0.025815263
+Vandetanib,Bosutinib Monohydrate,calibrated,20261127,0.0,0.042949487
+Vandetanib,Bosutinib Monohydrate,calibrated,20261128,1.0,0.028163727
+Vandetanib,Bosutinib Monohydrate,rna,20261126,1.0,0.024208939
+Vandetanib,Bosutinib Monohydrate,rna,20261127,1.0,0.036161806
+Vandetanib,Bosutinib Monohydrate,rna,20261128,1.0,0.024167806
+Vandetanib,Chlorambucil,original,20261126,1.0,0.03724812
+Vandetanib,Chlorambucil,original,20261127,1.0,0.048217088
+Vandetanib,Chlorambucil,original,20261128,1.0,0.052096594
+Vandetanib,Chlorambucil,calibrated,20261126,1.0,0.03724812
+Vandetanib,Chlorambucil,calibrated,20261127,1.0,0.048217088
+Vandetanib,Chlorambucil,calibrated,20261128,1.0,0.052096594
+Vandetanib,Chlorambucil,rna,20261126,1.0,0.040100165
+Vandetanib,Chlorambucil,rna,20261127,1.0,0.050480653
+Vandetanib,Chlorambucil,rna,20261128,1.0,0.056106195
+Vandetanib,Cyclophosphamide,original,20261126,1.0,0.03456131
+Vandetanib,Cyclophosphamide,original,20261127,1.0,0.02765915
+Vandetanib,Cyclophosphamide,original,20261128,1.0,0.021791236
+Vandetanib,Cyclophosphamide,calibrated,20261126,1.0,0.03456131
+Vandetanib,Cyclophosphamide,calibrated,20261127,1.0,0.02765915
+Vandetanib,Cyclophosphamide,calibrated,20261128,1.0,0.021791236
+Vandetanib,Cyclophosphamide,rna,20261126,1.0,0.03208107
+Vandetanib,Cyclophosphamide,rna,20261127,1.0,0.029381042
+Vandetanib,Cyclophosphamide,rna,20261128,1.0,0.02496411
+Vandetanib,Dasatinib Hydrate,original,20261126,0.0,0.045683395
+Vandetanib,Dasatinib Hydrate,original,20261127,0.0,0.04762332
+Vandetanib,Dasatinib Hydrate,original,20261128,1.0,0.032576866
+Vandetanib,Dasatinib Hydrate,calibrated,20261126,0.0,0.045683395
+Vandetanib,Dasatinib Hydrate,calibrated,20261127,0.0,0.04762332
+Vandetanib,Dasatinib Hydrate,calibrated,20261128,1.0,0.032576866
+Vandetanib,Dasatinib Hydrate,rna,20261126,0.0,0.040805817
+Vandetanib,Dasatinib Hydrate,rna,20261127,0.0,0.043467276
+Vandetanib,Dasatinib Hydrate,rna,20261128,1.0,0.029607013
+Vandetanib,Enzalutamide,original,20261126,0.0,0.02792151
+Vandetanib,Enzalutamide,original,20261127,0.0,0.037803248
+Vandetanib,Enzalutamide,original,20261128,0.0,0.02944746
+Vandetanib,Enzalutamide,calibrated,20261126,0.0,0.02792151
+Vandetanib,Enzalutamide,calibrated,20261127,0.0,0.037803248
+Vandetanib,Enzalutamide,calibrated,20261128,0.0,0.02944746
+Vandetanib,Enzalutamide,rna,20261126,0.0,0.02578849
+Vandetanib,Enzalutamide,rna,20261127,0.0,0.035307523
+Vandetanib,Enzalutamide,rna,20261128,1.0,0.02696569
+Vandetanib,Erlotinib Hydrochloride,original,20261126,1.0,0.010801415
+Vandetanib,Erlotinib Hydrochloride,original,20261127,1.0,0.011783271
+Vandetanib,Erlotinib Hydrochloride,original,20261128,1.0,0.011165056
+Vandetanib,Erlotinib Hydrochloride,calibrated,20261126,1.0,0.010801415
+Vandetanib,Erlotinib Hydrochloride,calibrated,20261127,1.0,0.011783271
+Vandetanib,Erlotinib Hydrochloride,calibrated,20261128,1.0,0.011165056
+Vandetanib,Erlotinib Hydrochloride,rna,20261126,1.0,0.01153781
+Vandetanib,Erlotinib Hydrochloride,rna,20261127,1.0,0.01065934
+Vandetanib,Erlotinib Hydrochloride,rna,20261128,1.0,0.01066271
+Vandetanib,Lapatinib Ditosylate Hydrate,original,20261126,1.0,0.018301375
+Vandetanib,Lapatinib Ditosylate Hydrate,original,20261127,0.0,0.020417118
+Vandetanib,Lapatinib Ditosylate Hydrate,original,20261128,1.0,0.017937262
+Vandetanib,Lapatinib Ditosylate Hydrate,calibrated,20261126,1.0,0.018301375
+Vandetanib,Lapatinib Ditosylate Hydrate,calibrated,20261127,0.0,0.020417118
+Vandetanib,Lapatinib Ditosylate Hydrate,calibrated,20261128,1.0,0.017937262
+Vandetanib,Lapatinib Ditosylate Hydrate,rna,20261126,1.0,0.01950028
+Vandetanib,Lapatinib Ditosylate Hydrate,rna,20261127,0.0,0.021548575
+Vandetanib,Lapatinib Ditosylate Hydrate,rna,20261128,1.0,0.01839418
+Vandetanib,Letrozole (=#52),original,20261126,0.0,0.12855032
+Vandetanib,Letrozole (=#52),original,20261127,0.0,0.17537567
+Vandetanib,Letrozole (=#52),original,20261128,0.0,0.11549931
+Vandetanib,Letrozole (=#52),calibrated,20261126,0.0,0.12855032
+Vandetanib,Letrozole (=#52),calibrated,20261127,0.0,0.17537567
+Vandetanib,Letrozole (=#52),calibrated,20261128,0.0,0.11549931
+Vandetanib,Letrozole (=#52),rna,20261126,0.0,0.12818065
+Vandetanib,Letrozole (=#52),rna,20261127,0.0,0.16823609
+Vandetanib,Letrozole (=#52),rna,20261128,0.0,0.10561093
+Vandetanib,Olaparib,original,20261126,1.0,0.027999818
+Vandetanib,Olaparib,original,20261127,1.0,0.03410139
+Vandetanib,Olaparib,original,20261128,1.0,0.032365564
+Vandetanib,Olaparib,calibrated,20261126,1.0,0.027999818
+Vandetanib,Olaparib,calibrated,20261127,1.0,0.03410139
+Vandetanib,Olaparib,calibrated,20261128,1.0,0.032365564
+Vandetanib,Olaparib,rna,20261126,1.0,0.0320468
+Vandetanib,Olaparib,rna,20261127,1.0,0.03576195
+Vandetanib,Olaparib,rna,20261128,1.0,0.036897253
+Vandetanib,Pazopanib Hydrochloride,original,20261126,1.0,0.03118385
+Vandetanib,Pazopanib Hydrochloride,original,20261127,1.0,0.024859395
+Vandetanib,Pazopanib Hydrochloride,original,20261128,1.0,0.022659441
+Vandetanib,Pazopanib Hydrochloride,calibrated,20261126,1.0,0.03118385
+Vandetanib,Pazopanib Hydrochloride,calibrated,20261127,1.0,0.024859395
+Vandetanib,Pazopanib Hydrochloride,calibrated,20261128,1.0,0.022659441
+Vandetanib,Pazopanib Hydrochloride,rna,20261126,1.0,0.031154241
+Vandetanib,Pazopanib Hydrochloride,rna,20261127,1.0,0.024856534
+Vandetanib,Pazopanib Hydrochloride,rna,20261128,1.0,0.023312548
+Vandetanib,Raloxifene Hydrochloride,original,20261126,1.0,0.07622224
+Vandetanib,Raloxifene Hydrochloride,original,20261127,0.0,0.095813625
+Vandetanib,Raloxifene Hydrochloride,original,20261128,1.0,0.08451006
+Vandetanib,Raloxifene Hydrochloride,calibrated,20261126,1.0,0.07622224
+Vandetanib,Raloxifene Hydrochloride,calibrated,20261127,0.0,0.095813625
+Vandetanib,Raloxifene Hydrochloride,calibrated,20261128,1.0,0.08451006
+Vandetanib,Raloxifene Hydrochloride,rna,20261126,1.0,0.08368467
+Vandetanib,Raloxifene Hydrochloride,rna,20261127,0.0,0.10478136
+Vandetanib,Raloxifene Hydrochloride,rna,20261128,1.0,0.08739192
+Vandetanib,Selumetinib sulfate,original,20261126,0.0,0.0687931
+Vandetanib,Selumetinib sulfate,original,20261127,1.0,0.06594403
+Vandetanib,Selumetinib sulfate,original,20261128,1.0,0.05319485
+Vandetanib,Selumetinib sulfate,calibrated,20261126,0.0,0.0687931
+Vandetanib,Selumetinib sulfate,calibrated,20261127,1.0,0.06594403
+Vandetanib,Selumetinib sulfate,calibrated,20261128,1.0,0.05319485
+Vandetanib,Selumetinib sulfate,rna,20261126,1.0,0.06820319
+Vandetanib,Selumetinib sulfate,rna,20261127,1.0,0.061193224
+Vandetanib,Selumetinib sulfate,rna,20261128,1.0,0.0459781
+Vandetanib,Sorafenib Tosylate,original,20261126,1.0,0.03137345
+Vandetanib,Sorafenib Tosylate,original,20261127,0.0,0.05035828
+Vandetanib,Sorafenib Tosylate,original,20261128,0.0,0.038458657
+Vandetanib,Sorafenib Tosylate,calibrated,20261126,1.0,0.03137345
+Vandetanib,Sorafenib Tosylate,calibrated,20261127,0.0,0.05035828
+Vandetanib,Sorafenib Tosylate,calibrated,20261128,0.0,0.038458657
+Vandetanib,Sorafenib Tosylate,rna,20261126,0.0,0.041356392
+Vandetanib,Sorafenib Tosylate,rna,20261127,0.0,0.06950026
+Vandetanib,Sorafenib Tosylate,rna,20261128,0.0,0.05232977
+Vandetanib,Temozolomide,original,20261126,1.0,0.04136243
+Vandetanib,Temozolomide,original,20261127,0.0,0.06273729
+Vandetanib,Temozolomide,original,20261128,0.0,0.0524373
+Vandetanib,Temozolomide,calibrated,20261126,1.0,0.04136243
+Vandetanib,Temozolomide,calibrated,20261127,0.0,0.06273729
+Vandetanib,Temozolomide,calibrated,20261128,0.0,0.0524373
+Vandetanib,Temozolomide,rna,20261126,1.0,0.0363472
+Vandetanib,Temozolomide,rna,20261127,0.0,0.055042744
+Vandetanib,Temozolomide,rna,20261128,0.0,0.045922343
+Vorinostat,5-Fluorouracil,original,20261126,1.0,0.04357211
+Vorinostat,5-Fluorouracil,original,20261127,1.0,0.03961486
+Vorinostat,5-Fluorouracil,original,20261128,1.0,0.042103555
+Vorinostat,5-Fluorouracil,calibrated,20261126,1.0,0.04357211
+Vorinostat,5-Fluorouracil,calibrated,20261127,1.0,0.03961486
+Vorinostat,5-Fluorouracil,calibrated,20261128,1.0,0.042103555
+Vorinostat,5-Fluorouracil,rna,20261126,0.0,0.06573866
+Vorinostat,5-Fluorouracil,rna,20261127,0.0,0.05889089
+Vorinostat,5-Fluorouracil,rna,20261128,0.0,0.054293662
+Vorinostat,Aminolevulinic Acid Hydrochloride,original,20261126,1.0,0.028759146
+Vorinostat,Aminolevulinic Acid Hydrochloride,original,20261127,1.0,0.025149196
+Vorinostat,Aminolevulinic Acid Hydrochloride,original,20261128,1.0,0.025313081
+Vorinostat,Aminolevulinic Acid Hydrochloride,calibrated,20261126,1.0,0.028759146
+Vorinostat,Aminolevulinic Acid Hydrochloride,calibrated,20261127,1.0,0.025149196
+Vorinostat,Aminolevulinic Acid Hydrochloride,calibrated,20261128,1.0,0.025313081
+Vorinostat,Aminolevulinic Acid Hydrochloride,rna,20261126,0.0,0.0507605
+Vorinostat,Aminolevulinic Acid Hydrochloride,rna,20261127,0.0,0.04796469
+Vorinostat,Aminolevulinic Acid Hydrochloride,rna,20261128,0.0,0.048882425
+Vorinostat,Anastrozole,original,20261126,0.0,0.1271267
+Vorinostat,Anastrozole,original,20261127,0.0,0.11911897
+Vorinostat,Anastrozole,original,20261128,0.0,0.09266786
+Vorinostat,Anastrozole,calibrated,20261126,0.0,0.1271267
+Vorinostat,Anastrozole,calibrated,20261127,0.0,0.11911897
+Vorinostat,Anastrozole,calibrated,20261128,0.0,0.09266786
+Vorinostat,Anastrozole,rna,20261126,0.0,0.16212809
+Vorinostat,Anastrozole,rna,20261127,0.0,0.15833943
+Vorinostat,Anastrozole,rna,20261128,0.0,0.11109576
+Vorinostat,Bexarotene,original,20261126,0.0,0.10123776
+Vorinostat,Bexarotene,original,20261127,0.0,0.060492016
+Vorinostat,Bexarotene,original,20261128,0.0,0.06151691
+Vorinostat,Bexarotene,calibrated,20261126,0.0,0.10123776
+Vorinostat,Bexarotene,calibrated,20261127,0.0,0.060492016
+Vorinostat,Bexarotene,calibrated,20261128,0.0,0.06151691
+Vorinostat,Bexarotene,rna,20261126,0.0,0.15051137
+Vorinostat,Bexarotene,rna,20261127,0.0,0.10794896
+Vorinostat,Bexarotene,rna,20261128,0.0,0.10493538
+Vorinostat,Bosutinib Monohydrate,original,20261126,0.0,0.09327645
+Vorinostat,Bosutinib Monohydrate,original,20261127,0.0,0.09311755
+Vorinostat,Bosutinib Monohydrate,original,20261128,0.0,0.07700789
+Vorinostat,Bosutinib Monohydrate,calibrated,20261126,0.0,0.09327645
+Vorinostat,Bosutinib Monohydrate,calibrated,20261127,0.0,0.09311755
+Vorinostat,Bosutinib Monohydrate,calibrated,20261128,0.0,0.07700789
+Vorinostat,Bosutinib Monohydrate,rna,20261126,0.0,0.11089049
+Vorinostat,Bosutinib Monohydrate,rna,20261127,0.0,0.10780233
+Vorinostat,Bosutinib Monohydrate,rna,20261128,0.0,0.08802852
+Vorinostat,Chlorambucil,original,20261126,1.0,0.11262534
+Vorinostat,Chlorambucil,original,20261127,1.0,0.08368225
+Vorinostat,Chlorambucil,original,20261128,1.0,0.09459145
+Vorinostat,Chlorambucil,calibrated,20261126,1.0,0.11262534
+Vorinostat,Chlorambucil,calibrated,20261127,1.0,0.08368225
+Vorinostat,Chlorambucil,calibrated,20261128,1.0,0.09459145
+Vorinostat,Chlorambucil,rna,20261126,0.0,0.1625461
+Vorinostat,Chlorambucil,rna,20261127,0.0,0.12641335
+Vorinostat,Chlorambucil,rna,20261128,0.0,0.13762267
+Vorinostat,Cyclophosphamide,original,20261126,0.0,0.04759782
+Vorinostat,Cyclophosphamide,original,20261127,1.0,0.036077723
+Vorinostat,Cyclophosphamide,original,20261128,0.0,0.037708566
+Vorinostat,Cyclophosphamide,calibrated,20261126,0.0,0.04759782
+Vorinostat,Cyclophosphamide,calibrated,20261127,1.0,0.036077723
+Vorinostat,Cyclophosphamide,calibrated,20261128,0.0,0.037708566
+Vorinostat,Cyclophosphamide,rna,20261126,1.0,0.060570404
+Vorinostat,Cyclophosphamide,rna,20261127,1.0,0.05108065
+Vorinostat,Cyclophosphamide,rna,20261128,1.0,0.050344713
+Vorinostat,Dasatinib Hydrate,original,20261126,0.0,0.11237801
+Vorinostat,Dasatinib Hydrate,original,20261127,0.0,0.086817384
+Vorinostat,Dasatinib Hydrate,original,20261128,0.0,0.076282345
+Vorinostat,Dasatinib Hydrate,calibrated,20261126,0.0,0.11237801
+Vorinostat,Dasatinib Hydrate,calibrated,20261127,0.0,0.086817384
+Vorinostat,Dasatinib Hydrate,calibrated,20261128,0.0,0.076282345
+Vorinostat,Dasatinib Hydrate,rna,20261126,0.0,0.16298838
+Vorinostat,Dasatinib Hydrate,rna,20261127,0.0,0.14398977
+Vorinostat,Dasatinib Hydrate,rna,20261128,0.0,0.114076
+Vorinostat,Enzalutamide,original,20261126,0.0,0.09343042
+Vorinostat,Enzalutamide,original,20261127,0.0,0.0813138
+Vorinostat,Enzalutamide,original,20261128,0.0,0.08773694
+Vorinostat,Enzalutamide,calibrated,20261126,0.0,0.09343042
+Vorinostat,Enzalutamide,calibrated,20261127,0.0,0.0813138
+Vorinostat,Enzalutamide,calibrated,20261128,0.0,0.08773694
+Vorinostat,Enzalutamide,rna,20261126,0.0,0.123545766
+Vorinostat,Enzalutamide,rna,20261127,0.0,0.11770683
+Vorinostat,Enzalutamide,rna,20261128,0.0,0.1108056
+Vorinostat,Erlotinib Hydrochloride,original,20261126,0.0,0.0746792
+Vorinostat,Erlotinib Hydrochloride,original,20261127,0.0,0.05081232
+Vorinostat,Erlotinib Hydrochloride,original,20261128,0.0,0.065725714
+Vorinostat,Erlotinib Hydrochloride,calibrated,20261126,0.0,0.0746792
+Vorinostat,Erlotinib Hydrochloride,calibrated,20261127,0.0,0.05081232
+Vorinostat,Erlotinib Hydrochloride,calibrated,20261128,0.0,0.065725714
+Vorinostat,Erlotinib Hydrochloride,rna,20261126,0.0,0.08601699
+Vorinostat,Erlotinib Hydrochloride,rna,20261127,1.0,0.05782008
+Vorinostat,Erlotinib Hydrochloride,rna,20261128,0.0,0.071672104
+Vorinostat,Lapatinib Ditosylate Hydrate,original,20261126,0.0,0.08054714
+Vorinostat,Lapatinib Ditosylate Hydrate,original,20261127,0.0,0.06752808
+Vorinostat,Lapatinib Ditosylate Hydrate,original,20261128,0.0,0.06361181
+Vorinostat,Lapatinib Ditosylate Hydrate,calibrated,20261126,0.0,0.08054714
+Vorinostat,Lapatinib Ditosylate Hydrate,calibrated,20261127,0.0,0.06752808
+Vorinostat,Lapatinib Ditosylate Hydrate,calibrated,20261128,0.0,0.06361181
+Vorinostat,Lapatinib Ditosylate Hydrate,rna,20261126,0.0,0.11868356
+Vorinostat,Lapatinib Ditosylate Hydrate,rna,20261127,0.0,0.11290426
+Vorinostat,Lapatinib Ditosylate Hydrate,rna,20261128,0.0,0.086985014
+Vorinostat,Letrozole (=#52),original,20261126,0.0,0.24075164
+Vorinostat,Letrozole (=#52),original,20261127,0.0,0.24767382
+Vorinostat,Letrozole (=#52),original,20261128,0.0,0.19721375
+Vorinostat,Letrozole (=#52),calibrated,20261126,0.0,0.24075164
+Vorinostat,Letrozole (=#52),calibrated,20261127,0.0,0.24767382
+Vorinostat,Letrozole (=#52),calibrated,20261128,0.0,0.19721375
+Vorinostat,Letrozole (=#52),rna,20261126,0.0,0.27664685
+Vorinostat,Letrozole (=#52),rna,20261127,0.0,0.28551006
+Vorinostat,Letrozole (=#52),rna,20261128,0.0,0.21321411
+Vorinostat,Olaparib,original,20261126,1.0,0.049427893
+Vorinostat,Olaparib,original,20261127,1.0,0.048103385
+Vorinostat,Olaparib,original,20261128,1.0,0.047933057
+Vorinostat,Olaparib,calibrated,20261126,1.0,0.049427893
+Vorinostat,Olaparib,calibrated,20261127,1.0,0.048103385
+Vorinostat,Olaparib,calibrated,20261128,1.0,0.047933057
+Vorinostat,Olaparib,rna,20261126,1.0,0.08263434
+Vorinostat,Olaparib,rna,20261127,1.0,0.074196376
+Vorinostat,Olaparib,rna,20261128,1.0,0.07347904
+Vorinostat,Pazopanib Hydrochloride,original,20261126,0.0,0.09637451
+Vorinostat,Pazopanib Hydrochloride,original,20261127,0.0,0.0693637
+Vorinostat,Pazopanib Hydrochloride,original,20261128,0.0,0.06808271
+Vorinostat,Pazopanib Hydrochloride,calibrated,20261126,0.0,0.09637451
+Vorinostat,Pazopanib Hydrochloride,calibrated,20261127,0.0,0.0693637
+Vorinostat,Pazopanib Hydrochloride,calibrated,20261128,0.0,0.06808271
+Vorinostat,Pazopanib Hydrochloride,rna,20261126,0.0,0.13002656
+Vorinostat,Pazopanib Hydrochloride,rna,20261127,0.0,0.10670776
+Vorinostat,Pazopanib Hydrochloride,rna,20261128,0.0,0.08973713
+Vorinostat,Raloxifene Hydrochloride,original,20261126,0.0,0.14518167
+Vorinostat,Raloxifene Hydrochloride,original,20261127,0.0,0.13323848
+Vorinostat,Raloxifene Hydrochloride,original,20261128,0.0,0.12528212
+Vorinostat,Raloxifene Hydrochloride,calibrated,20261126,0.0,0.14518167
+Vorinostat,Raloxifene Hydrochloride,calibrated,20261127,0.0,0.13323848
+Vorinostat,Raloxifene Hydrochloride,calibrated,20261128,0.0,0.12528212
+Vorinostat,Raloxifene Hydrochloride,rna,20261126,0.0,0.16727543
+Vorinostat,Raloxifene Hydrochloride,rna,20261127,0.0,0.15765806
+Vorinostat,Raloxifene Hydrochloride,rna,20261128,0.0,0.13879773
+Vorinostat,Selumetinib sulfate,original,20261126,0.0,0.1508393
+Vorinostat,Selumetinib sulfate,original,20261127,0.0,0.12922491
+Vorinostat,Selumetinib sulfate,original,20261128,0.0,0.11764862
+Vorinostat,Selumetinib sulfate,calibrated,20261126,0.0,0.1508393
+Vorinostat,Selumetinib sulfate,calibrated,20261127,0.0,0.12922491
+Vorinostat,Selumetinib sulfate,calibrated,20261128,0.0,0.11764862
+Vorinostat,Selumetinib sulfate,rna,20261126,0.0,0.17994124
+Vorinostat,Selumetinib sulfate,rna,20261127,0.0,0.16453181
+Vorinostat,Selumetinib sulfate,rna,20261128,0.0,0.13018222
+Vorinostat,Sorafenib Tosylate,original,20261126,0.0,0.112940535
+Vorinostat,Sorafenib Tosylate,original,20261127,0.0,0.10405828
+Vorinostat,Sorafenib Tosylate,original,20261128,0.0,0.105494134
+Vorinostat,Sorafenib Tosylate,calibrated,20261126,0.0,0.112940535
+Vorinostat,Sorafenib Tosylate,calibrated,20261127,0.0,0.10405828
+Vorinostat,Sorafenib Tosylate,calibrated,20261128,0.0,0.105494134
+Vorinostat,Sorafenib Tosylate,rna,20261126,0.0,0.16027859
+Vorinostat,Sorafenib Tosylate,rna,20261127,0.0,0.16916685
+Vorinostat,Sorafenib Tosylate,rna,20261128,0.0,0.15106383
+Vorinostat,Temozolomide,original,20261126,0.0,0.09281627
+Vorinostat,Temozolomide,original,20261127,0.0,0.10481953
+Vorinostat,Temozolomide,original,20261128,0.0,0.11255139
+Vorinostat,Temozolomide,calibrated,20261126,0.0,0.09281627
+Vorinostat,Temozolomide,calibrated,20261127,0.0,0.10481953
+Vorinostat,Temozolomide,calibrated,20261128,0.0,0.11255139
+Vorinostat,Temozolomide,rna,20261126,0.0,0.117040925
+Vorinostat,Temozolomide,rna,20261127,0.0,0.1451608
+Vorinostat,Temozolomide,rna,20261128,0.0,0.1397124
+Vorinostat,Vandetanib,original,20261126,0.0,0.057206493
+Vorinostat,Vandetanib,original,20261127,0.0,0.037848867
+Vorinostat,Vandetanib,original,20261128,0.0,0.04565735
+Vorinostat,Vandetanib,calibrated,20261126,0.0,0.057206493
+Vorinostat,Vandetanib,calibrated,20261127,0.0,0.037848867
+Vorinostat,Vandetanib,calibrated,20261128,0.0,0.04565735
+Vorinostat,Vandetanib,rna,20261126,0.0,0.08252044
+Vorinostat,Vandetanib,rna,20261127,0.0,0.059039913
+Vorinostat,Vandetanib,rna,20261128,0.0,0.06391651
